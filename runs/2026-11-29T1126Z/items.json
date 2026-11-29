@@ -1,0 +1,252 @@
+[
+  {
+    "item": {
+      "id": "hn:50684551",
+      "source": "hn",
+      "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+      "url": "https://github.com/webbrain-one/webbrain",
+      "published": "2026-11-29T02:52:45Z",
+      "summary": "",
+      "authors": [
+        "webbrain-one"
+      ],
+      "extra": {
+        "points": 24,
+        "comments": 13,
+        "discussion": "https://news.ycombinator.com/item?id=50684551"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 3,
+    "summary": "WebBrain is an open-source browser agent for local LLMs, including Ollama and llama.cpp.",
+    "why": "It is a browser agent, which falls under computer-use agents, but the title does not state any security or privilege-escalation focus.",
+    "question": "Does it include permission prompts, sandboxing, or other controls for browser actions?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50681400",
+      "source": "hn",
+      "title": "Canada as a strategy-game hex map",
+      "url": "https://canadahex.ca/",
+      "published": "2026-11-28T19:54:21Z",
+      "summary": "",
+      "authors": [
+        "samso26"
+      ],
+      "extra": {
+        "points": 16,
+        "comments": 5,
+        "discussion": "https://news.ycombinator.com/item?id=50681400"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "It appears to be a website presenting Canada as a hex map for strategy games. The title and link do not indicate any connection to AI security.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50674708",
+      "source": "hn",
+      "title": "What It Takes to Let AI Agents Work While You Walk Away",
+      "url": "https://ivankahl.com/blog/what-it-takes-to-let-ai-agents-work-while-you-walk-away/",
+      "published": "2026-11-28T04:32:38Z",
+      "summary": "",
+      "authors": [
+        "ivankahl"
+      ],
+      "extra": {
+        "points": 9,
+        "comments": 2,
+        "discussion": "https://news.ycombinator.com/item?id=50674708"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A blog post titled about what is needed to let AI agents work while the user is away. The title suggests a focus on autonomous agent operation rather than a specific security issue.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50671974",
+      "source": "hn",
+      "title": "Ask HN: Isn't it time we promote conversation rather than d*wnr*nking it?",
+      "url": "https://news.ycombinator.com/item?id=50671974",
+      "published": "2026-11-27T21:44:14Z",
+      "summary": "",
+      "authors": [
+        "bbor"
+      ],
+      "extra": {
+        "points": 8,
+        "comments": 5,
+        "discussion": "https://news.ycombinator.com/item?id=50671974"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "An Ask HN post asking whether it is time to promote conversation rather than downranking it. The title suggests a discussion about community moderation or ranking behavior.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50685723",
+      "source": "hn",
+      "title": "Taiwan votes to end 'nuclear-free homeland' policy, reopen door to nuclear power",
+      "url": "https://www.seattletimes.com/business/taiwan-votes-to-end-nuclear-free-homeland-policy-and-reopen-door-to-nuclear-power-use/",
+      "published": "2026-11-29T07:13:15Z",
+      "summary": "",
+      "authors": [
+        "mpweiher"
+      ],
+      "extra": {
+        "points": 7,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=50685723"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "Taiwan voted to end its 'nuclear-free homeland' policy. This reopens the possibility of using nuclear power.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50678829",
+      "source": "hn",
+      "title": "Started writing book on how ai changes development.formals, docs, tests",
+      "url": "https://github.com/posix4e/growing-verified-systems",
+      "published": "2026-11-28T15:48:05Z",
+      "summary": "",
+      "authors": [
+        "alexnewman"
+      ],
+      "extra": {
+        "points": 7,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=50678829"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 1,
+    "summary": "A GitHub repository for a book draft about how AI changes software development, with focus on formal methods, documentation, and tests.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50678956",
+      "source": "hn",
+      "title": "Show HN: Ramgod – Run MoE LLMs bigger than RAM on an 8GB Mac, 3-5x llama.cpp",
+      "url": "https://github.com/Ri4dH/ramgod",
+      "published": "2026-11-28T16:02:11Z",
+      "summary": "",
+      "authors": [
+        "ri4dh"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 3,
+        "discussion": "https://news.ycombinator.com/item?id=50678956"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A tool for running mixture-of-experts LLMs larger than available RAM on an 8GB Mac. It claims 3-5x performance compared to llama.cpp.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50684302",
+      "source": "hn",
+      "title": "Show HN: Lean for Engineering",
+      "url": "https://www.physicsbase.ai/",
+      "published": "2026-11-29T02:07:55Z",
+      "summary": "",
+      "authors": [
+        "whitetiger01"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 9,
+        "discussion": "https://news.ycombinator.com/item?id=50684302"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Show HN post titled “Lean for Engineering” linking to physicsbase.ai. No further details are available from the provided title and link.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50678283",
+      "source": "hn",
+      "title": "Ask HN: Who is still worried about copyright issues with AI generated code?",
+      "url": "https://news.ycombinator.com/item?id=50678283",
+      "published": "2026-11-28T14:53:41Z",
+      "summary": "",
+      "authors": [
+        "sonjaqql"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 4,
+        "discussion": "https://news.ycombinator.com/item?id=50678283"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News discussion asking who is still concerned about copyright issues involving AI-generated code.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50680917",
+      "source": "hn",
+      "title": "Switzerland Confirms First AI-Agent Cyberattacks on Local Organisations",
+      "url": "https://securityaffairs.com/204004/hacking/switzerland-confirms-first-ai-agent-cyberattacks-on-local-organisations.html",
+      "published": "2026-11-28T19:03:11Z",
+      "summary": "",
+      "authors": [
+        "devonnull"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50680917"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 3,
+    "summary": "Switzerland has confirmed its first cyberattacks carried out by AI agents against local organisations.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  }
+]
