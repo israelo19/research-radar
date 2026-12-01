@@ -1,0 +1,22 @@
+{
+  "run_id": "2026-12-01T1133Z",
+  "started": "2026-12-01T11:33:05.849+00:00",
+  "dry_run": false,
+  "status": "ok",
+  "keys": {
+    "bitdeer": "key set (BITDEER_API_KEY)"
+  },
+  "fetched": 33,
+  "screened": 32,
+  "relevant": 13,
+  "failed": 0,
+  "top_score": 9,
+  "duration_ms": 102023.6,
+  "providers": [
+    "bitdeer"
+  ],
+  "models": [
+    "Qwen/Qwen3.8-27B"
+  ],
+  "run_url": "https://github.com/israelo19/research-radar/actions/runs/46637499554"
+}

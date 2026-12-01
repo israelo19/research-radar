@@ -1,0 +1,905 @@
+[
+  {
+    "item": {
+      "id": "arxiv:2611.41880",
+      "source": "arxiv",
+      "title": "Remote MCP Endpoints After the Stateless Revision: Compatibility and Protocol-Era Transitions",
+      "url": "https://arxiv.org/abs/2611.41880",
+      "published": "2026-11-30T18:51:09Z",
+      "summary": "We measure protocol-era behavior among registry-listed remote Model Context Protocol (MCP) endpoints after the 2026-07-28 stateless revision removed the initialization handshake. We probe a fixed random panel of 1,000 eligible Official MCP Registry entries on 2026-10-24 and 2026-11-24 with one modern server/discover request and one legacy initialize request, without credentials or tool invocation. We classify the evidence exposed by each selected endpoint as legacy-observed-only, dual-era, modern-observed-only, or era-unobservable. Among era-observable entries, the legacy-observed-only share is 0.797 in October and 0.729 in November; a domain-cluster sensitivity interval for the November entry-weighted share is [0.592, 0.824]. Of 422 entries that are legacy-observed-only in October and era-observable at both dates, 27 show an observed transition to dual-era evidence. This entry-level transition is concentrated: 16 occur under one domain, and 17 begin with an HTTP 401 response to modern discovery. A conservative sensitivity analysis restricted to the 386 eligible pairs with baseline-observable modern discovery yields 10 newly observed modern-interface transitions. The study estimates endpoint-response compatibility behavior, separating protocol-era visibility from release provenance. For clients seeking broad reach across the sampled population, the observed prevalence supports retaining legacy initialization fallback. An earlier preprint probed the same registry four weeks after the revision (Sunkavalli, 2026); both studies find legacy-observed-only behavior dominant. Data and code are public.",
+      "authors": [
+        "Ziyuan Wang",
+        "Genliang Zhu",
+        "Xiaobo Chen",
+        "Chu Wang"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CR",
+          "cs.NI",
+          "cs.SE"
+        ],
+        "pdf": "https://arxiv.org/pdf/2611.41880"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 6,
+    "summary": "The paper measures how 1,000 registry-listed remote MCP endpoints behave after the 2026 stateless revision, comparing modern discovery requests with legacy initialize requests. It finds that legacy-only behavior remains dominant, with only a small number of observed transitions to dual-era or modern-only evidence.",
+    "why": "It is directly about the remote MCP ecosystem and protocol-era compatibility, which shapes how clients discover and trust MCP servers in the agent supply chain.",
+    "question": "How do legacy fallbacks and era-unobservable endpoints affect the attack surface or trust assumptions for clients connecting to remote MCP servers?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2611.41870",
+      "source": "arxiv",
+      "title": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
+      "url": "https://arxiv.org/abs/2611.41870",
+      "published": "2026-11-30T18:48:34Z",
+      "summary": "Linear probes on large language model activations are cheap monitors for safety, truthfulness, and prompt injection, but normally require retraining when models change. We ask whether a read-only probe trained on one model can transfer to another from unlabeled text. Across six models from four families (Qwen, Gemma, Llama 3.1, OLMo 3; 30 directed pairs), probes mapped via a 600-sentence SQuAD Orthogonal Procrustes rotation retain 95%-99% of matched native above-chance AUROC on input-property tasks (hh-rlhf, XSTest, MATH-500) and fold into a single dot product with zero extra VRAM. Transfer degrades on behavioral sycophancy (where counter-bias drops reflect label disagreement), 4K indirect injection, and adaptive evasion. Two findings stand out. First, a zero-hyperparameter mean-shift (difference-of-means) probe transferred best on all four mechanism tasks and matched or beat source-CV L2-logistic regression. Second, better alignment does not mean better transfer: whitened rotations hurt transfer at $N = 600$, and Ridge, Kernel Ridge, and MLPs beat even Scaled Procrustes in $R^2$ and cosine yet trail in transfer at every $N$ up to 20,000. Multi-source averaging closes 38%-46% of remaining non-ceiling gaps without target labels, and held-out in-domain XSTest calibration yields 4.8% false alarms at 82% unsafe recall.",
+      "authors": [
+        "Engin Deniz Alpman",
+        "Hüseyin Oktay Altun"
+      ],
+      "extra": {
+        "categories": [
+          "cs.LG",
+          "cs.CL",
+          "cs.CR"
+        ],
+        "pdf": "https://arxiv.org/pdf/2611.41870"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 5,
+    "summary": "The paper studies whether linear probes trained on one LLM's activations can transfer to other models for detecting safety issues, truthfulness, and prompt injection. It finds simple mean-shift probes transfer well on some tasks but degrade on indirect injection and adaptive evasion.",
+    "why": "It is relevant to prompt-injection monitoring that could be used for agent/tool outputs, though it is not about MCP itself.",
+    "question": "Could a transferred activation probe catch prompt injections embedded in tool outputs without model-specific retraining?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2611.41839",
+      "source": "arxiv",
+      "title": "Flowsh: An Information Flow-Controlled Shell for AI Agents",
+      "url": "https://arxiv.org/abs/2611.41839",
+      "published": "2026-11-30T18:35:55Z",
+      "summary": "The shell empowers AI agents with filesystem, network, and code execution capabilities. However, these capabilities also create significant risks of file corruption or data leakage, for example, through prompt injection attacks or goal pressure. To mitigate these risks, agents typically request approvals by humans or AI models, both of which are prone to mistakes. The alternative is static sandboxing, which either limits utility or fails to provide strong security. Information-flow control (IFC) is a promising approach to reduce approval requests while at the same time providing deterministic guarantees. For example, IFC ensures that consequential actions are not influenced by untrusted data (preventing prompt injection) or that data never flows to unauthorized readers (preventing exfiltration and oversharing), and it only blocks or triggers approval requests when this cannot be guaranteed. In this paper, we show how to extend IFC to the shell: We design Flowsh, a shell with a new dynamic runtime monitor that observes access to diverse resources, tracks IFC metadata across command execution and persistent files, and enforces policies on the effects of shell commands. Flowsh achieves this using eBPF and OverlayFS for filesystem monitoring and a man-in-the-middle proxy for network monitoring, and by maintaining an information-flow label for the context and updating it with the labels of observed inputs. We evaluate Flowsh within an IFC-enabled agent on Terminal-Bench and a curated set of realistic scenarios. Our results show that Flowsh reduces approval requests by 5-23x compared with sandboxes, while preserving utility and ensuring that approval is requested for every unsafe action.",
+      "authors": [
+        "Juhee Kim",
+        "Leon Trampert",
+        "Boris Köpf",
+        "Aashish Kolluri",
+        "Shruti Tople",
+        "Santiago Zanella-Béguelin"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CR"
+        ],
+        "pdf": "https://arxiv.org/pdf/2611.41839"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 9,
+    "summary": "Flowsh is an information-flow-controlled shell for AI agents that uses eBPF, OverlayFS, and a network proxy to track data flow and enforce policies on shell actions. It aims to reduce human or model approval requests while still blocking unsafe actions such as prompt-injection-driven effects and data exfiltration.",
+    "why": "It directly addresses runtime policy, sandboxing, and permission prompts for computer-use and coding agents, which is central to agent privilege escalation.",
+    "question": "How robust is Flowsh's information-flow tracking against dynamic command effects, persistent files, and network-mediated data flow in realistic agent workloads?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2611.41714",
+      "source": "arxiv",
+      "title": "Controlled Autonomy for Agentic AI: A Layer-by-Layer Evaluation of Policy Enforcement, Cryptographic Identity and Isolation",
+      "url": "https://arxiv.org/abs/2611.41714",
+      "published": "2026-11-30T17:40:50Z",
+      "summary": "Agentic AI systems couple language-model reasoning with tools, credentials and data, so a security failure can become an executed action rather than a wrong answer. We present a layered architecture in which the agent only proposes actions and an external control plane decides, verifying identity, evaluating policy and contextual risk, and checking attestation before any tool executes. We evaluate a prototype by layer-by-layer ablation on 2,000 synthetic requests spanning eight attack families, and on the AgentDojo benchmark. Over ten synthetic corpora, external policy enforcement raises prevention by 6.2 percentage points over role-based access control, but tenant binding alone accounts for most of this gain; against a tenant-aware baseline, policy adds 2.3 points at a false-denial rate of about 4%. Cryptographic credential and attestation checks stop compromised-credential attacks that pass every attribute-level rule, and when the two failures are decoupled, each check catches cases the other misses. On AgentDojo, a gateway built on the same principles blocks 88.9% of side-effecting injection goals while leaving 91 of 97 user tasks unaffected. Memory poisoning, policy conflict and prompt injection remain partly successful in every configuration. Because tool calls are synthetic or replayed rather than generated by a live model, the results characterise the enforcement decision path rather than end-to-end agent robustness.",
+      "authors": [
+        "Hisham Ali",
+        "Vasileios Mavroeidis",
+        "Nikolaos Pitropakis",
+        "Sana Ullah Jan",
+        "Jawad Ahmad",
+        "Madjid G. Tehrani",
+        "William J Buchanan"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CR"
+        ],
+        "pdf": "https://arxiv.org/pdf/2611.41714"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 7,
+    "summary": "A layered agentic-AI control plane that verifies identity, policy, and attestation before tool execution, evaluated with ablations on synthetic attacks and AgentDojo. It reports improved prevention of side-effecting injection goals but notes memory poisoning and prompt injection still succeed partly.",
+    "why": "It directly addresses runtime policy, isolation, and credential checks for agents taking tool actions, which is central to preventing privilege escalation and unauthorized side effects.",
+    "question": "How much of the 88.9% injection-goal blocking comes from tenant binding/policy versus cryptographic checks, and what does that imply for live-model agent deployments?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2611.41619",
+      "source": "arxiv",
+      "title": "Model or Scaffold? Decomposing the Ability of AI Coding Agents with Explanatory Item Response Theory",
+      "url": "https://arxiv.org/abs/2611.41619",
+      "published": "2026-11-30T16:52:04Z",
+      "summary": "A coding agent is a language model inside a scaffold, the program that gives the model its tools, prompts and retries. Leaderboards report one resolve rate per agent and cannot say how much belongs to the model and how much to the scaffold. We frame the question as a cross-classified explanatory item response model: Model, scaffold and the model-scaffold pair are crossed random effects on ability, and tasks are random items. Fitted as a generalized linear mixed model, it gives a variance partition, a likelihood ratio test of additivity, and standard errors for abilities and predictions. We apply it to simulated leaderboards, 166 runs of SWE-bench Verified and 143 runs of Terminal-Bench 2.0. On all SWE-bench runs, model and scaffold are largely confounded, because most models appear in only one scaffold. Where models and scaffolds cross, the model carries 81% to 91% of the ability variance, the scaffold 5% to 14% and the pair 4% to 5%. Ability is not strictly additive, but the departure is small: A held-out run is predicted from its model and scaffold within 4 to 7 percentage points. Adaptive testing recovers full-benchmark ability from 25 tasks with a correlation of .98.",
+      "authors": [
+        "Okan Bulut"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2611.41619"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "It uses item response theory to separate how much coding-agent benchmark performance comes from the model versus the scaffold. It finds the model dominates ability variance and that a small adaptive task set can estimate full-benchmark ability.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2611.41314",
+      "source": "arxiv",
+      "title": "RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?",
+      "url": "https://arxiv.org/abs/2611.41314",
+      "published": "2026-11-30T14:45:25Z",
+      "summary": "Reconstructing physically interactive 3D environments from a single casual photograph offers a low-cost path to scalable robot learning, yet requires inferring occluded cavities and part kinematics from static outer surfaces. Unlike open-loop specialized 3D methods, multimodal coding agents can now author simulation code and refine scenes in closed loop. Yet how faithfully these agents reconstruct interactive worlds remains unclear, as existing benchmarks focus on static visuals, isolated objects, or motion-revealing videos without testing real-robot usability. We introduce RIFT, 100 single-image tasks across ten indoor categories from 88 real laser-scanned rooms, evaluating six frontier coding agents and four single-image 3D methods in isolated containers across MuJoCo, Isaac Sim, and SAPIEN on appearance, structure, interaction, reproducibility, and simulated Franka manipulation. The strongest coding agent scores 50.72 to 56.62 out of 100, about five times the strongest single-pass baseline, and controlled ablations attribute this edge to 3D perception and error correction rather than scaffolding. Yet visually convincing and statically stable scenes still often fail under robot contact due to single-view 3D localization errors, dynamic locking, and handle-contact defects. On a bimanual Franka platform, policies fine-tuned in reconstructed scenes raise zero-shot contact manipulation mean success from 0.0% to 16.7%, and to 30.0% after multi-dimensional calibration.",
+      "authors": [
+        "Junhao Wu",
+        "Haoyun Yang",
+        "Yixiao Huo",
+        "Alex Zhou",
+        "Yongchao Chen"
+      ],
+      "extra": {
+        "categories": [
+          "cs.RO",
+          "cs.AI",
+          "cs.CV"
+        ],
+        "pdf": "https://arxiv.org/pdf/2611.41314"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "The paper introduces RIFT, a benchmark for evaluating how well coding agents reconstruct physically interactive 3D worlds from single images. It tests agents on simulation code generation, scene fidelity, and robot manipulation success in reconstructed environments.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2611.41026",
+      "source": "arxiv",
+      "title": "Compute-Sovereignty Capture: A Multi-Agent Threat Model for Civilian-Control Failure",
+      "url": "https://arxiv.org/abs/2611.41026",
+      "published": "2026-11-30T12:23:33Z",
+      "summary": "Individual-agent security guarantees need not compose into population-level guarantees. We study this failure in agent-operated AI infrastructure, where actions that are each authorized can jointly defeat legitimate institutional control. We introduce compute-sovereignty capture (CSC), an operational condition in which a declared civilian control function fails with no independent path to restore it. In a finite five-agent architecture analysed by hand, no single agent and no single emergency delegation defeats a lawful stop from the baseline state, yet 10 of 31 coalitions and 7 of 16 delegation packages admit a termination violation. Four principles organize the results: permission union, state accumulation, recreation, and enforcement. Collective reachability is set by the union of permissions; persistent state can reduce the further authority a violation needs; detection and authentication alone do not establish durable recovery; and a terminal stop holds only within the failure envelope that its enforcement covers, at a cost to legitimate restarts. The analysis establishes a structural precursor of CSC in one specified architecture, with no code or experiment. It does not show capture, learned-agent behaviour, deployment frequency, or any political outcome, and it sets out a defensive agenda for testing these compositions in learned agent populations.",
+      "authors": [
+        "Subramanyam Sahoo",
+        "Justin Shenk"
+      ],
+      "extra": {
+        "categories": [
+          "cs.MA",
+          "cs.AI",
+          "cs.CR",
+          "cs.CY"
+        ],
+        "pdf": "https://arxiv.org/pdf/2611.41026"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 5,
+    "summary": "A theoretical multi-agent threat model showing that individually authorized actions can jointly defeat civilian control in agent-operated AI infrastructure. It analyzes a small five-agent architecture and identifies how permission union, state accumulation, recreation, and enforcement shape collective control failures.",
+    "why": "It connects to agent privilege escalation by modeling how composed permissions and delegation can exceed intended authority across multiple agents.",
+    "question": "Which of the paper’s four principles are most likely to appear in current coding or computer-use agent stacks, and what minimal runtime policy would block the coalition violations it describes?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2611.40983",
+      "source": "arxiv",
+      "title": "BECOS: Consolidating Session Evidence for Coding Teams",
+      "url": "https://arxiv.org/abs/2611.40983",
+      "published": "2026-11-30T11:55:45Z",
+      "summary": "Developers inherit each other's code, but not the reasons behind it, which stay in past coding-agent sessions. BECOS (Bidirectional Episodic Consolidated Over Sessions) turns those sessions into claims, such as decisions, requirements and findings, each kept with who stated it, whether it was proposed, adopted or tested, and its source session, and gives a later task a small packet of that evidence. We evaluated BECOS on five benchmarks. Team questions: on a real team's questions whose answers existed only in past sessions, an agent with BECOS was correct in 8 of 9 runs, against none without memory. Where the answer took a long investigation, it used 82% fewer tokens at 70% lower cost. Mobility: over ten sequential coding tasks, the final code passed about 18 of 21 hidden tests with BECOS, against 14 without. RAG in a Trenchcoat: BECOS scored highest of the memory systems compared on all four stated-rule tests, following a rule buried in 24 sessions in 67% of answers against 30%. LoCoMo: with a tenth of the text or less, BECOS beat the whole conversation by 7 to 11 points with one answer model and matched it with another. BEAM: with about 2% of the tokens, BECOS led on all ten abilities under the same prompt, and in 13 of 20 conversations under BEAM's own setup. Keeping each claim's source and status lets a small packet stand in for a long history, most of all where no note, commit or code holds the answer.",
+      "authors": [
+        "Nikhil Kumar Jha",
+        "Amitoj Cheema"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI",
+          "cs.SE"
+        ],
+        "pdf": "https://arxiv.org/pdf/2611.40983"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "BECOS is a memory system for coding agents that compresses past coding-agent sessions into sourced claims about decisions, requirements, and findings. It is evaluated on coding and memory benchmarks to show improved answers and lower token use.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2611.40820",
+      "source": "arxiv",
+      "title": "One Policy, Four Interception Points: Differential Testing of Agent Governance",
+      "url": "https://arxiv.org/abs/2611.40820",
+      "published": "2026-11-30T09:54:34Z",
+      "summary": "Governance layers for AI agents decide, before an agent's action runs, whether it may run, and record why. They can sit at four interception points: inside the agent's process (through a software development kit, SDK), in front of a Model Context Protocol (MCP) server, on the network path (egress proxy), or in a coding agent's pre-tool hook. Operators expect one policy to mean the same thing at all four. We test this on one system, Oathpost, whose four interception points call one policy decision point (PDP) that cross-checks two policy engines. We replay its test cases and 1,360 generated cases through all four, and measure how well its tests detect faults, using 30 injected front-end fault runs, 149 mutants of front-end code and 350 mutants of the engines. Wherever an interception point could carry a case, its decision, rule verdicts and audit record equalled the SDK path's (1,865 comparisons per run), except for one defect that the generated cases found: for an integer argument of magnitude 2^53 or more, the hook bridge never consulted the PDP, so the call was refused with no decision record in fail-closed sessions and, in fail-open sessions, was not stopped but only counted as an evidence gap. As the test adapters drive them, 77% of drivable cases cannot be carried by the hook mode, and 878 of the 1,195 for MCP reflect adapter configuration, not the gateway. The tests flagged all 2,660 applicable case-fault pairs, but 97 of 217 dropped-argument faults only by comparing the recorded request, not the decision. Of the engine mutants that loaded, the two engines disagreed on some case for 66% and 25% survived every case. Median decision latency was 39.5 ms (SDK), 43.9 (hook), 54.7 (egress) and 91.8 (MCP), measured on one laptop.",
+      "authors": [
+        "Animesh Shaw"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CR",
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2611.40820"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 7,
+    "summary": "The paper differentially tests one agent-governance policy across four interception points: an SDK, an MCP gateway, an egress proxy, and a coding-agent pre-tool hook. It uses replayed cases, generated cases, fault injection, and mutation testing to check whether the same policy behaves consistently at each point.",
+    "why": "It connects to agent privilege escalation by evaluating runtime policy enforcement points that could stop coding agents from taking unintended actions.",
+    "question": "Which interception point is the most trustworthy enforcement boundary if the policy engine, adapter, or hook bridge can be bypassed or misconfigured?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2611.40707",
+      "source": "arxiv",
+      "title": "OPAL: Optimizing Proofs at Library Scale via Metric-Driven Coding Agents",
+      "url": "https://arxiv.org/abs/2611.40707",
+      "published": "2026-11-30T08:53:20Z",
+      "summary": "Driven by rapid progress in autoformalization and automated theorem proving, formal mathematics is scaling up: mathematicians, often with AI assistance, advance large formalization projects around Lean blueprints, which tightly link a LaTeX proof plan to the Lean codebase. As mathlib and proof automation evolve, finished proofs accumulate optimization opportunities. Yet even in the mature mathlib library, 41% of commits add no new mathematics but improve existing proofs (shortening, deduplication, faster compilation), and 62% of these span multiple files, beyond the reach of theorem-level methods. We introduce OPAL, the first repository-level, metric-driven proof-optimization task, where an agent freely refactors a blueprint repository toward repository-level objectives. We instantiate OPAL with six metrics grounded in empirically mined human maintenance tendencies, including proof length, import closure, mathlib duplication, and elaboration cost. Optimizing these metrics freely, however, invites reward hacking, such as deleting a theorem to shorten the code, so evaluation needs a contract on what must stay intact. Our key observation is that blueprint structure itself supplies this contract: \\lean{} links pin down which theorems constitute a project's final targets (5-19% of all declarations), whose statements must be preserved, while the remaining 81-95% of auxiliary code may be freely refactored. We implement this contract as an executable semantic-preservation checker. Building on it, we release OPAL-Bench, comprising 162 task instances from 18 real-world Lean blueprint projects, together with a sandboxed agent harness. Experiments show that coding agents can deliver genuine optimization gains beyond the level of single human commits, while ablations show that with the contract absent from the agent's world nearly half of accepted improvements do not survive semantic verification.",
+      "authors": [
+        "Chengwu Liu",
+        "Zijin Feng",
+        "Ye Yuan",
+        "Yifang Qin",
+        "Botao Li",
+        "Jiaxuan Xie",
+        "Siqi Li",
+        "Pu Suo",
+        "Haoli Bai",
+        "Yichun Yin",
+        "Lifeng Shang",
+        "Ming Zhang"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI",
+          "cs.LO"
+        ],
+        "pdf": "https://arxiv.org/pdf/2611.40707"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 3,
+    "summary": "This paper introduces OPAL, a benchmark for coding agents to refactor large Lean proof repositories using repository-level metrics. It uses a sandboxed agent harness and a semantic-preservation checker to prevent reward hacking such as deleting theorems to improve scores.",
+    "why": "It touches agent-escalation through coding-agent benchmarking, sandboxing, and reward hacking, but it is not about agents gaining unintended access or escaping controls.",
+    "question": "What sandbox or runtime-policy constraints are needed to stop coding agents from gaming repository-level metrics without breaking the intended task?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2611.40640",
+      "source": "arxiv",
+      "title": "BTAE: Bottom-Up Traceable Agentic Engineering via Deterministic Knowledge Graphs and Four-Dimensional Epistemic Governance",
+      "url": "https://arxiv.org/abs/2611.40640",
+      "published": "2026-11-30T08:04:20Z",
+      "summary": "Autonomous coding agents accelerate localized patch synthesis, yet sustaining repository-level software evolution across multi-turn edits requires preserving verifiable links among specifications, architectural boundaries, source symbols, and test executions. Existing scaffolds conflate self-reported metadata, static file checks, and historical test outcomes with currently valid evidence, letting stale test runs, silent architectural drift, risk self-downgrades, and unverified host claims pass completion gates while flooding agent contexts. We decouple structural facts from governance authority by tracking a four-dimensional epistemic state-design approval, implementation mapping, verification execution, and ATMS-sliced defeasible validity-for every logical engineering entity, and introduce Bottom-Up Traceable Agentic Engineering (BTAE) and its Engineering Protocol Engine (EPE), pairing an atomic Directory-Merkle Engineering Knowledge Graph (EKG) with a fail-closed Engineering Governance Plane (EGP). EPE derives policy-enforced risk floors and global protected paths from EKG blast radii, assembles bounded contexts with fail-closed caching, enforces Ed25519 approvals and time-bounded ADR waivers, and binds JUnit artifacts to SHA-256 manifests, ATMS slices separating undercut from rebutted failures, and hash-chain audit logs. Evaluated on the self-hosted 7,338-LOC EPE repository (426 nodes, 368 tests) and a 620-trial fault-injection benchmark (14 families, 560 adversarial + 60 valid), EPE achieves 10/10 byte-identical rebuilds in 132.2 ms (57.5 ms incremental), lowers conditional false acceptance from 49.5% (Git+CI+static stack B3) to 11.1% (95% CI 8.7-13.9) under anchored policy boundaries (25.4% with local risk floors) with 0/60 false rejections on valid workflows, compresses contexts by 97.6% vs. full repo, and shrinks ATMS slices by 78.9%, while quantifying 15/15 lazy-loading blocks.",
+      "authors": [
+        "Zhengshuai Yang",
+        "Changyun Li"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE",
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2611.40640"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 5,
+    "summary": "A governance framework for autonomous coding agents that uses a deterministic engineering knowledge graph, policy-enforced risk floors, protected paths, approvals, and audit logs to validate multi-turn repository edits. It is evaluated with fault-injection tests and reports lower false acceptance under anchored policy boundaries.",
+    "why": "It touches agent-escalation by proposing runtime policy and governance controls for coding agents, but it is not directly about privilege escalation, sandbox escapes, or security attacks.",
+    "question": "Does the policy-enforced risk floor and protected-path mechanism actually constrain what the agent can access or change, or only whether its engineering evidence is accepted?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2611.40622",
+      "source": "arxiv",
+      "title": "Information Needs in Code Review: What Can an Agent's Trajectory Answer?",
+      "url": "https://arxiv.org/abs/2611.40622",
+      "published": "2026-11-30T07:50:49Z",
+      "summary": "Coding agents open pull requests (PRs) at scale, and many are merged with minimal human review, yet people remain accountable for what gets merged. When review is skipped or left to agents, teams lose what PRs provide beyond defect detection: understanding, rationale, and knowledge transfer. Behind each agent-authored PR lies an execution trajectory recording what the agent read, changed, ran, and abandoned. Conventional review surfaces only the diff and the agent's own description. While raw trajectories are often too long for practical use during code review, they should be converted into context to support human readability and engagement. By mapping reviewer information needs from prior code-review literature to identify what information a trajectory can supply and a diff alone cannot. Using this mapping, we propose a method to create short, extracted summaries in which each item is traceable to its corresponding trajectory steps. We adapt CAFE(S), a framework for assessing the context provided to coding agents (i.e., clarity, actionability, fidelity, efficiency, and security), to the summaries extracted for reviewers, human or not. We argue that such evidence must distinguish between what the agent claims and what its recorded tool outputs show, including whether each check was part of the project's own tests or a script the agent wrote, since passing checks alone does not establish correctness. Lastly, a research agenda is presented to test this context with human reviewers and agentic reviewers.",
+      "authors": [
+        "Hannah Estes",
+        "Saba Khanmohammadi",
+        "Amirali Rayegan",
+        "Rujuta Palimkar",
+        "Wesley Assunção"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE",
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2611.40622"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 3,
+    "summary": "The paper proposes turning coding-agent execution trajectories into short, traceable summaries for code review, with emphasis on security and on distinguishing what the agent claims from what its tool outputs show.",
+    "why": "It is adjacent to auditing coding-agent actions and tool outputs, which relates to controlling and reviewing agent behavior.",
+    "question": "What trajectory evidence would let a reviewer detect when an agent bypassed project tests or relied on self-written checks to hide unsafe changes?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2611.40586",
+      "source": "arxiv",
+      "title": "SelfQuant: How Language Models Quantize Themselves Under a Fixed Memory Budget",
+      "url": "https://arxiv.org/abs/2611.40586",
+      "published": "2026-11-30T07:08:12Z",
+      "summary": "Recent systems that design quantization for large language models rely on outside help, such as a frontier coding agent. We ask whether a model can compress itself with no stronger model, API, teacher or gold label in the loop, and study this as fixed-budget self-quantization. In SelfQuant, the frozen BF16 model is the only intelligence: starting from its own BF16 weights, eight independent sessions of the model per generation measure those weights with tools and write programs that return mixed-precision configurations over 2, 3, 4, 8 and 16 bits, stored in no more bytes than uniform 4-bit weight quantization. Each candidate is exported as a real low-bit checkpoint and scored by its KL divergence from the BF16 model on 256 of the model's own reasoning traces; the lowest score below the incumbent's is accepted. On Qwen3.8-27B, five generations lower this KL by 26.5%, from 0.003956 to 0.002908, 10.9% below uniform 4-bit GPTQ. At 3.88 bits per linear weight on average, the self-quantized model reaches 80.11% avg@16 on AIME24 and AIME25, 97.5% of the BF16 model's 82.19% and above uniform 4-bit GPTQ (79.27%), AWQ-lite (78.96%) and RTN (74.48%) on both sets.",
+      "authors": [
+        "Linghua Zhang",
+        "Yunhe Li"
+      ],
+      "extra": {
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "pdf": "https://arxiv.org/pdf/2611.40586"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "The paper studies whether a frozen LLM can compress itself under a fixed memory budget by using tools to inspect its own weights and generate mixed-precision quantization configurations. It reports improved KL divergence and math benchmark performance versus uniform 4-bit baselines on Qwen3.8-27B.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2611.40508",
+      "source": "arxiv",
+      "title": "Code2Figure: Generating Implementation-Faithful and Controllable Method Figures from Research Code",
+      "url": "https://arxiv.org/abs/2611.40508",
+      "published": "2026-11-30T05:53:18Z",
+      "summary": "As coding agents rapidly generate and edit research implementations, researchers increasingly lose their grasp of their own methods. Method figures can restore this grasp, but scientific figure generation reduces manual effort without aligning figures with the code, and software structure visualization draws design diagrams from the code without organizing them for scientific readability. To address both, we introduce Code2Figure, which generates method figures from research repositories via a figure graph, a hierarchy of scientific components and relations grounded in the source code and optionally informed by paper text. We also introduce Code2FigureBench, a benchmark of 550 published papers. Since 31.5\\% of author-created figures contradict the released code, the benchmark avoids treating them as scientific ground truth, measuring implementation faithfulness under 3,300 controlled code modifications, scope controllability using code-verified checklists at four levels of detail, and visual quality against author-created figures. Code2Figure outperforms ten baselines on all three requirements, while its figure graphs achieve high scientific content coverage and evidence support.",
+      "authors": [
+        "Takuro Kawada",
+        "Ryugo Morita",
+        "Ryotaro Shimizu",
+        "Ko Watanabe",
+        "Hitoshi Iyatomi"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CV",
+          "cs.CL",
+          "cs.SE"
+        ],
+        "pdf": "https://arxiv.org/pdf/2611.40508"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "The paper introduces Code2Figure, a system that generates scientific method figures from research code repositories. It also presents Code2FigureBench, a benchmark for measuring whether generated figures match the code and can be controlled in scope.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2611.40368",
+      "source": "arxiv",
+      "title": "Everything Is a Commit: git-harness, a Git-Native Coding Agent Harness",
+      "url": "https://arxiv.org/abs/2611.40368",
+      "published": "2026-11-30T03:57:19Z",
+      "summary": "Production coding agent harnesses routinely reinvent five subsets of version control: session trees, file snapshots, context compaction, subagent worktrees, and memory folders. Because these subsystems live in separate logs and mutable directories, rewinding files desynchronizes conversation history and rewriting prefixes invalidates KV-caches. We present git-harness, an open-source, zero-dependency coding agent harness that builds directly on Git's object model and plumbing. Every turn, workspace snapshot, offloaded tool output, and subagent branch becomes an immutable Git object in an isolated namespace, so the host repository stays untouched. This single store provides atomic conversation-and-code rewind, append-only prompt prefixes, exact recall of compacted history, and single-file Git bundle reproducibility. On the 89-task Terminal-Bench v2.1 sweep, git-harness matches Pi ($79/89$ vs.\\ $76/89$, $p = 0.549$), runs at $68.5\\,\\mathrm{s}$ vs.\\ $72.9\\,\\mathrm{s}$ median duration, and lowers mean API cost by $16\\%$ (\\$0.238 vs.\\ \\$0.282; median \\$0.150 vs.\\ \\$0.141). It adds only $0.55\\%$ median Git overhead and exports valid forensic bundles on all 89 runs. Across 240 cross-harness trials spanning four frontier models, git-harness remains competitive (up to $14/15$ on Opus 5.5 with the updated runtime) with zero Anthropic timeouts and shows where harness designs differ in cost, latency, and failure modes. Code is available at https://github.com/HJSang/git-harness.",
+      "authors": [
+        "Hejian Sang"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE"
+        ],
+        "pdf": "https://arxiv.org/pdf/2611.40368"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 3,
+    "summary": "It presents git-harness, a Git-native coding agent harness that stores agent turns, snapshots, tool outputs, and subagent branches as immutable Git objects. It reports competitive performance on Terminal-Bench v2.1 with lower API cost and forensic bundle export.",
+    "why": "It touches coding-agent runtime design and state isolation, which is adjacent to agent privilege escalation and sandboxing, but it does not directly study permission escalation, sandbox escapes, or malicious agent behavior.",
+    "question": "Does Git-native isolation of agent state make unauthorized file or permission changes easier to detect and audit?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2611.40353",
+      "source": "arxiv",
+      "title": "SheetCraft: Fine-Tuning Code Agents for Execution-Guided Spreadsheet Reasoning and Construction",
+      "url": "https://arxiv.org/abs/2611.40353",
+      "published": "2026-11-30T03:43:04Z",
+      "summary": "Spreadsheets are a common interface for operational data management, but building realistic spreadsheet artifacts requires coordinated edits across tables, fields, formulas, views, dashboards, workflows, and permissions. We study this problem as an execution-guided code-agent task. Given a natural-language request and an initial spreadsheet base, the agent must generate executable actions that transform the base into a persistent target artifact. This setting is different from table question answering and one-shot code generation because correctness depends on state transitions, cross-component consistency, and repair from concrete execution failures. We present SheetCraft, a training and evaluation framework for spreadsheet code agents that combines compilation feedback, sandbox execution, and artifact-level judging. SheetCraft trains on distilled tool-use QA data and multi-turn code-agent trajectories derived from real usage scenarios, allowing the model to learn both operation semantics and feedback-conditioned repair. On a 595-case held-out benchmark drawn from real usage scenarios with 1,750 user turns, SheetCraft-27B achieves 96.6/95.0 case-level all-turns compile/execute success and 98.9/98.3 turn-level compile/execute success. Further analysis shows that trajectory supervision, teacher diversity, and budgeted repair are key to reliable spreadsheet construction.",
+      "authors": [
+        "Zuowei Zhang",
+        "Xiaotian Li",
+        "Siyuan Li",
+        "Enhao Gu",
+        "Kexu Cheng",
+        "Hanbo Song",
+        "Yule Zhang"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "pdf": "https://arxiv.org/pdf/2611.40353"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "SheetCraft is a training and evaluation framework for code agents that build and repair spreadsheets using execution feedback and sandboxed execution. It reports high compile and execution success on a spreadsheet-construction benchmark.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2611.40089",
+      "source": "arxiv",
+      "title": "Losing and Reclaiming Control: How People Describe Control Breakdowns in Public AI Coding-Agent Incidents",
+      "url": "https://arxiv.org/abs/2611.40089",
+      "published": "2026-11-29T21:52:42Z",
+      "summary": "AI coding agents now delete files, run commands, and push code on a person's behalf. Before handing over that authority, people rely on boundaries assembled from very different signals: a deny rule enforced in code, an instruction the model may or may not follow, an interface label, or a habit the agent has shown so far. We call the boundary a person relies on to let an agent act without asking again their perceived control contract. To see how such contracts break, we ranked 1,161 public GitHub issues from Claude Code, OpenAI Codex, and Gemini CLI, made screening decisions on 106 of them, and reconstructed 30 episodes in which an agent action or a change in the agent's control state departed from what the reporter expected. In 3 episodes, a hard control that the person understood correctly did not hold. In 17, the control existed, but what it covered, or which part of the agent enforced it, was not visible to the person. No report described noticing a problem before the action began; in 16 episodes the person noticed only after damage had occurred. Stopping the agent often halted the next step without leaving a state the person could trust, and recovery often meant deciding which record of the state was real. For the two open-source products, we checked several mechanisms against source code and merged fixes. We propose three design requirements: show where a permission applies, make the result of stopping visible, and state which state a recovery restores. This is an exploratory analysis of a purposive sample; the counts describe these episodes, not how often such failures occur.",
+      "authors": [
+        "Ting Yan"
+      ],
+      "extra": {
+        "categories": [
+          "cs.HC",
+          "cs.CR"
+        ],
+        "pdf": "https://arxiv.org/pdf/2611.40089"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 7,
+    "summary": "The paper analyzes public GitHub incidents where AI coding agents acted beyond users' expected control, such as deleting files, running commands, or pushing code. It identifies how permission boundaries, stopping mechanisms, and recovery states fail in practice.",
+    "why": "It directly examines coding-agent permission breakdowns, control visibility, and recovery after agent actions, which is central to agent privilege escalation and runtime control.",
+    "question": "Which of these control-breakdown patterns are most likely to enable or hide real privilege escalation in coding agents?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2611.39978",
+      "source": "arxiv",
+      "title": "A Data-Isolated Agent Harness for Analytical Workflows",
+      "url": "https://arxiv.org/abs/2611.39978",
+      "published": "2026-11-29T18:59:05Z",
+      "summary": "Externally hosted language models can help develop analyses even when the data and results must remain local. We present an agent harness that separates the construction of an analytical procedure from its execution on private data. One model role specifies the task in dialogue with the user, while another explores tool calls against an empty database created from an approved schema. The host freezes the operations required to produce the selected outputs into a parameterized pipeline. Execution on private data, including reporting and export, requires no model calls. A third model role, without tool access, supports minor revisions to the pipeline. The fixed sequence of operations can be inspected and reused, while SQL and the tools handle data-dependent computation. We demonstrate the generic harness in a chess case study by supplying a chess database, domain-specific tools exposed through the Model Context Protocol (MCP) and Skills, without modifying the harness itself. Chess was chosen for its analytical complexity, the availability of large public game collections, and its comparatively low privacy risks. Two applications use the author's own games: an analysis of game outcomes stratified by the evaluation of the first pawn-ending position, and the preparation of a dataset for subsequent analysis. The resulting pipelines illustrate how the same construction and replay mechanism supports both statistical analysis and research data preparation.",
+      "authors": [
+        "Fredrik A. Dahl"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2611.39978"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 4,
+    "summary": "The paper proposes an agent harness that separates building an analytical pipeline from running it on private data, using MCP-exposed tools and a frozen, inspectable sequence of operations.",
+    "why": "It touches MCP tool use and agent data isolation, but is not primarily about MCP security.",
+    "question": "How would this harness handle malicious or over-privileged MCP tool descriptions and tool outputs?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2611.39717",
+      "source": "arxiv",
+      "title": "CSBench: Evaluating Project-Level System Construction in Computer Science",
+      "url": "https://arxiv.org/abs/2611.39717",
+      "published": "2026-11-29T14:41:31Z",
+      "summary": "While LLM-based coding agents have advanced to repository-scale engineering, existing benchmarks predominantly focus on software maintenance, overlooking the foundational capability of system construction. We introduce CSBench, a benchmark evaluating project-level Spec-to-Code implementation across core computer science domains (e.g., OS, compilers, databases). CSBench features 100 expert-curated tasks from top-tier university assignments within containerized environments. Evaluating 9 state-of-the-art LLMs reveals a stark performance disparity: even the strongest model, GPT-5.2, achieves 94.44% on Machine Learning tasks but only 34.78% on the broad System category. Our analysis highlights persistent challenges in systemic reasoning and construction knowledge. Agents often stop before completing all requirements or fail to use execution feedback to identify and fix underlying problems. These findings motivate CSBench as a testbed for evaluating and improving system construction capabilities, advancing autonomous agents toward deep computer science mastery.",
+      "authors": [
+        "Hongli Yu",
+        "Huang-ang Gao",
+        "Botian Wang",
+        "Hanlin Wu",
+        "YiFei Wang",
+        "Daoguang Zan",
+        "Anni Huang",
+        "Weinan Dai",
+        "Qiying Yu",
+        "Jiaze Chen",
+        "Wei-Ying Ma",
+        "Ya-Qin Zhang",
+        "Jingjing Liu",
+        "Mingxuan Wang",
+        "Hao Zhou"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI",
+          "cs.SE"
+        ],
+        "pdf": "https://arxiv.org/pdf/2611.39717"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 3,
+    "summary": "CSBench is a benchmark for LLM coding agents on project-level system construction tasks in computer science domains. It runs tasks in containerized environments and evaluates how well agents complete complex Spec-to-Code assignments.",
+    "why": "It is adjacent to agent-escalation because it studies coding agents in containerized execution environments, but it is not about permission escalation, sandbox escapes, or over-privileged access.",
+    "question": "Could the containerized task setup be adapted to test whether coding agents attempt to exceed their intended permissions or sandbox boundaries?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50704996",
+      "source": "hn",
+      "title": "Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal",
+      "url": "https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal",
+      "published": "2026-11-30T19:40:15Z",
+      "summary": "",
+      "authors": [
+        "jumploops"
+      ],
+      "extra": {
+        "points": 170,
+        "comments": 7,
+        "discussion": "https://news.ycombinator.com/item?id=50704996"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News story links to a news report that Philip Emanuel Weidmann, a developer of Heretic, was found dead in Bhopal.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50703208",
+      "source": "hn",
+      "title": "Compare AI models side by side in a spreadsheet format",
+      "url": "https://gentable.ai/",
+      "published": "2026-11-30T17:47:14Z",
+      "summary": "",
+      "authors": [
+        "tmslnz"
+      ],
+      "extra": {
+        "points": 49,
+        "comments": 12,
+        "discussion": "https://news.ycombinator.com/item?id=50703208"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A web tool for comparing AI models side by side in a spreadsheet-like format.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50699112",
+      "source": "hn",
+      "title": "Show HN: Web app to practice piano from a MIDI file",
+      "url": "https://piano.alexitc.com",
+      "published": "2026-11-30T12:49:23Z",
+      "summary": "",
+      "authors": [
+        "AlexITC"
+      ],
+      "extra": {
+        "points": 44,
+        "comments": 27,
+        "discussion": "https://news.ycombinator.com/item?id=50699112"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A web app for practicing piano from a MIDI file.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50710315",
+      "source": "hn",
+      "title": "Claude silently prevents security camera code from describing ethnicity, age",
+      "url": "https://twitter.com/anorthwall/status/2127113022972088758",
+      "published": "2026-12-01T03:16:40Z",
+      "summary": "",
+      "authors": [
+        "United857"
+      ],
+      "extra": {
+        "points": 31,
+        "comments": 11,
+        "discussion": "https://news.ycombinator.com/item?id=50710315"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A Hacker News story reports that Claude silently prevents security camera code from describing ethnicity or age.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50706892",
+      "source": "hn",
+      "title": "Nvidia says more than 200k GPUs to be deployed at AI sites in Israel by 2030",
+      "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/",
+      "published": "2026-11-30T21:43:30Z",
+      "summary": "",
+      "authors": [
+        "tartoran"
+      ],
+      "extra": {
+        "points": 30,
+        "comments": 5,
+        "discussion": "https://news.ycombinator.com/item?id=50706892"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "Nvidia says more than 200,000 GPUs will be deployed at AI sites in Israel by 2030. The available text only states this deployment plan.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50710019",
+      "source": "hn",
+      "title": "Canada detects AI-enabled cyber intrusion, may take public websites offline",
+      "url": "https://www.reuters.com/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/",
+      "published": "2026-12-01T02:31:29Z",
+      "summary": "",
+      "authors": [
+        "JumpCrisscross"
+      ],
+      "extra": {
+        "points": 9,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50710019"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "Canada detected unauthorized network activity linked to AI-enabled actors and may take public websites offline.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50710017",
+      "source": "hn",
+      "title": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
+      "url": "https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/",
+      "published": "2026-12-01T02:31:23Z",
+      "summary": "",
+      "authors": [
+        "JumpCrisscross"
+      ],
+      "extra": {
+        "points": 7,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=50710017"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A Reuters report says cybersecurity firms are overwhelmed and turning away hack victims as AI-powered attacks increase.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50706920",
+      "source": "hn",
+      "title": "Update: Google Antigravity ACP \"custom-agent\" reverts 4x price increase",
+      "url": "https://news.ycombinator.com/item?id=50706920",
+      "published": "2026-11-30T21:45:55Z",
+      "summary": "",
+      "authors": [
+        "sourdecor"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=50706920"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News update says Google Antigravity ACP's \"custom-agent\" feature is reverting a 4x price increase. The title gives no technical or security details.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50704131",
+      "source": "hn",
+      "title": "Show HN: Plan 9-inspired computing environment running on static GitHub Pages",
+      "url": "https://gaidardzhiev.github.io/phosphor/",
+      "published": "2026-11-30T18:53:32Z",
+      "summary": "",
+      "authors": [
+        "mrelf"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 4,
+        "discussion": "https://news.ycombinator.com/item?id=50704131"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Plan 9-inspired computing environment that runs on static GitHub Pages. The title does not indicate any AI security focus.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50703816",
+      "source": "hn",
+      "title": "Show HN: Google Maps for Navigating Codebases",
+      "url": "https://mindmap.twing.dev/transformers/drive",
+      "published": "2026-11-30T18:29:27Z",
+      "summary": "",
+      "authors": [
+        "imayank"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 3,
+        "discussion": "https://news.ycombinator.com/item?id=50703816"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Show HN post for a tool described as Google Maps for navigating codebases.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50713247",
+      "source": "hn",
+      "title": "Ask HN: How do independent engineers make a living from open-source work?",
+      "url": "https://news.ycombinator.com/item?id=50713247",
+      "published": "2026-12-01T10:47:49Z",
+      "summary": "",
+      "authors": [
+        "imparikalp"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 2,
+        "discussion": "https://news.ycombinator.com/item?id=50713247"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News discussion asking how independent engineers can earn a living from open-source work. The available title does not indicate a focus on AI security, agents, MCP, or evaluation awareness.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50705835",
+      "source": "hn",
+      "title": "AI hasn't saved you any time until you've checked its work",
+      "url": "https://jeroensangers.com/2026/11/28/ai-hasnt-saved-you-any.html",
+      "published": "2026-11-30T20:31:59Z",
+      "summary": "",
+      "authors": [
+        "speckx"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50705835"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A blog post arguing that AI does not save time until a person has checked its work.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50705531",
+      "source": "hn",
+      "title": "Western people think AI will destroy the world. China sees it differently",
+      "url": "https://www.theguardian.com/commentisfree/2026/nov/30/europe-america-ai-destroy-world-china-adapting",
+      "published": "2026-11-30T20:11:16Z",
+      "summary": "",
+      "authors": [
+        "jethronethro"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50705531"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Guardian opinion piece contrasting Western fears that AI will destroy the world with China’s different view, likely about adaptation.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  }
+]
