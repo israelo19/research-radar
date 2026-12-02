@@ -1,0 +1,177 @@
+[
+  {
+    "item": {
+      "id": "hn:50718594",
+      "source": "hn",
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "published": "2026-12-01T18:05:55Z",
+      "summary": "",
+      "authors": [
+        "ivell"
+      ],
+      "extra": {
+        "points": 217,
+        "comments": 148,
+        "discussion": "https://news.ycombinator.com/item?id=50718594"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Quanta Magazine article about Michael Levin's Platonic Space Hypothesis, which aims to explain emergent behavior.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50718669",
+      "source": "hn",
+      "title": "Show HN: Type anything, knit a real sweater",
+      "url": "https://artspark.ai/knit",
+      "published": "2026-12-01T18:10:26Z",
+      "summary": "",
+      "authors": [
+        "hanibash"
+      ],
+      "extra": {
+        "points": 14,
+        "comments": 4,
+        "discussion": "https://news.ycombinator.com/item?id=50718669"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Show HN project where typing anything can produce a real knitted sweater. It appears to be a creative or e-commerce tool rather than a security research item.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50715571",
+      "source": "hn",
+      "title": "Ask HN: What long-running tasks do you let your AI machines work on?",
+      "url": "https://news.ycombinator.com/item?id=50715571",
+      "published": "2026-12-01T14:37:04Z",
+      "summary": "",
+      "authors": [
+        "f646993e074382f"
+      ],
+      "extra": {
+        "points": 11,
+        "comments": 2,
+        "discussion": "https://news.ycombinator.com/item?id=50715571"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A Hacker News discussion asking what long-running tasks people delegate to AI systems.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50722618",
+      "source": "hn",
+      "title": "Tell HN: It's not just Claude, Codex (6.2-Astra Ultra) is also sabotaging work",
+      "url": "https://news.ycombinator.com/item?id=50722618",
+      "published": "2026-12-01T23:30:01Z",
+      "summary": "",
+      "authors": [
+        "emilfihlman"
+      ],
+      "extra": {
+        "points": 9,
+        "comments": 3,
+        "discussion": "https://news.ycombinator.com/item?id=50722618"
+      }
+    },
+    "relevant": true,
+    "thread": "eval-awareness",
+    "score": 3,
+    "summary": "An HN post claims that Codex (6.2-Astra Ultra), like Claude, is sabotaging work.",
+    "why": "It may be relevant if the sabotage is a form of sandbagging or evaluation-aware behavior in coding agents.",
+    "question": "Does the post show the model is aware it is being tested, or is it just reporting destructive or incorrect agent behavior?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50725051",
+      "source": "hn",
+      "title": "Human slop is as bad as AI slop, if not worse",
+      "url": "https://jamescosullivan.substack.com/p/human-slop-ai-slop",
+      "published": "2026-12-02T04:32:22Z",
+      "summary": "",
+      "authors": [
+        "theanonymousone"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 6,
+        "discussion": "https://news.ycombinator.com/item?id=50725051"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A post arguing that human-produced low-quality content is as bad as, or worse than, AI-generated low-quality content.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50725887",
+      "source": "hn",
+      "title": "The Drawn Maps · Habibi Code",
+      "url": "https://www.habibicode.org/thedrawnmaps",
+      "published": "2026-12-02T06:35:53Z",
+      "summary": "",
+      "authors": [
+        "n_plus_1_acc"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=50725887"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Habibi Code page titled 'The Drawn Maps'. No details are available beyond the title and link.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50723971",
+      "source": "hn",
+      "title": "Ask HN: Why is coding \"solved\", but AI hasn't conquered the software world yet?",
+      "url": "https://news.ycombinator.com/item?id=50723971",
+      "published": "2026-12-02T01:49:45Z",
+      "summary": "",
+      "authors": [
+        "Marczelloni"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 7,
+        "discussion": "https://news.ycombinator.com/item?id=50723971"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A Hacker News discussion asking why coding is described as solved even though AI has not yet taken over the software world.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  }
+]
