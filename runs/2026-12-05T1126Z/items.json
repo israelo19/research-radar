@@ -1,0 +1,277 @@
+[
+  {
+    "item": {
+      "id": "hn:50768834",
+      "source": "hn",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "published": "2026-12-05T00:32:42Z",
+      "summary": "",
+      "authors": [
+        "maplet"
+      ],
+      "extra": {
+        "points": 635,
+        "comments": 305,
+        "discussion": "https://news.ycombinator.com/item?id=50768834"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 1,
+    "summary": "A Hacker News story titled 'My OpenAI Dot made a discovery without me asking.' The provided text does not state what the discovery was.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50762625",
+      "source": "hn",
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "url": "https://github.com/weavon/weavon",
+      "published": "2026-12-04T16:03:19Z",
+      "summary": "",
+      "authors": [
+        "deyvium"
+      ],
+      "extra": {
+        "points": 311,
+        "comments": 137,
+        "discussion": "https://news.ycombinator.com/item?id=50762625"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Rust-based document conversion tool that claims to support most Pandoc functionality in a small binary and faster speed, including PDF output without TeX.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50766754",
+      "source": "hn",
+      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+      "url": "https://offlaneai.com/",
+      "published": "2026-12-04T20:58:12Z",
+      "summary": "",
+      "authors": [
+        "MykhailoSailor"
+      ],
+      "extra": {
+        "points": 33,
+        "comments": 17,
+        "discussion": "https://news.ycombinator.com/item?id=50766754"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Show HN post for AI tools that run in the browser using WebGPU without uploading data.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50760200",
+      "source": "hn",
+      "title": "Show HN: Turaen / Local-first AI coding workspace for Windows",
+      "url": "https://turaen.com/",
+      "published": "2026-12-04T13:05:47Z",
+      "summary": "",
+      "authors": [
+        "Aeternexus"
+      ],
+      "extra": {
+        "points": 17,
+        "comments": 3,
+        "discussion": "https://news.ycombinator.com/item?id=50760200"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A Show HN post for Turaen, described as a local-first AI coding workspace for Windows.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50767278",
+      "source": "hn",
+      "title": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
+      "url": "https://superdurable.io/",
+      "published": "2026-12-04T21:39:40Z",
+      "summary": "",
+      "authors": [
+        "qlong-seattle"
+      ],
+      "extra": {
+        "points": 13,
+        "comments": 10,
+        "discussion": "https://news.ycombinator.com/item?id=50767278"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "It is a lightweight durable execution system by SuperDurable. The title says it has zero dependencies.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50763837",
+      "source": "hn",
+      "title": "Ask HN: Will we need gyms for our brains in the age of AI?",
+      "url": "https://news.ycombinator.com/item?id=50763837",
+      "published": "2026-12-04T17:22:09Z",
+      "summary": "",
+      "authors": [
+        "KingOfMyRoom"
+      ],
+      "extra": {
+        "points": 13,
+        "comments": 9,
+        "discussion": "https://news.ycombinator.com/item?id=50763837"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News discussion asking whether people will need mental exercise or 'brain gyms' as AI takes on more cognitive tasks.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50764740",
+      "source": "hn",
+      "title": "Show HN: Pushq – MIT-licensed, self-hostable alternative to BullMQ, GCP Task",
+      "url": "https://pushqueue.dev/",
+      "published": "2026-12-04T18:22:29Z",
+      "summary": "",
+      "authors": [
+        "spidi123q"
+      ],
+      "extra": {
+        "points": 11,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50764740"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "Pushq is described as an MIT-licensed, self-hostable alternative to BullMQ and GCP Task. It appears to be a job or task queue system.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50762807",
+      "source": "hn",
+      "title": "Show HN: Tacit, silent speech headphones that work without calibration",
+      "url": "https://news.ycombinator.com/item?id=50762807",
+      "published": "2026-12-04T16:15:37Z",
+      "summary": "",
+      "authors": [
+        "tbenst"
+      ],
+      "extra": {
+        "points": 11,
+        "comments": 11,
+        "discussion": "https://news.ycombinator.com/item?id=50762807"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Show HN post for Tacit, silent speech headphones that work without calibration.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50766626",
+      "source": "hn",
+      "title": "Email Addresses That Would Be Annoying to Give Out over the Phone (2004)",
+      "url": "https://www.mcsweeneys.net/articles/e-mail-addresses-that-would-be-really-annoying-to-give-out-over-the-phone",
+      "published": "2026-12-04T20:47:43Z",
+      "summary": "",
+      "authors": [
+        "gregsadetsky"
+      ],
+      "extra": {
+        "points": 7,
+        "comments": 2,
+        "discussion": "https://news.ycombinator.com/item?id=50766626"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A 2004 McSweeney's article about email addresses that would be annoying to give out over the phone.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50764484",
+      "source": "hn",
+      "title": "Anthropic, OpenAI Face Formal EU Probes over AI Agent Escapes",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
+      "published": "2026-12-04T18:04:14Z",
+      "summary": "",
+      "authors": [
+        "wslh"
+      ],
+      "extra": {
+        "points": 7,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50764484"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 7,
+    "summary": "A Bloomberg report says Anthropic and OpenAI are facing formal EU probes over AI agent escapes.",
+    "why": "It concerns AI agents escaping intended controls, which is the core of agent privilege escalation.",
+    "question": "What specific escape incidents or regulatory concerns are being investigated?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50765512",
+      "source": "hn",
+      "title": "Ask HN: Is building a SaaS business still worth it?",
+      "url": "https://news.ycombinator.com/item?id=50765512",
+      "published": "2026-12-04T19:19:43Z",
+      "summary": "",
+      "authors": [
+        "speedylight"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 13,
+        "discussion": "https://news.ycombinator.com/item?id=50765512"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News discussion asking whether building a SaaS business is still worthwhile. Only the title is available, so no further details are known.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  }
+]
