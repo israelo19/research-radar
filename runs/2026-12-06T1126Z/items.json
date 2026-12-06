@@ -1,0 +1,377 @@
+[
+  {
+    "item": {
+      "id": "hn:50780204",
+      "source": "hn",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "published": "2026-12-06T02:14:12Z",
+      "summary": "",
+      "authors": [
+        "rexbee"
+      ],
+      "extra": {
+        "points": 189,
+        "comments": 73,
+        "discussion": "https://news.ycombinator.com/item?id=50780204"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "ESA's Gaia mission has released a map of two billion stars in our galaxy and beyond. The story is about an astronomical survey, not AI security.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50773105",
+      "source": "hn",
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "published": "2026-12-05T13:06:08Z",
+      "summary": "",
+      "authors": [
+        "tosh"
+      ],
+      "extra": {
+        "points": 129,
+        "comments": 59,
+        "discussion": "https://news.ycombinator.com/item?id=50773105"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 6,
+    "summary": "OpenAI's mcpfs is an MCP server that provides filesystem tools for agents.",
+    "why": "Filesystem MCP tools are a high-privilege agent tool surface, relevant to over-privileged servers and prompt injection through tool output.",
+    "question": "What permissions and path restrictions does mcpfs expose, and how could malicious tool output or prompts cause unsafe file operations?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50781892",
+      "source": "hn",
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "published": "2026-12-06T07:53:47Z",
+      "summary": "",
+      "authors": [
+        "lucamark"
+      ],
+      "extra": {
+        "points": 96,
+        "comments": 44,
+        "discussion": "https://news.ycombinator.com/item?id=50781892"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "Intel confirms a Hyper-Threading flaw in several CPUs, including Alder, Raptor, and Meteor Lake, according to the title.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50774037",
+      "source": "hn",
+      "title": "Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp",
+      "url": "https://github.com/haschka/qe",
+      "published": "2026-12-05T14:41:55Z",
+      "summary": "",
+      "authors": [
+        "haschka"
+      ],
+      "extra": {
+        "points": 34,
+        "comments": 11,
+        "discussion": "https://news.ycombinator.com/item?id=50774037"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A Hacker News post about a project claiming Qwen3.8-Flash-Next wrote its own inference engine that is twice as fast as llama.cpp.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50776430",
+      "source": "hn",
+      "title": "Collection of AI-checked math and CS formalizations in Lean 4",
+      "url": "https://github.com/google-deepmind/formal-papers",
+      "published": "2026-12-05T18:38:28Z",
+      "summary": "",
+      "authors": [
+        "gmays"
+      ],
+      "extra": {
+        "points": 17,
+        "comments": 2,
+        "discussion": "https://news.ycombinator.com/item?id=50776430"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A collection of math and CS formalizations in Lean 4 that have been AI-checked.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50771404",
+      "source": "hn",
+      "title": "Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements",
+      "url": "https://gitvolt.com/",
+      "published": "2026-12-05T08:17:20Z",
+      "summary": "",
+      "authors": [
+        "francislavoie"
+      ],
+      "extra": {
+        "points": 16,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50771404"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Show HN post announcing GitVolt 2.0, a Git tool rewritten using GPUI for performance improvements.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50778579",
+      "source": "hn",
+      "title": "DeepMind Releases AI-Generated Lean Formalizations of 28,000 Math Papers",
+      "url": "https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers/",
+      "published": "2026-12-05T22:28:08Z",
+      "summary": "",
+      "authors": [
+        "317070"
+      ],
+      "extra": {
+        "points": 14,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=50778579"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "DeepMind released AI-generated Lean formalizations of nearly 28,000 math and computer science papers. It is about formalizing mathematical results with AI rather than agent security.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50779100",
+      "source": "hn",
+      "title": "Why did we not use REST HATEOAS instead of MCP",
+      "url": "https://fieldmappings.com/blog/2026/hateoas-vs-mcp-the-affordances-were-always-there",
+      "published": "2026-12-05T23:26:26Z",
+      "summary": "",
+      "authors": [
+        "joeyguerra"
+      ],
+      "extra": {
+        "points": 12,
+        "comments": 10,
+        "discussion": "https://news.ycombinator.com/item?id=50779100"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 3,
+    "summary": "A blog post titled “Why did we not use REST HATEOAS instead of MCP” asks why REST HATEOAS was not used instead of MCP.",
+    "why": "It touches MCP design, but the title does not indicate a security focus.",
+    "question": "Could HATEOAS affordances change how MCP tools are discovered or trusted?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50781207",
+      "source": "hn",
+      "title": "Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
+      "url": "https://github.com/csa7mdm/a2a-gateway",
+      "published": "2026-12-06T05:17:00Z",
+      "summary": "",
+      "authors": [
+        "csa7mdm"
+      ],
+      "extra": {
+        "points": 10,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=50781207"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 3,
+    "summary": "A Rust gateway for A2A v1.0 and MCP 2.0, advertised with high throughput and low memory usage.",
+    "why": "It is an MCP/A2A intermediary, so it could matter for agent supply-chain security if it mediates agent or tool traffic.",
+    "question": "Does the gateway expose or weaken trust boundaries between agents and tools, and what authentication, authorization, or inspection does it provide?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50780677",
+      "source": "hn",
+      "title": "Chinese hackers used AI to breach US Government systems including FBI, CIA",
+      "url": "https://www.independent.co.uk/news/world/americas/chinese-hackers-cia-fbi-trump-b3097150.html",
+      "published": "2026-12-06T03:39:30Z",
+      "summary": "",
+      "authors": [
+        "extasetoi12"
+      ],
+      "extra": {
+        "points": 10,
+        "comments": 2,
+        "discussion": "https://news.ycombinator.com/item?id=50780677"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A news report says Chinese hackers used AI to breach US government systems, including the FBI and CIA.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50771276",
+      "source": "hn",
+      "title": "Show HN: ChainYourMac – a scrolling window manager for macOS",
+      "url": "https://chainyourmac.com/",
+      "published": "2026-12-05T07:53:41Z",
+      "summary": "",
+      "authors": [
+        "adgan"
+      ],
+      "extra": {
+        "points": 7,
+        "comments": 4,
+        "discussion": "https://news.ycombinator.com/item?id=50771276"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "ChainYourMac is a scrolling window manager for macOS. It appears to be a desktop productivity tool rather than a security or AI research project.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50774786",
+      "source": "hn",
+      "title": "AI notetakers are spreading at work. The legal risks are growing",
+      "url": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
+      "published": "2026-12-05T15:58:10Z",
+      "summary": "",
+      "authors": [
+        "gwu78"
+      ],
+      "extra": {
+        "points": 7,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50774786"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A CNBC article reports that AI notetakers are becoming common in workplaces and that associated legal risks are increasing.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50772430",
+      "source": "hn",
+      "title": "Duolingo is facing a lawsuit from investors who say AI made the app worse",
+      "url": "https://www.fastcompany.com/91652528/duolingo-ai-push-made-app-worse-tanked-stock-lawsuit-says",
+      "published": "2026-12-05T11:31:09Z",
+      "summary": "",
+      "authors": [
+        "gwu78"
+      ],
+      "extra": {
+        "points": 7,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=50772430"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "Investors are suing Duolingo, claiming its AI push made the app worse and hurt the company's stock.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50770324",
+      "source": "hn",
+      "title": "Show HN: Lord of the Maps",
+      "url": "https://alanvillalobos.github.io/lord-of-the-maps/",
+      "published": "2026-12-05T04:40:38Z",
+      "summary": "",
+      "authors": [
+        "alanvillalobos"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 4,
+        "discussion": "https://news.ycombinator.com/item?id=50770324"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Show HN post for a project titled Lord of the Maps. The title suggests a maps-related web page or application.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50779847",
+      "source": "hn",
+      "title": "RAG vs. MCP: Which One Should Your Agent Use",
+      "url": "https://openrouter.ai/blog/insights/rag-vs-mcp/",
+      "published": "2026-12-06T01:14:26Z",
+      "summary": "",
+      "authors": [
+        "teleforce"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50779847"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 3,
+    "summary": "A blog post comparing RAG and MCP as approaches for agents, framed as choosing which one an agent should use.",
+    "why": "It touches MCP, but the title does not indicate security concerns such as tool poisoning or prompt injection.",
+    "question": "Does the post discuss trust boundaries, tool permissions, or risks of MCP tool descriptions?",
+    "attempts": 1
+  }
+]
