@@ -1,0 +1,277 @@
+[
+  {
+    "item": {
+      "id": "hn:50787397",
+      "source": "hn",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "published": "2026-12-06T20:29:13Z",
+      "summary": "",
+      "authors": [
+        "m-hodges"
+      ],
+      "extra": {
+        "points": 347,
+        "comments": 347,
+        "discussion": "https://news.ycombinator.com/item?id=50787397"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "The story says the NSA is considering restrictions on AI-powered cryptography work.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50789257",
+      "source": "hn",
+      "title": "Data centers in space don't work",
+      "url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/",
+      "published": "2026-12-07T00:02:37Z",
+      "summary": "",
+      "authors": [
+        "MaysonL"
+      ],
+      "extra": {
+        "points": 113,
+        "comments": 188,
+        "discussion": "https://news.ycombinator.com/item?id=50789257"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News story titled 'Data centers in space don't work.' It appears to be about the feasibility of space-based data centers.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50790346",
+      "source": "hn",
+      "title": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption",
+      "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
+      "published": "2026-12-07T02:37:57Z",
+      "summary": "",
+      "authors": [
+        "gwu78"
+      ],
+      "extra": {
+        "points": 15,
+        "comments": 9,
+        "discussion": "https://news.ycombinator.com/item?id=50790346"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 1,
+    "summary": "Bitcoin is near its lowest level in almost three years, reportedly hurt by concerns about an AI threat to encryption.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50788153",
+      "source": "hn",
+      "title": "Show HN: Plays – a video player for macOS and Linux that gets HDR right",
+      "url": "https://github.com/velocityzen/Plays",
+      "published": "2026-12-06T21:46:30Z",
+      "summary": "",
+      "authors": [
+        "velocityzen"
+      ],
+      "extra": {
+        "points": 14,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=50788153"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "It is a video player for macOS and Linux that focuses on getting HDR support right.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50790070",
+      "source": "hn",
+      "title": "What are the filter / map / reduce of error handling? – Rye blog",
+      "url": "https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/",
+      "published": "2026-12-07T01:56:20Z",
+      "summary": "",
+      "authors": [
+        "RebelPotato"
+      ],
+      "extra": {
+        "points": 11,
+        "comments": 3,
+        "discussion": "https://news.ycombinator.com/item?id=50790070"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A blog post asking what the filter/map/reduce equivalents are for error handling.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50789458",
+      "source": "hn",
+      "title": "Show HN: WhatUpSF – A web radio app that plays artists performing in SF tonight",
+      "url": "https://www.whatupsf.com/",
+      "published": "2026-12-07T00:32:19Z",
+      "summary": "",
+      "authors": [
+        "krama"
+      ],
+      "extra": {
+        "points": 9,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50789458"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "WhatUpSF is a web radio app that plays artists performing in San Francisco tonight. The available information only identifies it as a local music discovery app.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50787218",
+      "source": "hn",
+      "title": "Show HN: Brood Agent – A code-mode RLM harness built on Elixir",
+      "url": "https://broodagent.com/",
+      "published": "2026-12-06T20:11:18Z",
+      "summary": "",
+      "authors": [
+        "dimgl"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=50787218"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A Show HN post for Brood Agent, described as a code-mode RLM harness built on Elixir.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50785826",
+      "source": "hn",
+      "title": "MTP with nearly no overhead and extra compute cost",
+      "url": "https://x.com/Qvinfor/status/2129627007114002584?a=gx3imp8mxjpyhc0YDG4&s=20",
+      "published": "2026-12-06T17:49:27Z",
+      "summary": "",
+      "authors": [
+        "Dor_frem"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50785826"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "The title says it is about MTP with nearly no overhead and extra compute cost. No further details are available.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50790247",
+      "source": "hn",
+      "title": "AI is changing the labor market – even if it's not killing jobs",
+      "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+      "published": "2026-12-07T02:24:12Z",
+      "summary": "",
+      "authors": [
+        "carpereira"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=50790247"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "The article is about AI changing the labor market, hiring, and workplace roles. It suggests these changes may occur even if AI is not directly eliminating jobs.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50787779",
+      "source": "hn",
+      "title": "Ask HN: Any Prompt Injection?",
+      "url": "https://news.ycombinator.com/item?id=50787779",
+      "published": "2026-12-06T21:10:09Z",
+      "summary": "",
+      "authors": [
+        "NeOchenHorosho"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 2,
+        "discussion": "https://news.ycombinator.com/item?id=50787779"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 3,
+    "summary": "An HN ask asking whether anyone has seen or can identify prompt injection, with no further details provided.",
+    "why": "Prompt injection is a core attack surface in MCP and tool security, but the title alone does not specify tools, MCP, or agent workflows.",
+    "question": "If the discussion names a tool, server, or agent workflow, does the injection come from tool output or from user-visible content?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50788541",
+      "source": "hn",
+      "title": "NSA Mulls Curbs on AI Cryptography Research",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-backed-cryptography-work-reuters-says",
+      "published": "2026-12-06T22:29:21Z",
+      "summary": "",
+      "authors": [
+        "gengelbro"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50788541"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "The title says the NSA is considering restrictions on AI-backed cryptography research.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  }
+]
