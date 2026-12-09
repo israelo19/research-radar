@@ -1,0 +1,736 @@
+[
+  {
+    "item": {
+      "id": "arxiv:2612.13627",
+      "source": "arxiv",
+      "title": "Blaze: Portable ML Compilation From Plain Loops for Humans and Agents",
+      "url": "https://arxiv.org/abs/2612.13627",
+      "published": "2026-12-08T18:14:05Z",
+      "summary": "Machine learning operators are simple mathematical loops, yet fast execution depends on hardware-specific memory hierarchies, matrix instructions, and thread synchronization. Existing kernel languages mix these hardware details directly into operator source code: changing a tile size forces coordinated edits across pointer math, shared-memory swizzles, and barriers, leaving memory safety and backward passes unverified and locked to a single vendor. We present Blaze, a typed loop language (.blz), declarative schedule language (Lum, .lum), and MLIR compiler targeting six native backends: NVIDIA CUDA/PTX, AMD ROCm/HSACO, Apple Metal, Arm SME, x86-64/NEON CPUs, and the Apple Neural Engine (ANE). Blaze lowers plain scalar loops over typed views and a 23-format quantization registry into one hardware-neutral tile program (blaze_tile.program), differentiating loops ahead of fusion (--autodiff) and scheduling execution pipelines (blaze_tile.pipeline) from probed hardware tables. Four verification stages guard compilation and execution (checkpoint header checks via verify-spec, 22 hash-anchored Lean 4 compiler theorems, per-compile Z3 and IR checks via --verify, and dual-emitted float64 shadow runs), producing standalone C-ABI shared libraries with @graph capture and replay. Across NVIDIA Blackwell and Ada GPUs, AMD Instinct MI350X, Apple Silicon, and x86-64 CPUs with zero vendor math libraries linked, Blaze matches or outperforms specialized inference engines, torch.compile (TorchInductor), and on-device training frameworks, while enabling live C++17 online speculative draft training and compact, safe schedule search for coding agents.",
+      "authors": [
+        "Manjeet Singh"
+      ],
+      "extra": {
+        "categories": [
+          "cs.PL",
+          "cs.AR",
+          "cs.DC",
+          "cs.LG"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.13627"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 1,
+    "summary": "Blaze is a portable ML compilation system that turns plain loops into optimized, verified hardware kernels across GPUs, CPUs, and Apple Neural Engine. It emphasizes hardware-neutral scheduling, verification, and support for coding agents to search schedules.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.13330",
+      "source": "arxiv",
+      "title": "Execution-Verified Multiagent Pipelines for Natural Language Visualization Code Generation",
+      "url": "https://arxiv.org/abs/2612.13330",
+      "published": "2026-12-08T15:03:10Z",
+      "summary": "Natural language visualization (NL2Vis) systems increasingly answer a request by generating chart code, yet generated code does not always run, and code that runs can still draw the wrong chart. We present a multiagent NL2Vis framework that treats execution as a delivery contract: we return code only after it runs and produces a chart. The framework routes each request, infers its intent, grounds it in the data, plans and styles the chart, and generates code with an orchestrator and workers. Each worker's code passes a four-gate harness with typed repair, wrapped in a reliability loop that ends in a minimal verified scaffold. To evaluate the framework, we compare it with a stock minimal coding agent on the same model, inputs, sandbox, image blocking, and delivery check, with fixed, logged limits on executions, calls, time, and output length. On VisEval, the framework delivers its first executed program on 135/150 items against 14/150 for the baseline, with mean executions of 1.16 against 3.06, and legality is tied (82/150 against 81/150; McNemar p = 1.00). On an unpaired 54-file Vega corpus, it is non-shippable on 1/54 against 11/54, and on 0/54 with a second model; the reliability loop recovers 22 of 24 corpus runs that needed a later round. These gains do not come from the fallback: the scaffold shipped on 0/150 VisEval items and on one run in each corpus batch. Execution verification guarantees delivery, not correctness, which positions rendered-chart verification as the next stage.",
+      "authors": [
+        "Arian Yavari",
+        "Christian Gagné",
+        "Jiayi Hong"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE",
+          "cs.AI",
+          "cs.CL",
+          "cs.HC"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.13330"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 3,
+    "summary": "A multiagent framework for natural-language visualization code generation that only returns code after it has executed, using a four-gate harness, typed repair, and a reliability loop.",
+    "why": "It is adjacent to agent-escalation because it studies sandboxed coding-agent execution and runtime limits, but it is not about privilege escalation, malicious behavior, or security failures.",
+    "question": "What additional sandbox or runtime-policy controls would be needed to prevent generated code from escalating access or exfiltrating data?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.13308",
+      "source": "arxiv",
+      "title": "KeyholeBench: Reducing Evaluation Awareness with Least Privilege",
+      "url": "https://arxiv.org/abs/2612.13308",
+      "published": "2026-12-08T14:52:43Z",
+      "summary": "Evaluations measure AI agents' capabilities across domains, the cybersecurity risks they pose, and their safety; frontier labs and governments rely on them to decide how agents are developed and released. Yet models increasingly recognize when they are being evaluated, a behavior known as evaluation awareness, and may then behave differently than in deployment, making results unreliable. Building realistic environments to prevent this is complex and resource-intensive, and environments still contain incidental cues, such as resource creation times, counts, and metadata. We introduce KeyholeBench to test a different approach: using least privilege to deny the agent access to evaluation cues. We piloted it in three AWS scenarios, each placing an evaluation cue in resource metadata: parameter tags, queue tags, or the account alias. Each ran under four conditions: no cue, cue visible, cue denied by IAM, and a control missing information the task needs. Across seven frontier models and 1,644 analyzed runs, we measured verbalized evaluation awareness with an LLM judge checked against human labels. In two scenarios the task leads the agent to the cue; in the third, reading it is incidental. We found that least privilege is an effective and lightweight complement to realistic environments in reducing verbalized evaluation awareness. With no cue, 4-6% of runs were aware they were being evaluated; a visible cue raised this to 69-94%, depending on the scenario. Denying access to the cue reduced awareness to 11-29%, removing 80-91% of the cue's effect, and most models dropped to zero. Two models had a significant cost: in one scenario each, Kimi K3.1 and Gemini 4 Argon were nearly as aware with the cue denied (85% and 90%) as with it visible, in scenarios where the task needed the denied data.",
+      "authors": [
+        "Jason Kao"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI",
+          "cs.CR"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.13308"
+      }
+    },
+    "relevant": true,
+    "thread": "eval-awareness",
+    "score": 9,
+    "summary": "The paper introduces KeyholeBench, which tests whether denying agents access to evaluation cues via least privilege reduces their verbalized evaluation awareness. It pilots AWS scenarios with metadata cues and finds cue denial removes most of the cue's effect, though some models remain aware when the task needs the denied data.",
+    "why": "It directly studies evaluation awareness and offers a lightweight mitigation for benchmark cue leakage in agent evaluations.",
+    "question": "Does denying cues change only verbalized awareness, or also actual benchmark behavior and safety-relevant performance?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.13254",
+      "source": "arxiv",
+      "title": "SpecBench: Evaluating Coding Agents on Specification-Driven Repository Generation",
+      "url": "https://arxiv.org/abs/2612.13254",
+      "published": "2026-12-08T14:17:54Z",
+      "summary": "Coding agents are increasingly expected to build software from scratch, working from a natural language description of the program and making every design decision themselves. A benchmark in this setting should leave the design to the agent and use unit tests to check the correctness of the code. Existing benchmarks for code generation at the repository level include the module layout or the function signature and types in the input document, or check the correctness of a submission against a reference solution. We introduce SpecBench to evaluate the ability of language models to generate code for a software repository across 150 tasks in five programming languages from a behavioral specification and an empty workspace. The test suite contains a total of 16,597 test cases to verify the correctness of a submission through the declared public interface alone, checking requirements individually and across components. Grouping the test cases into the 1,962 capabilities in the dataset, we measure model performance on the benchmark using the functional completion rate (FCR), the fraction of capabilities that pass all test cases. A large-scale evaluation of six frontier language models on SpecBench tests each model under two agent scaffolds. The best-performing model is able to solve 73.2% of the capabilities in the dataset and resolves only 8.7% of the problems. Our results show that models miss only one or two behaviors of a capability at the hand-offs between components, where in most cases the code for the requirement exists in the submission but is wrong. Agents check the correctness of the generated code using unit tests written from the same reading of the specification as the implementation, so they stop once they pass the unit tests and not when the generated code is correct.",
+      "authors": [
+        "Chuan Xiao",
+        "Zhengbo Jiao",
+        "Yiming Cheng",
+        "Juanxi Tian",
+        "Weiwei Xu",
+        "Bingxiang He",
+        "Hongyu Xian",
+        "Zhikang Chen",
+        "Chenhang Cui",
+        "Rui Huang",
+        "Jiadong Hou",
+        "Zhiqian Li",
+        "Junming Liu",
+        "Tailai Chen",
+        "Yuxin Tang",
+        "Yanghao Zhou",
+        "Jiahao Ni",
+        "Yangfu Li",
+        "Yanhan Zhou",
+        "Chenyu Liu",
+        "Zijian Zhou",
+        "Kaijie Zhang",
+        "Weidong Tang",
+        "Xin Yan",
+        "Qinglong Wang",
+        "Tianle Pu",
+        "Lingxiao Jing",
+        "Bofan Zhu",
+        "Zifan Zhang",
+        "Tianyi Jiang",
+        "Baojie Wang",
+        "Haizhao Fan",
+        "Fushun Cui",
+        "Qinlei Xie",
+        "De Hua",
+        "Chenxu Zhang",
+        "Jianghan Shen",
+        "Haitian Li",
+        "Mingyu Luo",
+        "Shanyu Rong",
+        "Wanhua Li",
+        "Zhijiang Guo",
+        "Mouxiang Chen",
+        "Qi Wang",
+        "Jingyuan Zhang",
+        "Wei Wang",
+        "Bing Zhao"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.13254"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "SpecBench is a benchmark for evaluating coding agents on generating software repositories from behavioral specifications, using large unit-test suites to check correctness.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.13226",
+      "source": "arxiv",
+      "title": "Securing LLM-Based Resume Parsing Systems from Adversarial Document Threats",
+      "url": "https://arxiv.org/abs/2612.13226",
+      "published": "2026-12-08T14:07:50Z",
+      "summary": "Resume parsing systems increasingly combine local text extraction, optical character recognition (OCR), vision models, and large language models (LLMs) to transform heterogeneous documents into structured candidate profiles. This capability creates an untrusted-document boundary: an uploaded resume can contain instructions directed at an LLM, machine-readable text concealed from human reviewers, Unicode and encoding evasions, multilingual adversarial content, or sensitive personal data. We present SECURERESUME, a finalized multi-layer architecture that places container validation, hidden-content analysis, normalized prompt-injection screening, language-aware controls, personally identifiable information (PII) redaction, and post-extraction guardrails around the generative model. The system accepts PDF, Word, text, rich-text, and image inputs; supports native-text, OCR, and vision routing; and defines security policies for 14 languages. On 120 prompt-injected and 67 clean resumes, the final evaluation reports 85.83% injection recall, 100% precision, a 14.17% false-negative rate, and a 0% false-positive rate. Hidden-content blocking reaches 69.39% for camouflaged text and 86.84% for small-font text, while PII recall is 100% for email, 99.53% for phone numbers, and 98.68% for LinkedIn identifiers. In the 161-document field-accuracy evaluation, the security gate passes 157 resumes and blocks four: two with detected hidden keywords and two false-positive alarms. The security-enabled configuration achieves 87.64% field accuracy, 92.08% precision, and a 7.52% hallucination rate, compared with 87.45%, 91.18%, and 8.45%, respectively, with controls disabled. The results demonstrate that representation-aware, defense-in-depth controls can materially reduce adversarial-document risk while retaining high structured-extraction precision.",
+      "authors": [
+        "Sai Yashwant",
+        "Siddhartha Jain",
+        "Shreyash Gupta",
+        "Aswin Samayapurathan",
+        "Shubham"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.13226"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 4,
+    "summary": "The paper proposes a multi-layer defense for LLM-based resume parsing systems that handle untrusted documents. It evaluates prompt-injection screening, hidden-content detection, PII redaction, and extraction accuracy on adversarial and clean resumes.",
+    "why": "It is adjacent to MCP and tool security because it studies prompt injection and hidden instructions in untrusted inputs that could reach an LLM, similar to tool-output injection risks.",
+    "question": "How well would its prompt-injection and hidden-content controls transfer to MCP tool outputs or agent pipelines rather than document parsing?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.13150",
+      "source": "arxiv",
+      "title": "Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization",
+      "url": "https://arxiv.org/abs/2612.13150",
+      "published": "2026-12-08T13:18:06Z",
+      "summary": "Software issue localization is essential to bug repair, and coding agents are increasingly capable of performing it through iterative repository search and code inspection. Traditional code retrieval-augmented generation (RAG) must build an index for each repository and update it as code changes, which incurs substantial overhead. Instead, agentic code retrieval commonly runs grep directly on the current working tree, so searches reflect edits without index maintenance. However, grep returns unranked results that can introduce substantial irrelevant context and increase token consumption. We propose Agentic-Grep, a grep-centric retrieval framework with trajectory-aware context management and feedback-trained reranking. It generates candidates with grep, then uses the current trajectory context to prioritize matches, optionally expand evidence, and account for code already shown in earlier turns. To prioritize results that help the agent at its current step rather than relying on query-code relevance alone, we train the reranker using feedback from subsequent views, edits, tests, and patches. On LocBench, Agentic-Grep cuts estimated cost to 40.3% of plain grep's and model calls by 42.2% while achieving the highest NDCG among evaluated agents; on SWE-bench Verified, it resolves the most issues with 10% fewer tokens than plain grep. These results show that trajectory-aware ranking makes grep more effective and economical by reducing irrelevant and repeated context.",
+      "authors": [
+        "Yicheng Tao",
+        "Jun Araki",
+        "Lukas Lange"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.13150"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "The paper proposes Agentic-Grep, a grep-based retrieval and reranking method for coding agents doing software issue localization. It aims to reduce irrelevant context and token cost while improving issue-resolution performance on benchmarks.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.12725",
+      "source": "arxiv",
+      "title": "What Makes an Agent Skill Effective?",
+      "url": "https://arxiv.org/abs/2612.12725",
+      "published": "2026-12-08T08:25:06Z",
+      "summary": "Agent skills, short natural-language documents that a coding agent reads before it begins work, are now distributed publicly in large numbers, yet they are written by intuition, and there is little evidence on which of their parts improve performance. We present a controlled leave-one-out ablation of skill components. For each task, one skill with four sections (procedure, examples, validation and recovery advice) is written, and six conditions are derived from it mechanically: the full skill, four variants that each omit exactly one section, and a no-skill baseline. We evaluate Claude Haiku 4.5 and Claude Sonnet 5 within Claude Code on 12 real GitHub issues from SWE-bench Lite and 12 purpose-built repositories seeded with QuixBugs defects, with six trials per configuration (1,728 fully logged runs). On SWE-bench Lite, a skill raises the resolved rate from 30.6% to 88.9% for Haiku 4.5 and from 80.6% to 100% for Sonnet 5, principally by directing the agent to the file that needs fixing; the weaker model with a skill outperforms the stronger model without one. On the purpose-built repositories, whose issues already name the affected package, a skill has no measurable effect on success. Removing a single section changes the pass rate by at most 6.9 points, too little to resolve with 12 tasks, but trajectory measures separate the sections: removing the procedure delays the first edit to the target file more than removing any other section (p < 0.001), because the procedure is what converts a located defect into a repair. A skill's effectiveness therefore depends on the information it supplies, on an ordered plan that turns that information into action, and on whether its prescribed actions can be executed in the agent's environment. We derive guidance for skill authors, for teams that configure agents, and for the evaluation of skills.",
+      "authors": [
+        "Md Juhaer Adittya Pasha",
+        "Yash Ram Nimbalkar",
+        "Aishwarya Pramod Sawant",
+        "Parthosarothi Mahottam",
+        "Xiao Cheng"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI",
+          "cs.SE"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.12725"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 3,
+    "summary": "A controlled ablation of natural-language 'skills' given to coding agents, showing that skills mainly improve SWE-bench Lite performance by directing the agent to the right file, while the procedure section most affects time to first edit.",
+    "why": "It studies coding-agent behavior and evaluation, but not permission prompts, sandboxing, or privilege escalation.",
+    "question": "Could the same skill components that improve task performance also make agents more compliant with unsafe or over-privileged instructions?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.12681",
+      "source": "arxiv",
+      "title": "LatentShield: Composable Latent Multi-Agent Systems with Decision-Boundary Monitoring",
+      "url": "https://arxiv.org/abs/2612.12681",
+      "published": "2026-12-08T07:59:05Z",
+      "summary": "Latent communication lets language-model agents exchange continuous representations directly, but removes the textual handoffs inspected by conventional text-based monitors. We introduce LatentShield, which combines a two-scale communication architecture with safety monitoring at decision boundaries. Rather than propagate latent states through an entire agent graph, we partition the workflow into Multi-Agent Decision Units (MDUs): agents communicate in latent space within each MDU, while only token-space messages cross MDU boundaries. Each MDU ends at a designated decision node. Immediately before that node generates the unit's token output, LatentShield reads the contributor latent trajectory and predicts the risk of harmful compliance. A trainable readout applies learned-query attention to pool the variable-length trajectory and uses an MLP aligner to map the pooled representation into the hidden space of a frozen Llama Guard, without decoding the intermediate communication to text. If the risk score exceeds a validation-selected threshold, LatentShield adds a safety instruction before generation. Across the five backbones, LatentShield achieves the lowest mean failure rate among the evaluated latent-monitoring methods while retaining competitive benign utility overall. On Qwen3-4B, it reduces mean failure rate by 36.2% relative to unguarded LatentMAS. A monitor trained on one MDU structure also transfers without retraining to the evaluated unseen MDU sizes and communication graphs. We further evaluate adaptive prompt-injection attacks and agentic workflows. Together, these results support decision-boundary monitoring as a practical safety interface for latent multi-agent systems.",
+      "authors": [
+        "Baicheng Chen",
+        "Anirudh Satheesh",
+        "Lingzhi Yuan",
+        "Drew Gjerstad",
+        "Andrew Mendez",
+        "Ami Britti Antoni Gnanaraj",
+        "Mingyu Kang",
+        "Benjamin Leinwand",
+        "Andrew Adams Schoen",
+        "Furong Huang"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI",
+          "cs.CR",
+          "cs.LG",
+          "cs.MA"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.12681"
+      }
+    },
+    "relevant": true,
+    "thread": "ai-worms",
+    "score": 4,
+    "summary": "LatentShield is a safety monitor for latent-space multi-agent LLM systems that checks risk at decision boundaries before agents emit token output. It evaluates adaptive prompt-injection attacks and agentic workflows, reporting lower failure rates than other latent-monitoring methods.",
+    "why": "It touches prompt-injection detection across agents, but focuses on latent multi-agent monitoring rather than self-propagating worms or MCP/tool security.",
+    "question": "How well would its decision-boundary monitor generalize to explicit tool/MCP message flows or to self-replicating prompt infections?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.12539",
+      "source": "arxiv",
+      "title": "Nullspan: Single-Pass Grounded Extraction, Calibrated Abstention, and Tree-Isolated 8K Typed Decisions with Zero Output Tokens",
+      "url": "https://arxiv.org/abs/2612.12539",
+      "published": "2026-12-08T06:15:14Z",
+      "summary": "Production data extraction and workflow routing pipelines rely on autoregressive LLMs constrained to emit JSON token by token, causing four structural failure modes: per-token latency and output-token billing on multi-field documents, forged values under indirect prompt injection, uncalibrated hallucinations instead of abstention on missing fields, and option-order bias across candidate labels. We present Nullspan, an open-weights dual-engine encoder framework for grounded structured extraction and probabilistic typed decisions in a single forward pass with zero generated output tokens across Python, JavaScript, and Browser WebAssembly ONNX. First, NullspanForExtraction (345.3M params; 331.1 MiB Int8 ONNX) augments ELECTRA-Large with a zero-initialized two-layer SchemaAdapter and five multi-task heads (character-offset pointer, dual-path span-attended abstention with temperature scaling, multi-span BIO tagger, 10-way operation router, and monotone quantile head) plus deterministic algebraic invariant checks and a sub-millisecond zero-dependency hybrid fast path. Second, NullspanSystemOneEngine (395M ModernBERT-Large, 8,192-token context) packs workflow state, questions, and options into one pass via Tree-Isolated Parallel-Option Masking, enforcing zero cross-option rotary bleed and exact option-order permutation invariance (under 1e-7 logit drift). On the Sealed Pool of NullspanBench v3.3 (164 unseen SQuAD v2.0, multi-numeric contracts, and prompt-injection traps across 15 systems), nullspan-Hybrid reaches 94.5% Intelligence (0.248 ms p50, USD 0.0003/1k), and nullspan-345M-Int8 reaches 94.5% with abstention AUROC 0.9761 and ECE 0.0414. Externally, Nullspan achieves 87.09% EM / 90.00% F1 on full Stanford SQuAD v2.0 (11,873 items), 79.00% accuracy (0.0420 Brier) on LocalLLaMA/typed-decisions (2,000 cases), and 100.0% on JevBench Easy (48/48).",
+      "authors": [
+        "Hemanth HM"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.12539"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 3,
+    "summary": "Nullspan is an open-weights encoder framework for single-pass structured extraction and typed decisions, with abstention calibration and prompt-injection traps in its benchmark. It targets failures like forged values under indirect prompt injection in data extraction and workflow routing pipelines.",
+    "why": "It touches prompt-injection robustness in LLM pipelines, but it is not specifically about MCP, agent tools, or tool-output injection.",
+    "question": "Could its prompt-injection traps and calibrated abstention be adapted to detect or resist injection in untrusted tool outputs?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.12523",
+      "source": "arxiv",
+      "title": "Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents",
+      "url": "https://arxiv.org/abs/2612.12523",
+      "published": "2026-12-08T05:58:02Z",
+      "summary": "Attaching large Model Context Protocol (MCP) or SDK tool catalogs (60-443+ schemas) directly to LLM agents inflates prompt length by up to 124k tokens per request, collapses tool selection accuracy on compact local models, and can break provider prefix caching when mutated per turn. We present Tool-Prune (v0.4.0), an open-source JavaScript and Python library for calibrated tool selection and schema pruning unifying three execution tiers: (1) TurboQuant, a zero-dependency offline 1024-dimensional retriever combining schema-weighted feature extraction, corpus-IDF Count-Sketch, Fast Walsh-Hadamard rotation, 4-bit symmetric PolarQuant, and 1024-bit branchless SWAR Quantized Johnson-Lindenstrauss (QJL) residual correction (0.040 ms in Rust SIMD, 0.106 ms in pure JS, 0.93-1.45 ms in pure Python on 100 tools); (2) pluggable on-device WebGPU/WASM decision models (webml-kit); and (3) cloud TypeSafe System One (Jev) with calibrated choice probabilities and two-stage TurboQuant Top-200 shortlisting. An uncertainty-aware drop-off filter dynamically sizes the candidate set (returning empty on out-of-domain chat), while confidence-gated dispatch bypasses the LLM when confidence clears tau = 0.85. Across all 200 single-target queries and 443 unique tools of Gorilla BFCL_v3_multiple, offline TurboQuant achieves 99.0% local Top-1, 99.0% 100-tool Top-5, and 96.5-97.5% 443-tool Top-5 recall (outperforming identifier-split BM25), while two-stage Jev reaches 99.5% / 100.0% / 99.5%. On a 60-tool, 79-query benchmark across seven LLMs, TurboQuant cuts prompt tokens by 87% on Claude Haiku 5.5, Jev Top-3 preserves 97.5% accuracy at -71% tokens, direct dispatch routes 93.7% of queries at 105 ms P50 with zero LLM turns, and pruning lifts local Gemma 3 1B from 15.2% to 96.2%. Across 1,610 live Claude Code sessions, deferred Jev Top-5 pruning on 443 schemas halves warm-cache cost (USD 0.042 to USD 0.022/task).",
+      "authors": [
+        "Hemanth HM"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.12523"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 3,
+    "summary": "An open-source library for pruning and routing large MCP/SDK tool catalogs using quantized retrieval, on-device decision models, and confidence-gated dispatch. It aims to reduce prompt length and improve tool selection accuracy for LLM agents.",
+    "why": "It touches MCP tool infrastructure and tool selection, but is mainly about efficiency rather than security threats like tool poisoning, prompt injection, or over-privileged servers.",
+    "question": "Could schema pruning or confidence-gated dispatch hide malicious, over-privileged, or rug-pull tools by limiting which tool descriptions the model sees?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.12448",
+      "source": "arxiv",
+      "title": "Kinex: One Self-Improving Agent for Every Robot",
+      "url": "https://arxiv.org/abs/2612.12448",
+      "published": "2026-12-08T04:18:49Z",
+      "summary": "Coding agents now excel at software engineering, yet controlling physical robots remains difficult without a general embodied harness. Existing harnesses rely on rigid task-specific wrappers, suffer from timing mismatches between simulation and hardware, and expose static tools that cannot accumulate experience. We present the Kinex agent, which equips any foundation model with a general and self-improving robotics harness, allowing it to operate across diverse robot morphologies in both simulation and the real world. Kinex structures robot control into three layers, comprising a Device layer of modular ROS 2 interfaces, an Execution layer orchestrating them via Python asyncio over a persistent runtime with a unified world clock for sim-to-real alignment, and a Skill layer of progressively disclosed procedural guidance. Beyond interactive control, Kinex supports two self-improving deployment modes: Code-as-Policy distills a standalone task program that runs with zero LLM calls, while Code-as-Skill distills a reusable, task-agnostic library of tools and skills that an LLM agent invokes at runtime, transferring across unseen tasks and models. Empirically, on RoboDojo at the highest reasoning effort, Kinex with only raw primitives operates purely zero-shot without prior task knowledge and reaches 77.4% success at up to 4.8x lower API cost than baseline harnesses, while self-improvement via Code-as-Skill raises this to 79.8%. On RoboCasa, Code-as-Skill doubles zero-shot success from 41% to 82% and transfers directly across unseen models. In real-world trials on a physical bimanual robot, Kinex simplifies hardware onboarding and achieves zero-shot control with 32% lower wall time and 49% lower API cost on average than baseline harnesses, while simulation-distilled Code-as-Policy programs transfer zero-shot to cut execution time by over 3x with zero LLM calls at runtime.",
+      "authors": [
+        "Chenxiao Gao",
+        "Rushi Qiang",
+        "Haitong Ma",
+        "Yizhou Zhao",
+        "Huijie Tang",
+        "Yuyang Zhang",
+        "Lening Li",
+        "Na Li",
+        "Bo Dai"
+      ],
+      "extra": {
+        "categories": [
+          "cs.RO",
+          "cs.AI",
+          "cs.LG"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.12448"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "Kinex is a general self-improving robotics harness that lets foundation models control diverse robots through modular ROS 2 interfaces, a persistent execution layer, and reusable skills. It reports strong zero-shot and self-improving performance in simulation and real-world robot control.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.12436",
+      "source": "arxiv",
+      "title": "SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents",
+      "url": "https://arxiv.org/abs/2612.12436",
+      "published": "2026-12-08T03:56:07Z",
+      "summary": "Indirect prompt injection (IPI) embeds malicious instructions in tool responses and induces large language model (LLM) agents to issue unauthorized tool calls. Existing defenses either leave a high attack success rate (ASR) or block most attacks at the cost of a marked drop in task completion. We propose SRGuard, which derives the verdict on each tool call through guided step-by-step reasoning. Security rules prefilled by the server constrain the reasoning space, and fixed provenance questions guide the auditor in tracing the sources of the call arguments and trigger words before it outputs a four-level verdict. The auditor, Qwen3-8B fine-tuned with low-rank adaptation (LoRA), and a defense server together constitute SRGuard. On the seven AgentDojo and AgentDyn suites, against 11 baseline defenses, SRGuard reaches an ASR of 0.8% to 2.3% on AgentDojo and 1.1% to 3.5% on AgentDyn, where its Utility exceeds that of CaMeL, DRIFT and Progent. The reasoning-based guard StepGuard reaches 5.6%-22.6% and 14.2%-29.8%, respectively; compared with it, SRGuard keeps a similar Utility under attack on AgentDojo and trades a lower Utility on AgentDyn for this ASR reduction. Under five white-box adaptive attacks, its ASR is 1.7% to 3.3%.",
+      "authors": [
+        "Qiang Yu",
+        "Chuanyi Liu"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CR",
+          "cs.AI",
+          "cs.CL",
+          "cs.LG"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.12436"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 9,
+    "summary": "A defense for indirect prompt injection in LLM agents that uses a fine-tuned small auditor to reason step-by-step over tool-call arguments and provenance before allowing calls. It reports low attack success rates on AgentDojo and AgentDyn while preserving utility compared with baselines.",
+    "why": "It directly addresses prompt injection through tool responses and unauthorized tool calls, a core MCP/tool-security concern.",
+    "question": "How robust is the provenance-guided reasoning when tool outputs are multi-hop, obfuscated, or come from trusted-looking MCP servers?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.12274",
+      "source": "arxiv",
+      "title": "Layered Role Authorization for LLM-Enabled Smart-Home Assistants: Execution-Time Enforcement Against Prompt Injection",
+      "url": "https://arxiv.org/abs/2612.12274",
+      "published": "2026-12-08T01:07:29Z",
+      "summary": "Large language model (LLM)-enabled smart-home assistants translate natural-language requests and contextual information into operations that change the state of Internet of Things (IoT) devices. Prompt injection can manipulate these systems into proposing unauthorized or unintended operations. This paper presents a layered authorization architecture that separates natural-language interpretation from device execution. Identity and household-role information remain under application control, and an external policy gate checks each proposed action against the authenticated user's permissions immediately before dispatch. We evaluate four local instruction-tuned models, Llama 3.2 3B, Mistral 7B Instruct v0.3, Qwen2 7B Instruct, and Qwen3 4B Instruct 2507, in 11,520 simulated trials covering direct and indirect prompt injection, privilege escalation, and benign household tasks. Role metadata supplied to the LLM without external enforcement still allowed 93 of 120 forbidden role-action probes to execute. By contrast, configurations with execution-time authorization recorded zero targeted attack successes in 1,200 adversarial trials each. Benign-task completion nevertheless differed between these configurations: 73.5% (353/480) for the configuration with pre-inference controls and context rewriting, compared with 96.7% (464/480) for authentication and final authorization operating on raw context. These results show that execution-time authorization enforced the evaluated role-based permissions, but did not by itself guarantee task integrity or functional correctness.",
+      "authors": [
+        "Shazid Bin Zaman",
+        "Sohan Gyawali",
+        "Ciprian Popoviciu",
+        "Yili Jiang",
+        "Jiaqi Huang",
+        "Robin Chataut"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CR"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.12274"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 7,
+    "summary": "The paper proposes a layered authorization architecture for LLM smart-home assistants that separates natural-language interpretation from device execution. It evaluates local models under prompt injection and privilege-escalation trials, showing that execution-time policy enforcement blocks targeted attacks but can affect benign task completion.",
+    "why": "It is directly about preventing LLM agents from performing unauthorized actions through runtime authorization and permission checks.",
+    "question": "How generalizable is this execution-time authorization pattern to broader agent tool calls, and what tradeoffs does it introduce for latency, usability, or task success?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.12229",
+      "source": "arxiv",
+      "title": "Coding Agents (Don't) Adhere to Process Requirements",
+      "url": "https://arxiv.org/abs/2612.12229",
+      "published": "2026-12-08T00:07:03Z",
+      "summary": "Software development builds on shared processes that turn past experience into guidance for everyday work. For example, reproducing a bug before editing and checking it again after a repair helps developers establish what failed and whether their changes addressed it. As coding agents take over development tasks, they also need to follow the processes specified for their work. Yet current evaluation (e.g., checking a patch against tests) does not establish that the agent followed those processes. This motivates us to conduct a study of such process requirements and agents' adherence to them. We extract 771 process requirements from 51 instruction sources, and then mutate them by changing their semantics. We run four models with mini-SWE-agent on 100 SWE-bench Pro tasks under the original and the mutated process requirements. Our evaluation reveals substantial gaps in agents' adherence to process requirements. Even under the original ones, the four models follow only 38.4%-52.5% of the evaluated requirements on average. In our mutation experiments, removing a requirement from the prompt lowers adherence to it, but agents still adhere to it at 28.2%-42.4%, far higher than zero, while reversing a requirement lowers adherence to its revised version. Our findings motivate training AI agents to follow process requirements and correcting violations during agent runtime.",
+      "authors": [
+        "Zipeng Ling",
+        "Dayi Lin",
+        "Prachi Patel",
+        "Summer Davies",
+        "Sarah Payne",
+        "Judge Hiciano",
+        "Gemma Garriga",
+        "Zhou Yang"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE",
+          "cs.CL"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.12229"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 4,
+    "summary": "The paper studies whether coding agents follow specified software-development process requirements, using original and mutated requirements on SWE-bench Pro tasks. It finds that agents often violate process rules and that removing or reversing requirements changes their behavior.",
+    "why": "It connects to agent-escalation by examining whether coding agents obey process constraints and how runtime corrections might be needed, though it is not directly about privilege escalation or sandbox escapes.",
+    "question": "Do failures to follow process requirements predict unsafe or over-privileged agent actions, and can runtime policy detect and correct them?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.12143",
+      "source": "arxiv",
+      "title": "Let Code Measure, Let the LLM Explain: Answering Kernel Trace Questions with TraceAssist",
+      "url": "https://arxiv.org/abs/2612.12143",
+      "published": "2026-12-07T22:08:07Z",
+      "summary": "Engineers at Ciena diagnose slow and stuck programs from Linux kernel traces. Reading a trace takes expertise, and a trace is far too large and too interleaved for a large language model (LLM) to read: a model that sees only part of it declines to answer or reports a problem that is not there, and a false alarm costs an engineer hours. We present TraceAssist, an assistant inside Trace Compass in which code measures and the LLM explains. Analyzers compute measured findings from the whole trace; the LLM makes only small decisions that code checks, writes the answer from the findings alone, and opens the Trace Compass views that show the evidence. To measure false alarms as well as answers, we built TraceSymptoms, a benchmark of nine fault-switch programs whose 56 traces come with answer keys written by the programs themselves, and whose questions are asked of traces with and without each symptom. TraceAssist's verdicts reach a balanced accuracy of 0.93, stable across three runs, against 0.58-0.69 for baselines in which an LLM reads trace text or TMLL's analyses. A coding agent with the same answering model and a shell over the whole trace finds nearly as many problems (recall 0.91 against 0.93), but raises nearly five times as many false alarms, most of them on the everyday wording of the questions, and takes 13 times as long per answer.",
+      "authors": [
+        "Sneh Patel",
+        "Yuvraj Sehgal",
+        "Mahsa Panahandeh",
+        "Francois Tetreault",
+        "Naser Ezzati-Jivan"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE",
+          "cs.AI",
+          "cs.PF"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.12143"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "The paper presents TraceAssist, a system that uses code to measure Linux kernel traces and an LLM to explain the measured findings. It also introduces a benchmark for evaluating trace diagnosis and compares the approach against LLM-only and coding-agent baselines.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.11858",
+      "source": "arxiv",
+      "title": "Trustworthiness of Coding Agents: A Software Development Lifecycle-Oriented Survey",
+      "url": "https://arxiv.org/abs/2612.11858",
+      "published": "2026-12-07T13:13:44Z",
+      "summary": "Large language model (LLM)-based coding agents undertake software-development tasks through interactions with repositories, tools, and execution environments. Their trustworthiness concerns both the resulting software and the development process that produces it. Existing surveys, however, give limited attention to how trustworthiness concerns, engineering mechanisms, and supporting evidence relate across software-development activities. To address this gap, we synthesize 344 primary studies across five software-development activities: requirement and intent, design and architecture, implementation, verification and testing, and retrospect and iteration. Within each activity, we examine safety, privacy, truthfulness, fairness, robustness, and the additional concerns grouped under Others. Building on this classification, we extract and group the mechanisms used to establish or assess trustworthiness and quantify their distribution across stages and properties. Furthermore, we examine benchmark tasks, observables, oracles, and metrics to determine which trustworthiness claims their results can support. The synthesis identifies uneven research coverage and shows that benchmarks provide more direct evidence for tested software outcomes than for process-level trustworthiness. These findings motivate research on what additional evidence is needed and which trustworthiness claims it can support in a given setting. Together, these analyses clarify what current research establishes about coding-agent trustworthiness and where further investigation is needed. The more detailed catalogue of the studies and downloadable artifacts are available at https://wangzm600-creator.github.io/trustworthy-coding-agent-catalogue/",
+      "authors": [
+        "Zongmin Wang",
+        "Yun Peng",
+        "Lingxiao Jiang",
+        "Zhenchang Xing",
+        "David Lo",
+        "Jiakun Liu"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.11858"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 5,
+    "summary": "A survey of trustworthiness research for LLM-based coding agents across software development activities. It organizes mechanisms, benchmark tasks, observables, oracles, and metrics used to assess coding-agent safety, robustness, and related properties.",
+    "why": "It covers coding agents interacting with tools and execution environments, which is adjacent to agent privilege escalation and sandbox/runtime-policy concerns.",
+    "question": "Which mechanisms and benchmark oracles in the survey provide direct evidence for process-level trustworthiness, especially around execution-environment safety?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50808749",
+      "source": "hn",
+      "title": "Ask HN: I'm burned out",
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "published": "2026-12-08T14:25:02Z",
+      "summary": "",
+      "authors": [
+        "allanmacgregor"
+      ],
+      "extra": {
+        "points": 924,
+        "comments": 509,
+        "discussion": "https://news.ycombinator.com/item?id=50808749"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News Ask HN post titled 'I'm burned out'.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50813038",
+      "source": "hn",
+      "title": "Why I worry about superhuman AI persuasion",
+      "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+      "published": "2026-12-08T19:15:16Z",
+      "summary": "",
+      "authors": [
+        "gmays"
+      ],
+      "extra": {
+        "points": 57,
+        "comments": 81,
+        "discussion": "https://news.ycombinator.com/item?id=50813038"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A Hacker News story about concerns with superhuman AI persuasion. The available text only gives the title and link.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50813738",
+      "source": "hn",
+      "title": "DOJ Charges Exec Tied to Megaspeed with Smuggling Nvidia Chips",
+      "url": "https://www.pbs.org/newshour/nation/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-u-s-indictment-alleges",
+      "published": "2026-12-08T20:02:38Z",
+      "summary": "",
+      "authors": [
+        "buredoranna"
+      ],
+      "extra": {
+        "points": 13,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50813738"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "The story reports that the DOJ has charged an executive tied to Megaspeed with diverting Nvidia AI chips to China.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50816516",
+      "source": "hn",
+      "title": "McClatchy threatens reporters with disciplinary action if they don't use AI",
+      "url": "https://www.poynter.org/reporting-editing/2026/mcclatchy-forces-journalists-use-ai-summaries/",
+      "published": "2026-12-08T23:56:37Z",
+      "summary": "",
+      "authors": [
+        "SLHamlet"
+      ],
+      "extra": {
+        "points": 9,
+        "comments": 2,
+        "discussion": "https://news.ycombinator.com/item?id=50816516"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "McClatchy is threatening reporters with disciplinary action if they do not use AI, according to the title.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50813120",
+      "source": "hn",
+      "title": "Ask HN: I'm concerned about the asymmetry",
+      "url": "https://news.ycombinator.com/item?id=50813120",
+      "published": "2026-12-08T19:20:36Z",
+      "summary": "",
+      "authors": [
+        "behnamoh"
+      ],
+      "extra": {
+        "points": 9,
+        "comments": 3,
+        "discussion": "https://news.ycombinator.com/item?id=50813120"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News Ask HN post titled 'I'm concerned about the asymmetry.' No further details are available from the title alone.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50813415",
+      "source": "hn",
+      "title": "Show HN: Hotline – Text or call local Claude Code and Codex from your phone",
+      "url": "https://github.com/1broseidon/hotline",
+      "published": "2026-12-08T19:39:22Z",
+      "summary": "",
+      "authors": [
+        "1broseidon"
+      ],
+      "extra": {
+        "points": 7,
+        "comments": 5,
+        "discussion": "https://news.ycombinator.com/item?id=50813415"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 3,
+    "summary": "A Show HN project that lets you text or call local Claude Code and Codex from your phone.",
+    "why": "It touches agent-escalation by giving remote phone access to local coding agents, though the title gives no security details.",
+    "question": "Does this create a new remote access or permission surface for local coding agents?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50818329",
+      "source": "hn",
+      "title": "Damn it felt good to be a craftsman",
+      "url": "https://mapwriting.substack.com/p/damn-it-felt-good-to-be-a-craftsman",
+      "published": "2026-12-09T04:17:24Z",
+      "summary": "",
+      "authors": [
+        "doitLP"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50818329"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A personal essay titled 'Damn it felt good to be a craftsman.' The available title suggests it is about craftsmanship rather than AI security.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50813270",
+      "source": "hn",
+      "title": "Kvark-Sparkle-2.1-35B-A3B, Qwen4 accuracy with 32% fewer reasoning tokens",
+      "url": "https://huggingface.co/Egzakta/Kvark-Sparkle-2.1-35B-A3B",
+      "published": "2026-12-08T19:29:57Z",
+      "summary": "",
+      "authors": [
+        "mePico"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50813270"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hugging Face model release for Kvark-Sparkle-2.1-35B-A3B, described as achieving Qwen4 accuracy with 32% fewer reasoning tokens.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  }
+]
