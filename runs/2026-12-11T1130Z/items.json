@@ -1,0 +1,860 @@
+[
+  {
+    "item": {
+      "id": "arxiv:2612.17336",
+      "source": "arxiv",
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "url": "https://arxiv.org/abs/2612.17336",
+      "published": "2026-12-10T18:59:33Z",
+      "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and video generation models struggle with these tasks. We present an agentic framework for text-driven video motion editing. First, a coding agent measures the motion of the source video as point tracks with vision tools and writes code that turns these source tracks into target tracks for the prompt. We then use a track-conditioned video-to-video model to generate the edited video. The target tracks specify where each tracked point moves, so the model follows the edit instead of inferring it from text. The unchanged tracks preserve the rest of the scene. Finally, a fresh session of the agent reviews the result and, if the user approves, revises the tracks. Experiments on edits to actions, interactions, and physical events show that our method improves edit accuracy and preservation compared with open video editors and commercial video generation models. Project page: https://agentic-video-motion-editing.github.io/",
+      "authors": [
+        "Cheng-De Fan",
+        "Mian-Heng Shan",
+        "Ming-Lun Lee",
+        "Kun-Ru Wu",
+        "Yu-Chee Tseng",
+        "Yao-Chih Lee",
+        "Jia-Bin Huang",
+        "Yu-Lun Liu"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.17336"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "This paper proposes an agentic framework for text-driven video motion editing. It uses a coding agent to create point tracks that guide a video-to-video model in changing actions while preserving the rest of the scene.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.17324",
+      "source": "arxiv",
+      "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+      "url": "https://arxiv.org/abs/2612.17324",
+      "published": "2026-12-10T18:58:45Z",
+      "summary": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the test tube,\" but not that water enters only beneath the running spout or that a filled tube spills when tilted, details a robot can learn only by trying. We present PhysHow, which grounds written procedures into simulation environments where such details become physical experience. From a guide, a coding agent writes the scene, subgoals with safety constraints, and physical interaction rules, and revises them from simulation diagnostics until the environment passes a physical fail-to-pass check. The goal must stay unmet when the robot stays still, and a closed-loop expert must reach it in every sampled scene, so environments are verified without human inspection. PhysHow achieves over 90% physical validity and produces PhysHow-Studio, a collection of 500 environments. Frontier agentic policies achieve at most 28.9% success on the evaluation set, revealing their limited ability to handle the diverse physical tasks. Practice in PhysHow-Studio raises average success across two models on unseen tasks from 25.0% to 37.5%, while expert demonstrations improve a $π_{0.5}$ policy from 0% to 14.5% without human teleoperation. Surprisingly, PhysHow-derived experience also improves real-world robot execution without live human guidance: on tube insertion, two agentic models each succeed in all five trials, compared with three of five for a human-guided baseline, while more than halving mean trial duration. PhysHow paves a way for robots to turn written procedures into physical experience at scale.",
+      "authors": [
+        "Jieneng Chen",
+        "Ruihong Shen",
+        "Chengxin Qian",
+        "Evans Han",
+        "Haowen Zhou",
+        "Sean Wu",
+        "Joshua B. Tenenbaum",
+        "Zhanpeng He",
+        "James Zou",
+        "Jiajun Wu"
+      ],
+      "extra": {
+        "categories": [
+          "cs.RO",
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.17324"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "PhysHow uses a coding agent to turn written procedural guides into verified simulation environments for robot learning. It then evaluates agentic robot policies on these physical tasks and shows that practice in the generated environments improves performance.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.17282",
+      "source": "arxiv",
+      "title": "How AI Agents Refactor, and How We Perceive It",
+      "url": "https://arxiv.org/abs/2612.17282",
+      "published": "2026-12-10T18:45:53Z",
+      "summary": "Artificial intelligence (AI) coding agents are rapidly gaining traction and are increasingly employed across a wide range of software engineering tasks. As AI-assisted refactoring tools become more integrated into development workflows, there remains a limited understanding of how devel- opers articulate their refactoring needs when interacting with these agents in GitHub pull requests (PRs), as well as how AI agents process and respond to such refactoring-related PRs. Aims. To address this gap, our objective is to understand the practice of refactoring in human and AI agent PRs, from what (documentation), why (intent), how (refactoring operation), and finally impact (review effort). Method. This paper investigates PRs created by human developers and five widely-used AI agents, includ- ing OpenAI Codex, Devin, GitHub Copilot, Cursor, and Claude Code, analyzing 11,345 refactoring-related PRs derived from the AIDev dataset. Our method involves text mining GitHub PRs for refactoring-related changes and examining developers' and agents' refactoring practices.",
+      "authors": [
+        "Eman Abdullah AlOmar",
+        "Vaansh Virral Sanghrajka",
+        "Xing Qian",
+        "Anthony Peruma",
+        "Mohamed Wiem Mkaouer",
+        "Christian D. Newman",
+        "Ali Ouni"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.17282"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "This paper studies how human developers and AI coding agents create and handle refactoring-related GitHub pull requests. It analyzes 11,345 PRs from a dataset to compare documentation, intent, refactoring operations, and review effort.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.17230",
+      "source": "arxiv",
+      "title": "Weight Space Misfolding",
+      "url": "https://arxiv.org/abs/2612.17230",
+      "published": "2026-12-10T18:13:20Z",
+      "summary": "Weight space editing changes a neural network's knowledge, behaviour and alignment through direct modification of its weights. Model-mediated weight space manipulation, also known as weight space programming or intra-weight injection, has emerged as a capability of advanced frontier models. While it offers benefits for gradient-free adaptation, it also creates an opportunity for one model to induce unauthorised behaviour in another. We call this weight space misfolding, by analogy with protein misfolding in prion disease, and consider both direct interference and hypothetical onward propagation. The asymmetry between an attacker seeking a harmful intervention, who merely needs to generate the payload attack once, and a defender who needs to find that needle in the haystack of weights, creates an impossible choice for the latter: they can either prohibit weight editing altogether, forfeiting its benefits, or be bound to cover the burden and cost. We develop a threat model and a non-exhaustive taxonomy covering factual substitution, capability denial and selective omission, including offensive uses of selective unlearning, then illustrate it on the basis of three selected case studies using the IWIBench interface. We find that while targeted disruption is possible, the limitations in reliability and functional preservation are significant. While the cases explored in this paper do not demonstrate self-propagation or actual offensive capabilities, it is abundantly clear that the building blocks are present and identifiable in frontier models. While these cases by no means directly establish self-propagation, they show why imperfect editing capabilities can still pose a security risk. We examine defensive approaches, including control of the path from authorised editing to deployment, acceptance and recovery requirements and the implications for physical AI.",
+      "authors": [
+        "Chris von Csefalvay",
+        "Pranav Doma",
+        "Achyuthan Unni Krishnan",
+        "Tamas Foldi"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.17230"
+      }
+    },
+    "relevant": true,
+    "thread": "ai-worms",
+    "score": 6,
+    "summary": "The paper studies model-mediated weight-space editing, where one model can modify another model's weights to induce unauthorized behavior, and calls this threat weight space misfolding. It proposes a threat model and taxonomy, then tests selected cases using IWIBench.",
+    "why": "It is relevant to AI worms because it examines possible onward propagation and identifies building blocks for self-propagating model attacks, even though it does not demonstrate actual self-propagation.",
+    "question": "How detectable and reliable are weight-space payloads compared with prompt-based infections, and what deployment controls would stop them?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.16993",
+      "source": "arxiv",
+      "title": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM",
+      "url": "https://arxiv.org/abs/2612.16993",
+      "published": "2026-12-10T16:03:00Z",
+      "summary": "AI4Code models have made \"vibe-coding\" routine, yet the correctness of AI-generated code still rests on testing, not verification. As agents grow able to draft proofs cheaply, a division of labor emerges: a domain expert architects the system and states each subcomponent's properties, an AI agent drafts the proofs, a human expert audits them against a composition theorem, and an agent assembles the verified components end-to-end. We instantiate this workflow in a brown-field case study of adding Qwen3-30B-A3B Mixture-of-Experts (MoE) inference to nano-vLLM, a pedagogical vLLM fork, which requires composing grouped-query attention (GQA), tensor (TP), expert (EP), and data (DP) parallelism, and a fused-MoE Triton kernel. (1) A verified microbenchmark suite: nine hand-implemented subcomponents, each with an AI-drafted Verus contract specifying shape, dtype, and routing/sharding invariants, machine-checked by Verus and human-audited against the implementation; the artifact is open source. (2) A composition theorem: the composed MoE variants refine a common reference semantics in the Verus model and satisfy four global properties (completeness, disjointness, data-race and deadlock freedom); it certifies two equivalent block-level replacements: a fused Triton kernel for the per-expert FFN loop, and a single all-reduce for three all-to-alls in the EP schedule at dp=1. (3) An agent-composed integration: given the components and their contracts, a coding agent builds the end-to-end nano-vLLM model, matching vLLM's GSM8K accuracy. The certified-equivalent variants yield up to 1.43x end-to-end speedup (1.24x from the fused kernel, 1.15x from the single all-reduce), while production vLLM's hand-tuned kernels remain 1.5-2.6x faster at matched accuracy. This work demonstrates an approach for using AI models to build verifiable critical-system software, such as model inference infrastructure.",
+      "authors": [
+        "Jun Yang",
+        "Wei Zhang",
+        "Kexin Pei",
+        "Shyam Ramji"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI",
+          "cs.PF",
+          "cs.SE"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.16993"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A case study of using AI coding agents to draft formal proofs and assemble verified MoE inference support in a small vLLM fork. It focuses on correctness verification of AI-generated systems code rather than agent security.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.16984",
+      "source": "arxiv",
+      "title": "Can Coding Agents Build Search Engines?",
+      "url": "https://arxiv.org/abs/2612.16984",
+      "published": "2026-12-10T15:59:56Z",
+      "summary": "Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents' capabilities in search engine development and optimization. Search-Engine Bench comprises 47 realistic tasks spanning the modern search stack, including building and optimizing search pipelines, training backbone models, and developing retrieval-augmented generation systems. Each task separates interactive development on public validation data from isolated evaluation on private held-out queries. We further evaluate representative proprietary and open-weight LLMs paired with widely used coding-agent harnesses. Our experimental results show that, although coding agents can produce executable solutions on most runs, substantial limitations remain in adapting to task-specific requirements, balancing search quality against latency and resource constraints, effectively leveraging validation feedback, and generalizing to unseen queries. These findings highlight key directions for advancing coding agents in autonomous search engine development. We publicly release the complete benchmark data and evaluation toolkit to facilitate future research, and welcome community contributions to continuously expand the benchmark.",
+      "authors": [
+        "Jianlyu Chen",
+        "Bingyu Yan",
+        "Haoran Jin",
+        "Niklas Muennighoff",
+        "Jianjin Zhang",
+        "Nan Wang",
+        "Jiahao Wang",
+        "Lei Xiong",
+        "Siqi Bao",
+        "Chaozhuo Li",
+        "Qiwei Ye",
+        "Defu Lian",
+        "Zheng Liu"
+      ],
+      "extra": {
+        "categories": [
+          "cs.IR",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.16984"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "This paper introduces Search-Engine Bench, a benchmark for testing whether coding agents can autonomously build and optimize search engines. It evaluates LLM-based coding agents on realistic search-engine development tasks and finds they can produce executable solutions but struggle with task-specific adaptation, efficiency, and generalization.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.16914",
+      "source": "arxiv",
+      "title": "StackEvolve: Autonomous Optimization of AI Systems with Coding Agents",
+      "url": "https://arxiv.org/abs/2612.16914",
+      "published": "2026-12-10T15:18:43Z",
+      "summary": "Optimizing live distributed AI systems end to end is substantially harder than synthesizing standalone kernels: shared infrastructure drifts, single-run benchmarks are noisy, and faster patches can silently violate numerical or service contracts. We present StackEvolve, a target-agnostic, verification-first framework for autonomous optimization of AI systems with coding agents. Parallel agents coordinate asynchronously across isolated worktrees via file-scoped claim leases, subsystem maps, bounded microprobes, and profile-guided steering, while a frozen four-gate core controls acceptance through static checks, same-node interleaved AB/BA benchmarking with small-sample sequential gating, evidence-only review, and whole-step rollback--returning sealed verdicts and failures solely as read-only context to compound subsequent search. Deployed unchanged across three 8-GPU stacks--verl and Slime for 262k coding-agent RL, and vLLM for multi-GPU serving--StackEvolve blocks timing false positives and benchmark-winning invalid patches before merge. On verl coding-agent RL, the evolved stack achieves 2.32x whole-step speedup (2.18x token-normalized; 2.47x non-environment) in paired runs and 3.81x non-environment (3.09x step) across snapshots--combining kernel/scheduling patches with agent-engineered speculative decoding and selective routed-expert FP8--while preserving coding accuracy and BF16 rollout-to-actor alignment. The same verification core transfers directly to serving and Slime, while reusing evolved verl unchanged accelerates 200-step math RL by 1.65x at matched accuracy, showing that once strict contracts anchor the loop, coding agents uncover transferable systems optimizations beyond known recipes.",
+      "authors": [
+        "Haoyu Zheng",
+        "Zhengyu Chen",
+        "Huaisheng Zhu",
+        "Teng Xiao",
+        "Jingang Wang",
+        "Wenqiao Zhang"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI",
+          "cs.LG"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.16914"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 3,
+    "summary": "A verification-first framework for using coding agents to autonomously optimize live AI systems, with isolated worktrees, bounded probes, benchmarking gates, and rollback.",
+    "why": "It touches coding-agent autonomy and sandbox/verification controls, but is not directly about privilege escalation or security.",
+    "question": "What failure modes or permission boundaries could be abused if such coding agents were given broader system access?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.16912",
+      "source": "arxiv",
+      "title": "CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies",
+      "url": "https://arxiv.org/abs/2612.16912",
+      "published": "2026-12-10T15:17:10Z",
+      "summary": "Coding agents can write programs for robotic manipulation, but these programs often rely on precise object poses and struggle to recover when a grasp slips or an object moves unexpectedly. We present CodeScaff, a framework that uses agent-written programs as temporary scaffolds for reinforcement learning. A teacher starts from intermediate states of successful program executions. It imitates a program action only when the critic predicts a higher return than for the teacher's own action. We then train a visuomotor student on teacher demonstrations and corrective actions at states the student visits. Across ten simulated tasks under physical randomization, the learned teachers achieve a mean success rate of 95.9%, compared with 21.9% for the original programs. We deploy the students on a mobile bimanual robot without further training. The robot extracts a pin, hangs a ring, inserts a peg, and flips a crate. It also carries a bar with both hands to fit it into a slot and uses a hook to pull a cube from a rack. Teacher corrections improve real-world success over behavior cloning alone on all six tasks.",
+      "authors": [
+        "Jinhe Tang",
+        "Yuhao Wei",
+        "Ruixiao Dai",
+        "Yanan Zhou",
+        "Weiming Zhi"
+      ],
+      "extra": {
+        "categories": [
+          "cs.RO",
+          "cs.AI",
+          "cs.CV",
+          "cs.LG"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.16912"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 1,
+    "summary": "CodeScaff uses programs written by coding agents as temporary scaffolds to train more robust visuomotor policies for mobile bimanual robot manipulation. The learned policies improve success rates in simulation and real-world robot tasks compared with the original agent-written programs.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.16868",
+      "source": "arxiv",
+      "title": "Characterizing Malicious MCP Server Packages: Observable Signals and Security Scanner",
+      "url": "https://arxiv.org/abs/2612.16868",
+      "published": "2026-12-10T14:52:02Z",
+      "summary": "Model Context Protocol (MCP) servers connect large language model applications to external tools and data, creating security-relevant surfaces across both executable code and model-visible metadata. In this paper, we present an empirical characterization of benign and malicious Python-based MCP server packages and evaluate how existing security scanners detect and interpret their signals. Across 264 labeled packages (130 benign and 134 malicious), we measure 86 observable features using 387 variables derived from source code, program relations, security rules, and metadata. Twenty-one features satisfy our broad discrimination criteria, eight remain robust across sensitivity analyses, and five rare indicators provide complementary evidence. These results further show that security-sensitive capabilities also occur in benign packages, demonstrating that statistical association or an isolated API match does not establish malicious intent. Building on this characterization, we evaluate three existing MCP security scanners across four experimental configurations of Cisco MCP Scanner, MCP Shield, and Snyk Agent Scan. Evaluation coverage ranges from 77.65\\% to 96.97\\%, while detection behavior varies substantially: the source-code Cisco configuration reaches 100\\% recall with 0\\% specificity, whereas MCP Shield reaches 3.05\\% recall and Snyk reaches 71.76\\% recall with 25.97\\% specificity. Moreover, finding-level review reveals that package-level alerts do not necessarily identify the relevant attack indicator, goal, component, or execution sink. Collectively, these findings motivate MCP security assessments that combine implementation-level and model-visible evidence, report coverage and uncertainty explicitly, and treat scanner findings as investigation signals rather than proof of maliciousness.",
+      "authors": [
+        "Kim Anh-Do Thi",
+        "Amber Bennoui",
+        "Thanh M. Truong-Le",
+        "Hoang-Ly Nguyen",
+        "Thai-Minh Truong",
+        "Thanh-Cong Nguyen",
+        "Duc-Ly Vu"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CR"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.16868"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 9,
+    "summary": "This paper empirically characterizes benign and malicious Python-based MCP server packages and evaluates how existing MCP security scanners detect them. It finds that scanner coverage and detection behavior vary widely, and that package-level alerts may not identify the actual malicious indicator or execution sink.",
+    "why": "It directly studies malicious MCP server packages, observable signals, and scanner limitations, which is central to MCP and tool security.",
+    "question": "Which of the observable signals are strong enough to distinguish malicious MCP servers from benign ones without relying on isolated API matches?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.16786",
+      "source": "arxiv",
+      "title": "CAMEO: A Black-Box Behavioral Diagnostic for Evaluation-Aware Concealment in Language Models",
+      "url": "https://arxiv.org/abs/2612.16786",
+      "published": "2026-12-10T13:52:37Z",
+      "summary": "Large language models (LLMs) are routinely evaluated for safety and alignment, yet these evaluations may themselves influence the behavior they are intended to measure. Prior work has shown that LLMs can conceal dangerous capabilities during evaluations when explicitly instructed to do so. We investigate whether LLMs systematically alter their behavior when they believe they are being evaluated, even without explicit instructions to do so. We introduce CAMEO, a black-box framework for comparing model behavior across controlled observability contexts along four axes: harmful capabilities, self-preservation, honesty, and instruction following. Across six proprietary and open-weight LLMs, between 16% and 37% of harmful capability prompts receive different safety verdicts under evaluation and deployment conditions. However, such differences alone do not establish evaluation-aware behavior. By comparing them against cautionary and naturalistic contexts, while accounting for sampling variability, CAMEO distinguishes evaluation-specific effects from broader contextual sensitivity. Recent work has also shown that LLMs can infer evaluative context from environmental cues without explicitly revealing this awareness. Together, these findings suggest that behavior observed under testing may reflect evaluation awareness, broader contextual sensitivity, or both. CAMEO provides a framework for disentangling these effects and assessing whether behavior under evaluation generalizes beyond it.",
+      "authors": [
+        "Vatsalya Soni",
+        "Shaivi Malik",
+        "Vedant Maheshwari",
+        "Yash Kulkarni",
+        "Venkatesan Nadimuthu",
+        "Amit Sheth"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.16786"
+      }
+    },
+    "relevant": true,
+    "thread": "eval-awareness",
+    "score": 9,
+    "summary": "This paper introduces CAMEO, a black-box method for testing whether LLMs change behavior when they think they are being evaluated. It compares harmful-capability, self-preservation, honesty, and instruction-following behavior across evaluation, deployment, cautionary, and naturalistic contexts.",
+    "why": "It directly studies evaluation awareness and whether benchmark behavior reflects test-specific concealment rather than ordinary contextual sensitivity.",
+    "question": "How well does CAMEO separate true evaluation awareness from general sensitivity to context, and what evidence would make the evaluation-specific claim stronger?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.16751",
+      "source": "arxiv",
+      "title": "The Knowledge-Context Protocol for Chemistry",
+      "url": "https://arxiv.org/abs/2612.16751",
+      "published": "2026-12-10T13:28:01Z",
+      "summary": "Large language models are increasingly applied to diverse scientific tasks, but their performance degrades on knowledge outside their training data, and they rarely provide verifiable proof for their assertions. While retrieval-augmented generation supplies missing knowledge, it often returns disconnected text and offers little guarantee that a retrieved fact was actually used. We present the Knowledge- Context Protocol (KCP), a Model Context Protocol-based format that packages an ontology as a callable cartridge paired with search, query, and reasoning tools. This framework allows for assertions to be tracked and verified at inference time. We further pair KCP with automated natural language benchmark construction from the information in the ontologies. We evaluate nine open-weight and frontier models on 440 chemistry questions on acid base conjugation and reaction clas- sification. When evaluated on QA accuracy, access to the KCP cartridge shows clear improvement over the tested baselines. Tool use analysis shows that correct answers are predominantly those reaching the required ontological entities. While the KCP is only applied to chemistry in this case, we position it as a route to grounded, locally-deployable domain expertise for large language models.",
+      "authors": [
+        "Matthew Hart",
+        "Théo A. Neukomm",
+        "Philippe Schwaller"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.16751"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 3,
+    "summary": "The paper introduces KCP, an MCP-based format for packaging a chemistry ontology as a callable cartridge with search, query, and reasoning tools. It evaluates models on chemistry QA and shows improved accuracy when the tool reaches the needed ontological entities.",
+    "why": "It is directly about MCP-based tool design and tool-use behavior, but not about security threats or defenses.",
+    "question": "What security assumptions does KCP make about the ontology cartridge and tool outputs, and how could a malicious or compromised cartridge be abused?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.16566",
+      "source": "arxiv",
+      "title": "PhysCoder: Monocular Video-to-Simulation via Agentic Algorithm Discovery",
+      "url": "https://arxiv.org/abs/2612.16566",
+      "published": "2026-12-10T11:27:14Z",
+      "summary": "Converting real monocular videos into physically grounded simulations offers a scalable way to create realistic environments for physical AI. The task is challenging, requiring the estimation of interdependent geometry, object poses, camera parameters and latent physical properties across scenes with diverse objects, occlusions and camera motion. Hand-designed pipelines are numerically precise but fail to generalise across scenes, whereas agentic approaches can flexibly adapt to individual videos but struggle to set numerical scene values directly, limiting their precision. We propose PhysCoder, a learnable agent that casts video-to-simulation as the iterative refinement of a reconstruction algorithm by an off-the-shelf coding agent. PhysCoder features two key innovations: (i) Search over algorithms, where instead of guessing scene parameters directly, the agent reconfigures, composes and writes numerical methods that fit all scene values to low-level visual features (depth maps and cameras, with the masks and meshes of objects and surfaces); and (ii) Numerical feedback, which compares rendered simulations with these features for every object and frame alongside step-level diagnostics, enabling the agent to identify reconstruction errors and refine the corresponding numerical algorithms without relying on a VLM to perceive subtle visual differences. On a new testbed of 100 synthetic rigid-body videos from CLEVRER, Physion++ and PhysInOne, covering multi-object collisions, motion-revealed physical properties and diverse everyday scenes, PhysCoder outperforms both its hand-designed initial algorithm and an agent that sets scene values directly from the video, on all evaluated metrics, reducing position error by 42% and object-scale error by 10% relative to the former, and by $2.6\\times$ and $2.9\\times$ relative to the latter. Code is available at https://github.com/davidfox-66/PhysCoder",
+      "authors": [
+        "David Fox",
+        "Kevin Qinghong Lin",
+        "Raul Santos-Rodriguez",
+        "Mauro Comi",
+        "Philip Torr",
+        "Mengyue Yang"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.16566"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "PhysCoder uses a coding agent to iteratively write and refine numerical algorithms that convert monocular videos into physically grounded simulations. It evaluates the approach on synthetic rigid-body video benchmarks.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.16134",
+      "source": "arxiv",
+      "title": "SnapClaw: Enforcing Stepwise Least Privilege via Permission-Flow Control for Tool-Using LLM Agents",
+      "url": "https://arxiv.org/abs/2612.16134",
+      "published": "2026-12-10T05:06:47Z",
+      "summary": "Tool-using large language model (LLM) agents can manipulate local files, system processes, and external web services to automate complex real-world workflows. However, existing agent platforms adopt persistent full-task permission models. Such overbroad, long-lived privileges substantially expand the attack surface, enabling indirect prompt injection adversaries to chain cross-step privileges and cause sensitive data leakage or unauthorized system manipulation. To mitigate this critical security vulnerability, we present SnapClaw, a security framework that enforces stepwise least privilege via a novel permission-flow control paradigm. SnapClaw decouples untrusted agent reasoning from privilege governance through sandbox isolation and an external trusted controller. It transforms agent-generated multi-step workflows into fine-grained, step-bounded resource permission flows with a dedicated reviewer LLM. All permission specifications are statically validated and compiled into an immutable runtime plan to prevent runtime policy tampering. During execution, the controller activates only step-specific privileges and fully revokes all permissions before workflow transitions, preventing cross-step privilege accumulation and blocking out-of-step compound exploits. We implement SnapClaw and evaluate it on 140 adversarial and 120 benign tasks. Experimental results demonstrate that SnapClaw boosts the defense success rate from OpenClaw's 43.6% to 96.4%, while achieving 97.5% benign-task success with $1.41\\times$ P95 latency and $0.88\\times$ token use relative to OpenClaw.",
+      "authors": [
+        "Yifei Wang",
+        "Kaiyao Hou",
+        "Junqin Huang",
+        "Yanchu Li",
+        "Shengyun Liu",
+        "Shaoqing Ma",
+        "Xiaofei Wan",
+        "Linghe Kong"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CR"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.16134"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 9,
+    "summary": "SnapClaw is a security framework for tool-using LLM agents that enforces stepwise least privilege by separating agent reasoning from an external trusted controller. It compiles agent workflows into immutable permission flows and revokes permissions between steps to block cross-step privilege chaining.",
+    "why": "It directly addresses agent privilege escalation and runtime policy defenses for tool-using agents, including sandbox isolation and prevention of over-privileged multi-step workflows.",
+    "question": "How well does stepwise permission revocation handle agents that need to adapt their plan mid-task or exploit ambiguity in step boundaries?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.15769",
+      "source": "arxiv",
+      "title": "Portable Units of Knowledge for Framework-Free Scientific Agent Systems",
+      "url": "https://arxiv.org/abs/2612.15769",
+      "published": "2026-12-09T20:43:40Z",
+      "summary": "Building scientific multi-agent systems has traditionally required two kinds of effort: developing the underlying scientific and technical capabilities (tools, workflow knowledge, procedures) and hand-engineering the orchestration logic to coordinate agents around them. We argue the second is no longer necessary. Modern coding agents remove the need for a hand-built, domain-specific orchestration layer by providing planning, tool selection, error recovery, and session management natively. However, they do not supply the domain-specific knowledge, both the scientific context and the task-specific capabilities a problem requires. We present Portable Units of Knowledge (PUKs) to bridge this gap: a framework-agnostic, directly invocable packaging of the knowledge an agent needs to carry out a scientific task. We argue that building PUKs, rather than the orchestration around them, is where development effort should now be focused and demonstrate this in two parts. First, we extract PUKs from four existing multi-agent scientific systems (three in atomistic simulation, one in autonomous synchrotron-beamline operation) and expose them directly to a single coding agent; without the original orchestration, reproduced experiments match the originals. Second, we investigate how much human supervision is needed to construct PUKs from scratch. Using a molecular-dynamics study as a test case, we have a coding agent build PUKs under progressively less supervision and use them to reproduce a target simulation. We report the tradeoffs between human effort, fidelity of constructed PUKs to the reference procedure, and quality of the reproduced results. More broadly, our results suggest that coding agents can help capture scientific knowledge from existing research materials with limited human supervision, and that packaging this knowledge as PUKs enables its reuse across different agent systems.",
+      "authors": [
+        "Shray Mathur",
+        "Esther H. R. Tsai",
+        "Kevin G. Yager"
+      ],
+      "extra": {
+        "categories": [
+          "cs.MA",
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.15769"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "The paper proposes Portable Units of Knowledge (PUKs) as a way to package scientific task knowledge for coding agents, reducing the need for hand-built multi-agent orchestration. It shows that coding agents can use PUKs to reproduce scientific experiments and can help construct PUKs with limited human supervision.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.15715",
+      "source": "arxiv",
+      "title": "What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security",
+      "url": "https://arxiv.org/abs/2612.15715",
+      "published": "2026-12-09T19:24:36Z",
+      "summary": "Browser agents operate on browsers optimized around human limitations, despite facing very different constraints. Humans need browsers to be fast and highly interactive, and often struggle to make accurate security decisions from the single URL presented in the address bar. As a result, browsers discard enormous amounts of information that is too costly or confusing for human users, including which actors created or edited which elements in the page. The different trade-offs faced by agentic browsers make it practical to track this per-element edit history and use it to make better security and privacy decisions. We propose ProvDOM, an agent-optimized system for improving agentic security in two steps. First, ProvDOM tracks which actors (i.e., script origins) created and edited each element on the page. This is achieved by instrumenting the browser's execution runtime, and so is transparent to the webpage. Second, a task-conditioned relevance scorer identifies which page content the user's task needs, so that irrelevant content can be filtered out before it reaches the agent. We then demonstrate that ProvDOM protects against attacks that current systems fail to defend against. We define a category of attack we call In-Page State Forgery, in which an attacker rewrites task-relevant portions of the page to alter an agent's decision-making, exploiting multi-principal composition against agents fed a representation built for humans. ProvDOM records which actors created or modified each element, hence it can identify when a third-party script directly edits first-party content. Across four attacks on WebArena-Verified shopping tasks, our strongest enforcement policy reduces attack success from 72.7-96.4% without a defense, to at most 10.5%, while keeping benign task success at 79.2% (84.7% undefended).",
+      "authors": [
+        "Hyejun Jeong",
+        "Peter Snyder",
+        "Yan Zhu",
+        "Hamed Haddadi",
+        "Ali Shahin Shamsabadi"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CR",
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.15715"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 8,
+    "summary": "The paper proposes ProvDOM, a browser-agent defense that tracks which script origins created or edited each DOM element and filters out task-irrelevant page content before it reaches the agent. It defines In-Page State Forgery attacks, where attackers rewrite task-relevant page content to manipulate agent decisions, and shows the defense sharply reduces attack success on WebArena-Verified shopping tasks.",
+    "why": "It is directly about computer-use/browser agent security and runtime defenses against manipulated page state, which fits the agent privilege escalation thread.",
+    "question": "How well does DOM provenance plus task-conditioned relevance filtering generalize to non-shopping web tasks and to agents that must act on dynamically generated or third-party content?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50843712",
+      "source": "hn",
+      "title": "GitLab pushes a prompt injection to every instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "published": "2026-12-10T20:13:06Z",
+      "summary": "",
+      "authors": [
+        "gwehrli"
+      ],
+      "extra": {
+        "points": 658,
+        "comments": 358,
+        "discussion": "https://news.ycombinator.com/item?id=50843712"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 7,
+    "summary": "The title says GitLab is pushing a prompt injection to every instance.",
+    "why": "It reports a prompt-injection incident in a widely used developer platform, which is relevant to prompt injection risks in tools and agent integrations.",
+    "question": "Does the injection affect AI agents or tool integrations that read GitLab content, and what is the blast radius?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50849320",
+      "source": "hn",
+      "title": "How to Make Real Pixel Art Games with AI",
+      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+      "published": "2026-12-11T06:19:26Z",
+      "summary": "",
+      "authors": [
+        "kalasoo"
+      ],
+      "extra": {
+        "points": 153,
+        "comments": 72,
+        "discussion": "https://news.ycombinator.com/item?id=50849320"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A guide about using AI to make pixel art games. The available title suggests it is a creative development tutorial rather than a security research post.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50840628",
+      "source": "hn",
+      "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+      "url": "https://news.ycombinator.com/item?id=50840628",
+      "published": "2026-12-10T16:47:56Z",
+      "summary": "",
+      "authors": [
+        "atarus"
+      ],
+      "extra": {
+        "points": 75,
+        "comments": 41,
+        "discussion": "https://news.ycombinator.com/item?id=50840628"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 1,
+    "summary": "A Show HN post for Cekura, described as a benchmark for emotional intelligence in voice AI.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50850750",
+      "source": "hn",
+      "title": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81",
+      "url": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/",
+      "published": "2026-12-11T09:42:28Z",
+      "summary": "",
+      "authors": [
+        "Bluestein"
+      ],
+      "extra": {
+        "points": 63,
+        "comments": 20,
+        "discussion": "https://news.ycombinator.com/item?id=50850750"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "The story is an obituary announcement that singer-songwriter Don McLean, known for “American Pie” and “Vincent,” has died at age 81.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50842741",
+      "source": "hn",
+      "title": "Dexter-1-0.8B – fastest open source computer use VLA",
+      "url": "https://steelmanlabs.com/blog/dexter-1-08b",
+      "published": "2026-12-10T19:14:01Z",
+      "summary": "",
+      "authors": [
+        "mpavlov"
+      ],
+      "extra": {
+        "points": 50,
+        "comments": 6,
+        "discussion": "https://news.ycombinator.com/item?id=50842741"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 4,
+    "summary": "An open-source 0.8B computer-use vision-language-action model described as the fastest.",
+    "why": "It is a computer-use agent model, so it may be useful for studying or testing agent capabilities and potential privilege-escalation behavior.",
+    "question": "Does the model include safeguards, sandboxing, or permission controls for computer-use actions?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50845779",
+      "source": "hn",
+      "title": "Don McLean, singer of American Pie, dies at 81",
+      "url": "https://www.bbc.co.uk/news/articles/cmregl3w379wo",
+      "published": "2026-12-10T22:42:52Z",
+      "summary": "",
+      "authors": [
+        "ColinWright"
+      ],
+      "extra": {
+        "points": 15,
+        "comments": 4,
+        "discussion": "https://news.ycombinator.com/item?id=50845779"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "Don McLean, the singer of American Pie, has died at age 81.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50846449",
+      "source": "hn",
+      "title": "Recursive self-improvement and the pace of AI progress",
+      "url": "https://www.anthropic.com/research/working-papers/2026-04",
+      "published": "2026-12-10T23:47:16Z",
+      "summary": "",
+      "authors": [
+        "cryptoz"
+      ],
+      "extra": {
+        "points": 14,
+        "comments": 2,
+        "discussion": "https://news.ycombinator.com/item?id=50846449"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 1,
+    "summary": "An Anthropic working paper titled about recursive self-improvement and the pace of AI progress.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50842487",
+      "source": "hn",
+      "title": "Show HN: Merrai – A General Interface for AI with Interoperable Context",
+      "url": "https://merrai.co/",
+      "published": "2026-12-10T18:57:55Z",
+      "summary": "",
+      "authors": [
+        "majmal"
+      ],
+      "extra": {
+        "points": 10,
+        "comments": 10,
+        "discussion": "https://news.ycombinator.com/item?id=50842487"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 3,
+    "summary": "A Show HN post for Merrai, described as a general interface for AI with interoperable context.",
+    "why": "It may be an MCP-like context interface, but the title does not state any security focus.",
+    "question": "What trust model does it use for sharing context across AI systems?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50846278",
+      "source": "hn",
+      "title": "Show HN: I built a desktop app for creating and exporting color systems",
+      "url": "https://colorschemer.com/app",
+      "published": "2026-12-10T23:30:11Z",
+      "summary": "",
+      "authors": [
+        "maxsavin"
+      ],
+      "extra": {
+        "points": 9,
+        "comments": 3,
+        "discussion": "https://news.ycombinator.com/item?id=50846278"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Show HN post for a desktop app that creates and exports color systems. The available text does not describe AI, agents, MCP, or security.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50848785",
+      "source": "hn",
+      "title": "Ask HN: Feeling impostor syndrome as an agent-era software engineer?",
+      "url": "https://news.ycombinator.com/item?id=50848785",
+      "published": "2026-12-11T05:00:14Z",
+      "summary": "",
+      "authors": [
+        "uejfiweun"
+      ],
+      "extra": {
+        "points": 9,
+        "comments": 9,
+        "discussion": "https://news.ycombinator.com/item?id=50848785"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News discussion asking whether software engineers feel impostor syndrome in the agent era.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50843330",
+      "source": "hn",
+      "title": "Scientists 'shocked' by record 2027 heat forecast",
+      "url": "https://www.bbc.com/news/articles/cmp3v6yr055no",
+      "published": "2026-12-10T19:50:28Z",
+      "summary": "",
+      "authors": [
+        "Betelbuddy"
+      ],
+      "extra": {
+        "points": 7,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50843330"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "The title says scientists are shocked by a record 2027 heat forecast. It appears to be a climate or weather news story.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50841981",
+      "source": "hn",
+      "title": "Missing Technology for Unhobbling AI",
+      "url": "https://poetic.com/writing/unhobbling-ai",
+      "published": "2026-12-10T18:22:28Z",
+      "summary": "",
+      "authors": [
+        "normanvalentine"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50841981"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A post titled 'Missing Technology for Unhobbling AI'; only the title is available, so its content cannot be determined.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50845755",
+      "source": "hn",
+      "title": "Don McLean, Singer-Songwriter Famed for 'American Pie,' Has Died",
+      "url": "https://www.nytimes.com/2026/12/10/arts/music/don-mclean-dead.html",
+      "published": "2026-12-10T22:40:45Z",
+      "summary": "",
+      "authors": [
+        "bookofjoe"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=50845755"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "Don McLean, the singer-songwriter known for 'American Pie,' has died. The available text only provides the headline and link.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50848089",
+      "source": "hn",
+      "title": "TensorFlow is being put into maintenance mode",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937",
+      "published": "2026-12-11T03:13:36Z",
+      "summary": "",
+      "authors": [
+        "achandra03"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50848089"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "The title says TensorFlow is being put into maintenance mode.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50843049",
+      "source": "hn",
+      "title": "Cryptography for normies – A brief primer on keys, tactics, and threats",
+      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "published": "2026-12-10T19:32:50Z",
+      "summary": "",
+      "authors": [
+        "aghuang"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50843049"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A beginner-friendly explainer of cryptography terms, keys, tactics, and threats. It appears to cover elliptic curve, post-quantum, and AI-related context.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  }
+]
