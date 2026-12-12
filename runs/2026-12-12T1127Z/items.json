@@ -1,0 +1,252 @@
+[
+  {
+    "item": {
+      "id": "hn:50864361",
+      "source": "hn",
+      "title": "One-shot fifteen minute game creation as an AI benchmark",
+      "url": "https://news.ycombinator.com/item?id=50864361",
+      "published": "2026-12-12T10:19:00Z",
+      "summary": "",
+      "authors": [
+        "armcat"
+      ],
+      "extra": {
+        "points": 15,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=50864361"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A Hacker News post titled 'One-shot fifteen minute game creation as an AI benchmark' appears to be about using one-shot, fifteen-minute game creation as a benchmark for AI systems. The available text does not state the benchmark's details or security relevance.",
+    "why": "It is an AI benchmark, but the title does not indicate a connection to evaluation awareness, MCP security, AI worms, or agent privilege escalation.",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50857901",
+      "source": "hn",
+      "title": "Discord rebuilt using Rust to reduce impact on PC resources",
+      "url": "https://www.tomshardware.com/software/applications/discord-rebuilt-using-rust-to-reduce-impact-on-pc-resources-and-gaming-performance-early-access-program-up-to-10x-less-resource-intensive-using-less-ram-and-cpu",
+      "published": "2026-12-11T19:26:40Z",
+      "summary": "",
+      "authors": [
+        "charlie42"
+      ],
+      "extra": {
+        "points": 15,
+        "comments": 9,
+        "discussion": "https://news.ycombinator.com/item?id=50857901"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "Discord is being rebuilt in Rust to reduce its impact on PC resources and gaming performance. An early access program reportedly claims the new version can be up to 10x less resource-intensive.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50856791",
+      "source": "hn",
+      "title": "Show HN: Local agent memory that learns from agent trajectories, in Rust",
+      "url": "https://github.com/A79-ai/ampup-memory",
+      "published": "2026-12-11T18:12:12Z",
+      "summary": "",
+      "authors": [
+        "irodov_rg"
+      ],
+      "extra": {
+        "points": 12,
+        "comments": 5,
+        "discussion": "https://news.ycombinator.com/item?id=50856791"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A local Rust-based agent memory system that learns from agent trajectories.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50864368",
+      "source": "hn",
+      "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+      "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+      "published": "2026-12-12T10:20:18Z",
+      "summary": "",
+      "authors": [
+        "versionninja"
+      ],
+      "extra": {
+        "points": 11,
+        "comments": 2,
+        "discussion": "https://news.ycombinator.com/item?id=50864368"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "The story reports that LakeFS outperformed Mountpoint for Amazon S3 in an MLPerf Storage benchmark. It is about storage performance rather than AI security.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50857987",
+      "source": "hn",
+      "title": "Seoul stocks crash over 5% on AI funding fears, Fed rates",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/11/korea-KOSPI-Korea-Stock-Index-shares-crash-five-percent-AI/9431796979607/",
+      "published": "2026-12-11T19:32:27Z",
+      "summary": "",
+      "authors": [
+        "nephihaha"
+      ],
+      "extra": {
+        "points": 9,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50857987"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "Seoul stocks fell more than 5% amid concerns about AI funding and Federal Reserve interest rates.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50861300",
+      "source": "hn",
+      "title": "Race to protect the internet as AI cracks foundations of digital security",
+      "url": "https://www.rnz.co.nz/news/world/3177830/race-to-protect-the-internet-as-ai-cracks-foundations-of-digital-security",
+      "published": "2026-12-12T00:39:45Z",
+      "summary": "",
+      "authors": [
+        "billybuckwheat"
+      ],
+      "extra": {
+        "points": 7,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50861300"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 3,
+    "summary": "A news story about efforts to protect the internet as AI systems undermine or break core digital security mechanisms.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50857446",
+      "source": "hn",
+      "title": "Clef 2",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+      "published": "2026-12-11T18:58:34Z",
+      "summary": "",
+      "authors": [
+        "dangoodmanUT"
+      ],
+      "extra": {
+        "points": 7,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50857446"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Cloudflare Workers AI changelog entry titled Clef 2.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50852167",
+      "source": "hn",
+      "title": "Google Stops Working on TensorFlow",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937",
+      "published": "2026-12-11T12:45:46Z",
+      "summary": "",
+      "authors": [
+        "muxamilian"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50852167"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "The title says Google has stopped working on TensorFlow, its machine-learning library.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50854743",
+      "source": "hn",
+      "title": "Show HN: Pandra – Declarative, portable, and reproducible AI agents",
+      "url": "https://github.com/pandra-io/pandra/",
+      "published": "2026-12-11T15:52:00Z",
+      "summary": "",
+      "authors": [
+        "itaysk"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50854743"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A Show HN post for Pandra, described as declarative, portable, and reproducible AI agents.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50850392",
+      "source": "hn",
+      "title": "Recursive Self-Improvement and the Pace of AI Progress [pdf]",
+      "url": "https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf",
+      "published": "2026-12-11T08:54:30Z",
+      "summary": "",
+      "authors": [
+        "rbinv"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50850392"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A working paper from Anthropic titled 'Recursive Self-Improvement and the Pace of AI Progress.' The available text does not state its contents beyond the title.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  }
+]
