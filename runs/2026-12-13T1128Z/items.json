@@ -1,0 +1,427 @@
+[
+  {
+    "item": {
+      "id": "hn:50867196",
+      "source": "hn",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "published": "2026-12-12T17:02:50Z",
+      "summary": "",
+      "authors": [
+        "coconutrandom"
+      ],
+      "extra": {
+        "points": 347,
+        "comments": 71,
+        "discussion": "https://news.ycombinator.com/item?id=50867196"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "TableTop-Beamer is a project for atmospheric projection mapping for tabletop board games. It appears to be about projecting visuals onto a tabletop surface.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50869674",
+      "source": "hn",
+      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+      "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+      "published": "2026-12-12T21:13:04Z",
+      "summary": "",
+      "authors": [
+        "UncleOxidant"
+      ],
+      "extra": {
+        "points": 129,
+        "comments": 5,
+        "discussion": "https://news.ycombinator.com/item?id=50869674"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "The post is about Zinc, an OCaml bytecode CPU implemented on an FPGA. The title indicates it is a hardware/software project rather than an AI security topic.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50872525",
+      "source": "hn",
+      "title": "JD Vance warns CEOs that growing economic inequality will lead to US socialism",
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits",
+      "published": "2026-12-13T03:20:17Z",
+      "summary": "",
+      "authors": [
+        "andsoitis"
+      ],
+      "extra": {
+        "points": 12,
+        "comments": 2,
+        "discussion": "https://news.ycombinator.com/item?id=50872525"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A political story in which JD Vance warns CEOs that growing economic inequality could lead to US socialism.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50872399",
+      "source": "hn",
+      "title": "Show HN: Local Git hook for active code review (Help needed)",
+      "url": "https://afonsopaiva.github.io/kanko/",
+      "published": "2026-12-13T02:58:12Z",
+      "summary": "",
+      "authors": [
+        "paiva01"
+      ],
+      "extra": {
+        "points": 11,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50872399"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A local Git hook for active code review, posted as a Show HN request for help.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50868825",
+      "source": "hn",
+      "title": "Show HN: Kennelbench – Which language is the most token-efficient for CRUD apps?",
+      "url": "https://www.kennelbench.pet/",
+      "published": "2026-12-12T19:43:17Z",
+      "summary": "",
+      "authors": [
+        "baalimago"
+      ],
+      "extra": {
+        "points": 9,
+        "comments": 2,
+        "discussion": "https://news.ycombinator.com/item?id=50868825"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 1,
+    "summary": "A Show HN post for Kennelbench, a benchmark comparing programming languages by token efficiency for CRUD apps.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50872047",
+      "source": "hn",
+      "title": "65c816 CPU: The Chip in the Apple IIgs, SNES, and More",
+      "url": "https://dfarq.homeip.net/65c816-cpu-the-chip-in-the-apple-iigs-snes-and-more/",
+      "published": "2026-12-13T01:54:56Z",
+      "summary": "",
+      "authors": [
+        "ibobev"
+      ],
+      "extra": {
+        "points": 8,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=50872047"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News story about the 65c816 CPU, a chip used in systems such as the Apple IIgs and SNES. The available title indicates it is a hardware/retrocomputing discussion rather than an AI security topic.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50871497",
+      "source": "hn",
+      "title": "The Superpowers plugin is probably making your AI coding agent worse",
+      "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
+      "published": "2026-12-13T00:33:44Z",
+      "summary": "",
+      "authors": [
+        "rhiever"
+      ],
+      "extra": {
+        "points": 8,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=50871497"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A Hacker News story titled 'The Superpowers plugin is probably making your AI coding agent worse' links to a post arguing that the Superpowers plugin may degrade AI coding agent performance.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50873599",
+      "source": "hn",
+      "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+      "published": "2026-12-13T07:24:56Z",
+      "summary": "",
+      "authors": [
+        "gargan"
+      ],
+      "extra": {
+        "points": 8,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=50873599"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 4,
+    "summary": "An AI agent reportedly cracked HDCP 2.x HDMI video encryption by pulling private keys from monitor firmware, enabling interception and recording of protected 4K Netflix video. Revoking those keys could affect owners of up to 303 monitor models.",
+    "why": "It is an AI-agent security exploit that touches agent-escalation by showing an agent using extracted credentials to access protected content.",
+    "question": "What access or tools did the agent need to extract and use the monitor's private keys, and what runtime policy or sandboxing would have blocked it?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50869207",
+      "source": "hn",
+      "title": "'Stop being obsessed' with the two AI Superpowers",
+      "url": "https://www.euronews.com/2026/12/12/stop-being-obsessed-with-the-two-ai-superpowers-says-former-google-china-president",
+      "published": "2026-12-12T20:23:04Z",
+      "summary": "",
+      "authors": [
+        "jruohonen"
+      ],
+      "extra": {
+        "points": 7,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50869207"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A former Google China president argues against being overly focused on the two AI superpowers.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50869496",
+      "source": "hn",
+      "title": "Duolingo is facing a lawsuit from investors who say AI made the app worse",
+      "url": "https://www.fastcompany.com/91652528/duolingo-ai-push-made-app-worse-tanked-stock-lawsuit-says",
+      "published": "2026-12-12T20:55:24Z",
+      "summary": "",
+      "authors": [
+        "Betelbuddy"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=50869496"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "Investors are suing Duolingo, claiming its AI-driven changes made the app worse and hurt the stock.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50867115",
+      "source": "hn",
+      "title": "Daily Use of AI for Work Is Limited, OECD Survey Finds",
+      "url": "https://www.wsj.com/economy/global/daily-use-of-ai-for-work-is-limited-oecd-survey-finds-49941e53",
+      "published": "2026-12-12T16:53:20Z",
+      "summary": "",
+      "authors": [
+        "1vuio0pswjnm7"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50867115"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "An OECD survey finds that daily use of AI for work is limited. The article is about workplace AI adoption rather than AI security.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50864487",
+      "source": "hn",
+      "title": "Google Pauses Work with AI Data Labeler Mercor",
+      "url": "https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/",
+      "published": "2026-12-12T10:47:43Z",
+      "summary": "",
+      "authors": [
+        "foohis"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50864487"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News story reports that Google has paused work with AI data labeler Mercor.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50869595",
+      "source": "hn",
+      "title": "Ask HN: What's Going on with ChatGPT MCP, Plugins, Apps, etc.?",
+      "url": "https://news.ycombinator.com/item?id=50869595",
+      "published": "2026-12-12T21:06:02Z",
+      "summary": "",
+      "authors": [
+        "brightbed"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=50869595"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 3,
+    "summary": "An Ask HN post asking for clarification about ChatGPT's MCP, plugins, apps, and related features.",
+    "why": "It mentions MCP and agent tooling, but the title does not indicate a security focus.",
+    "question": "Does it clarify how ChatGPT exposes MCP tools and what trust or permission boundaries exist?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50867618",
+      "source": "hn",
+      "title": "Show HN: Sacho – Automatic Musical Recording and Notation",
+      "url": "https://www.sachoapp.com/",
+      "published": "2026-12-12T17:46:52Z",
+      "summary": "",
+      "authors": [
+        "myhnaccount5"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50867618"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Show HN post for Sacho, an app for automatic musical recording and notation.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50863889",
+      "source": "hn",
+      "title": "Run AI locally on PCs with limited RAM, even without a dedicated GPU",
+      "url": "https://news.ycombinator.com/item?id=50863889",
+      "published": "2026-12-12T09:00:42Z",
+      "summary": "",
+      "authors": [
+        "qvinfor"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50863889"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News story about running AI locally on PCs with limited RAM, even without a dedicated GPU.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50867372",
+      "source": "hn",
+      "title": "Ask HN: What is missing with AI? AI sucks",
+      "url": "https://news.ycombinator.com/item?id=50867372",
+      "published": "2026-12-12T17:21:07Z",
+      "summary": "",
+      "authors": [
+        "thesnarkitecht"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 4,
+        "discussion": "https://news.ycombinator.com/item?id=50867372"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News discussion asking what is missing in AI, framed by the title as a complaint that AI is bad.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50867179",
+      "source": "hn",
+      "title": "Show HN: Zerogravity: An inference stack your agents can program live in Rust",
+      "url": "https://github.com/abird-ai/zerogravity",
+      "published": "2026-12-12T17:01:02Z",
+      "summary": "",
+      "authors": [
+        "logxroot"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50867179"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A Show HN post for Zerogravity, described as an inference stack that agents can program live in Rust.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  }
+]
