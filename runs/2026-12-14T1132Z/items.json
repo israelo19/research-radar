@@ -1,0 +1,302 @@
+[
+  {
+    "item": {
+      "id": "hn:50879674",
+      "source": "hn",
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "published": "2026-12-13T18:47:49Z",
+      "summary": "",
+      "authors": [
+        "Anon84"
+      ],
+      "extra": {
+        "points": 100,
+        "comments": 66,
+        "discussion": "https://news.ycombinator.com/item?id=50879674"
+      }
+    },
+    "relevant": true,
+    "thread": "ai-worms",
+    "score": 9,
+    "summary": "A reported live malicious campaign is spreading by targeting AI agents.",
+    "why": "It matches the AI worms thread on self-propagating attacks across LLM agents.",
+    "question": "What is the propagation mechanism, and how can it be detected or stopped?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50876719",
+      "source": "hn",
+      "title": "Ask HN: Has anyone written a complex software system with Claude?",
+      "url": "https://news.ycombinator.com/item?id=50876719",
+      "published": "2026-12-13T14:22:07Z",
+      "summary": "",
+      "authors": [
+        "code-delta-app"
+      ],
+      "extra": {
+        "points": 43,
+        "comments": 77,
+        "discussion": "https://news.ycombinator.com/item?id=50876719"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A Hacker News discussion asking whether anyone has built a complex software system using Claude.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50879332",
+      "source": "hn",
+      "title": "Ask HN: AI Engineers, how do you deal with overwhelm?",
+      "url": "https://news.ycombinator.com/item?id=50879332",
+      "published": "2026-12-13T18:11:13Z",
+      "summary": "",
+      "authors": [
+        "robeotx"
+      ],
+      "extra": {
+        "points": 24,
+        "comments": 4,
+        "discussion": "https://news.ycombinator.com/item?id=50879332"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News discussion asking AI engineers how they cope with overwhelm. The title does not indicate a specific technical topic.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50884074",
+      "source": "hn",
+      "title": "Companies got workers to use AI. Now they're wondering where the return is",
+      "url": "https://www.wsj.com/tech/ai/ai-adoption-workplace-productivity-15390dbb",
+      "published": "2026-12-14T02:02:03Z",
+      "summary": "",
+      "authors": [
+        "odig"
+      ],
+      "extra": {
+        "points": 18,
+        "comments": 5,
+        "discussion": "https://news.ycombinator.com/item?id=50884074"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 1,
+    "summary": "A WSJ article about companies pushing AI adoption among workers but questioning whether it is delivering productivity returns.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50886253",
+      "source": "hn",
+      "title": "Rant HN: How are people okay/supportive of obviously vibe written slop?",
+      "url": "https://news.ycombinator.com/item?id=50886253",
+      "published": "2026-12-14T06:37:51Z",
+      "summary": "",
+      "authors": [
+        "leonaves"
+      ],
+      "extra": {
+        "points": 10,
+        "comments": 14,
+        "discussion": "https://news.ycombinator.com/item?id=50886253"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News rant asking why people are okay with or supportive of obviously vibe-written slop.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50886027",
+      "source": "hn",
+      "title": "Ask HN: Where's Rosie? Is she worth finding?",
+      "url": "https://news.ycombinator.com/item?id=50886027",
+      "published": "2026-12-14T06:09:35Z",
+      "summary": "",
+      "authors": [
+        "lyfeninja"
+      ],
+      "extra": {
+        "points": 8,
+        "comments": 2,
+        "discussion": "https://news.ycombinator.com/item?id=50886027"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News discussion asking where Rosie is and whether she is worth finding. The title gives no indication of AI security content.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50876783",
+      "source": "hn",
+      "title": "Show HN: Carillon, a 35B model split across CPU-only machines",
+      "url": "https://github.com/lucapersichini/carillon",
+      "published": "2026-12-13T14:26:23Z",
+      "summary": "",
+      "authors": [
+        "lucapersichini"
+      ],
+      "extra": {
+        "points": 7,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50876783"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A project called Carillon that splits a 35B-parameter model across CPU-only machines for inference.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50883203",
+      "source": "hn",
+      "title": "Ask HN: What are you working on without AI? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50883203",
+      "published": "2026-12-14T00:12:15Z",
+      "summary": "",
+      "authors": [
+        "thom"
+      ],
+      "extra": {
+        "points": 7,
+        "comments": 4,
+        "discussion": "https://news.ycombinator.com/item?id=50883203"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News thread asking what people are working on without AI.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50885355",
+      "source": "hn",
+      "title": "Anthropic says 'we don't know how' AI models work",
+      "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo",
+      "published": "2026-12-14T04:46:55Z",
+      "summary": "",
+      "authors": [
+        "odig"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50885355"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 1,
+    "summary": "A Hacker News story links to a BBC article titled that Anthropic says it doesn't know how AI models work. The available text only gives the title and link.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50880463",
+      "source": "hn",
+      "title": "Show HN: Historic California maps in 3D relief",
+      "url": "https://californiareliefmaps.com/",
+      "published": "2026-12-13T20:02:03Z",
+      "summary": "",
+      "authors": [
+        "peekabui"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 6,
+        "discussion": "https://news.ycombinator.com/item?id=50880463"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Show HN post for a website that displays historic California maps in 3D relief.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50874877",
+      "source": "hn",
+      "title": "Mapping my living room with a toy drone",
+      "url": "https://marlinski.org/2026/12/13/bumblebee-toy-drones-3d-mapping.html",
+      "published": "2026-12-13T10:48:16Z",
+      "summary": "",
+      "authors": [
+        "Marlinski"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=50874877"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A personal project post about using a toy drone to map a living room, likely for 3D mapping or visualization.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50883791",
+      "source": "hn",
+      "title": "Show HN: An interactive guide to how GPUs are made",
+      "url": "https://silicon.artfish.ai/",
+      "published": "2026-12-14T01:21:59Z",
+      "summary": "",
+      "authors": [
+        "yenniejun111"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=50883791"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "An interactive guide explaining how GPUs are made.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  }
+]
