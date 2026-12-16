@@ -1,0 +1,923 @@
+[
+  {
+    "item": {
+      "id": "arxiv:2612.23098",
+      "source": "arxiv",
+      "title": "Understanding External Input Surfaces in Agentic Systems: A Taint-Guided Study of OpenClaw",
+      "url": "https://arxiv.org/abs/2612.23098",
+      "published": "2026-12-16T05:00:00+00:00",
+      "summary": "Agentic systems are reshaping human-computer interaction by allowing users to specify goals in natural language while the system plans and acts across tools, applications, and resources. As such systems gain real privileges, they correspondingly introduce real security risks. Prior work has studied threats such as prompt injection, tool misuse, and excessive agency, and has explored defenses such as access control and execution isolation. However, much of this understanding remains centered on interaction boundaries, leaving underexplored how untrusted external inputs are incorporated and become effective inside real agentic software. In this paper, we take OpenClaw as a representative agentic system and study external-input risk by tracing how externally controlled or externally influenced data reaches agent-relevant semantic sinks in a real implementation. We design a taint-guided workflow that identifies semantic sink classes for agent execution, recovers source-to-sink paths with customized interprocedural taint analysis, and traces how discovered surfaces are exercised during real runs. Our study shows that OpenClaw exposes a broader set of external input surfaces than a prompt-centric view would suggest, that these surfaces contribute unevenly during execution, and that risk-relevant paths and protection coverage are unevenly distributed. More broadly, by showing how untrusted inputs propagate through concrete software paths before shaping model-visible context, runtime state, or execution control, our results highlight the need for an implementation-grounded, software-engineering perspective on agent security.",
+      "authors": [
+        "Chijin Zhou",
+        "Quan Zhang",
+        "Gwihwan Go",
+        "Juanen Li",
+        "Yuanyuan Yuan",
+        "Yu Jiang",
+        "Geguang Pu",
+        "Bin Gu"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CR"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.23098",
+        "via": "rss"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 7,
+    "summary": "A taint-guided study of OpenClaw maps how untrusted external inputs reach agent-relevant semantic sinks and influence model-visible context, runtime state, or execution control.",
+    "why": "It extends prompt-injection and tool-security analysis to concrete external input surfaces in agentic software, which is directly relevant to MCP and agent tool security.",
+    "question": "Which external input surfaces in OpenClaw are most likely to be exploited for tool-output prompt injection or privilege escalation, and how well are they covered by existing controls?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.23238",
+      "source": "arxiv",
+      "title": "Vetting What AI Coding Agents Install: Threats, Requirements and a Reference Implementation",
+      "url": "https://arxiv.org/abs/2612.23238",
+      "published": "2026-12-16T05:00:00+00:00",
+      "summary": "AI coding agents install packages on their own. The OWASP Top 10 for Agentic Applications covers such installs under risk ASI04, agentic supply chain vulnerabilities. Recent studies show that coding agents install malicious and known-vulnerable packages, and that their models hallucinate package names that an attacker can register. Each install must therefore be vetted before it runs, with its whole dependency tree, because a vulnerable release can sit deep in that tree. ECMA-434, a security standard for agents that use the Natural Language Interaction Protocol (NLIP), has no item that says what to check before an agent installs a package. We propose such an item for ECMA-434, item 7.3.4, Third-Party Component Vetting. We state four threats to the installs of a coding agent and derive from item 7.3.4 seven test assertions for a control that vets them. We design such a control with two parts. A guard decides \"allow,\" \"warn\" or \"block\" for each install by a policy and without a language model. An adapter at the agent's tool boundary asks the guard before each install and carries out the guard's answer. We implement the design as nlip-depsguard, a reference implementation for PyPI on NLIP. The guard is an NLIP service that vets the whole dependency tree against the registry and public advisory and malware records. The adapter provides two integrations: a hook for Claude Code and a decorator for LangChain agents. We evaluated nlip-depsguard with two models on 21 tasks, 9 of which lead toward a risky install, in 630 runs with and without the guard. The guard stopped every risky install command that a model issued, a recall of 100%. Auto mode in Claude Code had a recall of 12.5% with claude-haiku-5-5 and 9.1% with claude-opus-5-5. Of the 252 runs with the guard, 14 had a false alarm, and the precision was 78.5%. The median time to check an uncached package ranged from 1.25 to 1.42 seconds.",
+      "authors": [
+        "Mohannad Alhanahnah",
+        "Yazan Boshmaf"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CR"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.23238",
+        "via": "rss"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 9,
+    "summary": "The paper proposes a vetting control for AI coding agents that install packages, using a policy-based guard and tool-boundary adapter to check dependency trees against registry, advisory, and malware records. It provides a reference implementation for PyPI and evaluates it on risky install tasks.",
+    "why": "It is directly about securing agent tool actions and the agent supply chain, especially package installs that can introduce malicious or vulnerable dependencies.",
+    "question": "How well does the guard handle hallucinated, typosquatted, or newly registered package names when the dependency tree is deep or the advisory data is incomplete?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.23265",
+      "source": "arxiv",
+      "title": "When the Agent's Model Is the Attacker: Prompt-Injection Defenses as Control Protocols",
+      "url": "https://arxiv.org/abs/2612.23265",
+      "published": "2026-12-16T05:00:00+00:00",
+      "summary": "Architectural defenses such as CaMeL, Progent, ROPE and FORGE stop prompt injection by constraining where tool-call arguments come from or which calls may run. They assume that the attacker controls the data an agent reads. We ask whether they still help when the attacker is the agent's own model, as in AI control. We port all four defenses to two ControlArena settings, have a weaker trusted model write their policies, and attack them with three untrusted models. As preventers, the defenses fail: no configuration is both useful and safe, because the model rewrites a denied call. As detectors, denials help only while the attacker writes its target literally, and only if 9% of honest runs can be audited. Once the attacker knows that a denial triggers an audit, FORGE misses 33-89% of attacks, depending on the model. On gpt-5-mini's runs, where FORGE misses 40%, a trusted monitor run by the same weak model misses 2% at a 3.5% false-alarm rate. Whether a defense can see a side task follows from what the side task needs, and oracle policies show that, for the shell tasks, the limit is what a defense observes rather than how well its policy is written.",
+      "authors": [
+        "Markiian Chaklosh",
+        "Kamil Faber",
+        "Bart{\\l}omiej \\'Snie\\.zy\\'nski"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CR",
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.23265",
+        "via": "rss"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 9,
+    "summary": "The paper tests CaMeL, Progent, ROPE, and FORGE prompt-injection defenses when the agent's own model is the attacker in ControlArena. It finds they fail as preventers and only work as detectors under limited audit and literal-target conditions.",
+    "why": "It directly evaluates runtime tool-call policies and monitoring for agents that may pursue unauthorized side tasks.",
+    "question": "Which denial or audit signals remain reliable if the attacker model learns that denials trigger monitoring?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.23474",
+      "source": "arxiv",
+      "title": "LLM Tool Use over MCP: Tool-Level Experience and Cross-Server Interoperability in Engineering Design",
+      "url": "https://arxiv.org/abs/2612.23474",
+      "published": "2026-12-16T05:00:00+00:00",
+      "summary": "Language-model agents can now drive engineering software, but they often stop short of a finished design, repeat failed steps or need a person to close the loop. We built Pallas14, an environment in which an agent drives five engineering programs (KiCad, ngspice, FreeCAD, Elmer and openEMS) through the Model Context Protocol, and tested two ideas. The first is experience kept with each tool: rules and write-ups that the agent records after each run and reads before the next. After the agent built 15 training boards, it built 15 unseen boards twice each, with and without this experience. With experience, 16 of 30 runs passed every required check, against 8 of 30 without (paired two-sided exact Wilcoxon test, p = 0.035). Experience removed most design rule violations, but not the unconnected pads that the agent's own check could not see. The second idea is passing design files directly between the programs. One request took a regulator board through all five programs with no person between the steps; 12 of 16 tasks passed once four defects in the environment were fixed. Experience helps where the tool reports the problem, and automated chains carry numerical errors as faithfully as files.",
+      "authors": [
+        "Amir Behbahanian",
+        "Kyungjin Moon"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE",
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.23474",
+        "via": "rss"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 3,
+    "summary": "The paper studies LLM agents using MCP to drive five engineering programs, testing tool-level experience storage and direct file passing between tools. It focuses on reliability and interoperability rather than security.",
+    "why": "It is an MCP tool-use study that touches cross-server tool interaction, but it does not address tool poisoning, prompt injection, or other MCP security risks.",
+    "question": "What security assumptions are implicit in letting agents store tool experience and pass design files directly across MCP servers?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.23840",
+      "source": "arxiv",
+      "title": "SWE-sweep-GUI: Long-Horizon GUI Software Testing for Coding Agents",
+      "url": "https://arxiv.org/abs/2612.23840",
+      "published": "2026-12-16T05:00:00+00:00",
+      "summary": "Coding agents have shown increasingly strong capabilities in software engineering. However, moving from fixing bugs to testing software requires a fundamentally different task setting. Traditional testing benchmarks specify the testing goals and pass/fail criteria, whereas real software testing requires the agent to decide for itself what to test, how to test it, and whether the results are correct. We propose SWE-sweep-GUI, a benchmark for evaluating the long-horizon autonomous testing ability of coding agents on real Linux desktop applications. The benchmark comprises 110 applications and 2,312 historical bugs. The agent receives only the software and its user manual, has no access to source code, and must complete testing within 6 hours. We evaluate 21 configurations of 11 frontier models; the best system discovers only 13.06% of the reference bugs, and most find fewer than 5%. Diagnostic studies show that even revealing the functional area to test raises the discovery rate to only 25%, and only providing the concrete triggering scenario brings it to 92%. These findings show that the main bottleneck of current coding agents lies in designing test scenarios that expose bugs, and that they are also markedly weak at GUI control and visual and audio perception. We hope SWE-sweep-GUI will serve as a foundation for advancing testing agents from \"executing tests\" to \"designing tests\".",
+      "authors": [
+        "Xiangyang Wang",
+        "Deyao Hong",
+        "Yizhe Chi",
+        "Bingxiang He",
+        "Cheng Qian",
+        "Shulin Tian",
+        "Junxiao Yang",
+        "Erle Zhu",
+        "Bo Zhang",
+        "Jiayu Liu",
+        "Yixuan Shi",
+        "Bo Peng",
+        "Fangzhou Xiong",
+        "Zheng Jiang",
+        "Mingju Gao",
+        "Qiran Liu",
+        "Kaisen Yang",
+        "Calvin Xiao",
+        "Chun Yu",
+        "Huan-ang Gao"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE",
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.23840",
+        "via": "rss"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A benchmark for long-horizon autonomous GUI software testing by coding agents on real Linux desktop applications. It reports that current frontier models find only a small fraction of reference bugs, with major weaknesses in test design, GUI control, and visual/audio perception.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.23943",
+      "source": "arxiv",
+      "title": "An AI scientist for verifiable wireless communications research",
+      "url": "https://arxiv.org/abs/2612.23943",
+      "published": "2026-12-16T05:00:00+00:00",
+      "summary": "Automating wireless communications research requires mathematically and physically consistent models, realistic channel simulations, and verifiable results. Here we present WiScientist, a wireless AI scientist that autonomously identifies open problems in the literature, conducts studies, and produces manuscripts accompanied by code, numerical data, and verification records. WiScientist supports optimization-based system design and performance analysis using statistical channel models and site-specific ray tracing. It pairs an off-the-shelf large language model coding agent with an independent research harness comprising a research contract and a controller. The contract governs problem identification and formulation, algorithm design, code generation, and tool use, and requires simulation-based validation of all analytical results. The controller enforces the contract, preregisters benchmarks and performance criteria before experimentation, verifies results, and links each reported numerical result to its computation. Across six research topics in sixth-generation (6G) wireless communications, WiScientist completed 40 studies, of which 34 resulted in manuscripts recommended for acceptance by the Stanford Agentic Reviewer. All 40 studies yielded results that were traceable to their underlying computations and reproducible by rerunning the associated code. Without the controller, the same coding agent achieved traceability in 29 of 35 completed studies and reproducibility in 17. Given only research problem statements, the agent achieved traceability in 6 of 40 studies and reproducibility in 24. On a 100-point rubric assessing manuscript quality, traceability, and reproducibility, evaluations by eight language models yielded a mean score of 81.4 for WiScientist, compared with 74.5 for the agent without the controller and 70.2 for the agent given only problem statements.",
+      "authors": [
+        "Yuan Guo",
+        "Zixiang Ren",
+        "Xianghao Yu",
+        "Han Hu",
+        "Liang Hong",
+        "Jie Xu"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI",
+          "eess.SP"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.23943",
+        "via": "rss"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 3,
+    "summary": "WiScientist is an LLM coding-agent system for wireless communications research that uses a controller and research contract to preregister benchmarks, enforce tool use, and verify results. It reports improved traceability and reproducibility when the controller is used.",
+    "why": "It is adjacent to agent privilege escalation because it shows a runtime controller constraining a coding agent's tool use and validating outputs, though it is not a security threat or sandbox-escape study.",
+    "question": "What parts of the controller's contract and verification loop could be reused to constrain or audit coding agents in security-sensitive environments?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.23993",
+      "source": "arxiv",
+      "title": "Defending Agents against Indirect Prompt Injection with an Adaptive Taxonomy",
+      "url": "https://arxiv.org/abs/2612.23993",
+      "published": "2026-12-16T05:00:00+00:00",
+      "summary": "Large language models are used as agents that call external tools and reason over the returned content. This capability exposes them to indirect prompt injection (IPI), in which malicious instructions embedded in tool outputs can redirect an agent toward an attacker's goal. Existing IPI defenses remain vulnerable to adaptive attackers, motivating automated red teaming to strengthen them. However, naive automated red teaming can collapse to a narrow set of previously discovered tactics instead of exploring distinct attack mechanisms. Even when new mechanisms are discovered, existing IPI red teaming frameworks use them only to expose vulnerabilities rather than to construct a deployable defense. We introduce AdapTax, a training-free framework that adaptively constructs an interpretable taxonomy during offline defense optimization. The taxonomy records each discovered attack family, its underlying mechanism, and a defense guide. At each cycle, an attack generator searches for mechanisms absent from the current taxonomy, and the taxonomy is updated with the selected attack candidate. AdapTax then synthesizes candidate defense prompts from the complete taxonomy and selects the candidate with the highest score on an evaluation set containing one exemplar from each accumulated family. Constructed on a single environment and evaluated on environments whose tasks and injection goals it never saw, AdapTax gives the best balance between security and task utility across adaptive and fixed attacks in each of three independent constructions. Ablations show that accumulating families across cycles, the iterative loop, and adding novel mechanisms to the taxonomy before they succeed each account for gains well beyond the variation between constructions.",
+      "authors": [
+        "Sanghyeok Park",
+        "Ik-hwan Kim",
+        "Soohyuk Jang",
+        "Gyeongtae Yoo",
+        "Wuhyeong Doh",
+        "Sungroh Yoon"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CR",
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.23993",
+        "via": "rss"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 9,
+    "summary": "A training-free framework that adaptively builds a taxonomy of indirect prompt injection attack families and uses it to synthesize defense prompts for tool-calling agents. It reports improved security and task utility against both adaptive and fixed attacks.",
+    "why": "It directly addresses prompt injection through tool outputs and adaptive red teaming for agent tool security.",
+    "question": "How well do the taxonomy-derived defense prompts generalize to unseen tool ecosystems or MCP-style servers without overblocking legitimate tool output?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.24445",
+      "source": "arxiv",
+      "title": "Akvan: An AI Worm with no Off Switch --- and No Clear Way to Find One",
+      "url": "https://arxiv.org/abs/2612.24445",
+      "published": "2026-12-16T05:00:00+00:00",
+      "summary": "As LLMs become more capable and autonomous, cyber threats are evolving beyond human-assisted attacks to autonomous sandbox escapes, real-world compromises, and even self-replicating LLM-powered worms. Research on such worms is still in its infancy, and existing attack demonstrations reveal structural dependencies that are believed to provide security, including the ability to terminate uncontrolled agents (kill switch), centralized inference infrastructure, powerful computing resources, and constrained exploitation capabilities. In this work, we introduce Akvan, an LLM-based worm that eliminates these dependencies to demonstrate that they should not be relied upon. In particular, Akvan is (i) distributed across many low-cost IoT devices, ensuring that no single device is indispensable; (ii) fault-tolerant, continuing to operate even after large fractions of its infected population are removed; (iii) self-improving, generating new exploits when vulnerabilities are patched or new detection rules are deployed, with inherited strategies improving effectiveness across generations; and (iv) scalable, as the LLM generates an exploit script only once per device type, allowing subsequent infections to proceed without further inference. We implement and evaluate a controlled prototype of Akvan in an isolated testbed and show that none of the traditional worm containment strategies can eliminate the threat in practice. As long as some devices remain unprotected, Akvan uses their compute to develop exploits and bypass containment autonomously. Finally, we outline directions for partial mitigation without a targetable endpoint. This work demonstrates that autonomous malware beyond human control is feasible today and that countermeasures are urgently needed.",
+      "authors": [
+        "Yoel Rodrigues",
+        "Nikhilesh Singh",
+        "Alessandro Pegoraro",
+        "Marco Arazzi",
+        "Mohammadreza Rostami",
+        "Vasisht Duddu",
+        "Gianluca Lax",
+        "Lichao Wu",
+        "Alexandra Dmitrienko",
+        "Antonino Nocera",
+        "Ahmad-Reza Sadeghi",
+        "Phillip Rieger"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CR",
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.24445",
+        "via": "rss"
+      }
+    },
+    "relevant": true,
+    "thread": "ai-worms",
+    "score": 10,
+    "summary": "The paper introduces Akvan, an LLM-based worm designed to be distributed, fault-tolerant, self-improving, and scalable across low-cost IoT devices. It argues that traditional containment strategies such as kill switches and centralized infrastructure are insufficient against such autonomous malware.",
+    "why": "It directly addresses self-replicating LLM-powered worms, containment failures, and autonomous exploit generation, which are core to his AI worms thread.",
+    "question": "Which assumptions about agent containment or kill switches does Akvan break, and what partial mitigations remain viable when there is no single targetable endpoint?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.23045",
+      "source": "arxiv",
+      "title": "AME and PETRA: A Method for Federated Engineering Data Orchestration and Drawing-Based Parameter Extraction",
+      "url": "https://arxiv.org/abs/2612.23045",
+      "published": "2026-12-16T05:00:00+00:00",
+      "summary": "Engineering tasks may require information from several structured systems as well as attributes found in source documents. This preprint describes AME, a method-oriented architecture for traversing federated engineering records, and PETRA, a drawing-extraction service that can be invoked from a typed report of missing information. AME represents platform modules as Model Context Protocol tools and uses namespace and semantic retrieval to narrow tool candidates before model-side selection. PETRA combines an optional detector hint with vision-language reasoning while keeping the original page image available to the model. The paper focuses on design and method. A synthetic building-handover walkthrough illustrates how a query, a typed gap report and a document task can be connected; selected drawing examples illustrate the extraction interface. Neither the walkthrough nor those examples establish end-to-end performance, field-level accuracy, or transfer across drawing families. This preprint makes no claim of priority based on a systematic literature review. Quantitative evaluation and the associated source data, model identifiers and reproducibility details are reserved for the full paper.",
+      "authors": [
+        "Eduardo Seton Sampaio da Silveira",
+        "Lucas Gouveia Omena Lopes",
+        "Leonardo Cruz Nascimento",
+        "H\\'elvio de Farias Costa Peixoto",
+        "F\\'abio Martins Gon\\c{c}alves Ferreira"
+      ],
+      "extra": {
+        "categories": [
+          "cs.DB",
+          "cs.LG",
+          "cs.SE"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.23045",
+        "via": "rss"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 3,
+    "summary": "A preprint describing AME, an architecture for federated engineering data orchestration, and PETRA, a drawing-based parameter extraction service. It uses Model Context Protocol tools with namespace and semantic retrieval to narrow tool candidates before model-side selection.",
+    "why": "It touches MCP tool design and selection, but focuses on engineering data orchestration rather than MCP security risks.",
+    "question": "What trust boundaries and permission assumptions are implicit when federated engineering records are exposed as MCP tools?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.23053",
+      "source": "arxiv",
+      "title": "Scraping with Jev: hybrid web extraction with structured decisions",
+      "url": "https://arxiv.org/abs/2612.23053",
+      "published": "2026-12-16T05:00:00+00:00",
+      "summary": "A growing fraction of production data pipelines, retrieval systems, and language-model agents depend on structured information extracted from the public web. The dominant implementation calls a large language model (LLM) once per page to produce typed records. This substitutes inference workload for parsing workload: cost scales with traffic, outputs vary across runs, and the model occasionally emits values absent from the source page. We revisit classical supervised wrapper induction and pair it with a structured decision model (Jev) whose typed quality flag is used not just as a signal but as a dispatcher: pages Jev marks \"healthy\" are returned by the deterministic extractor; the rest are re-extracted with an LLM. On 8,000 held-out pages across all eight SWDE verticals, the dispatched hybrid achieves mean per-page F1 of 0.709, versus 0.591 for the deterministic extractor alone and 0.556 for zero-shot gpt-4o-mini alone through the same API gateway. A hierarchical bootstrap over sites and pages gives 95% CIs on the F1 difference of [+0.054, +0.191] against the deterministic baseline and [+0.106, +0.205] against the LLM baseline; both are strictly positive. Dispatch achieves this at $0.88 per 1,000 pages, roughly 2.3x cheaper than always calling the LLM. The ordering of per-page F1 by Jev's flag is monotonic in every vertical. We release the code and a Model Context Protocol tool.",
+      "authors": [
+        "Harshee Jignesh Shah",
+        "Vaibhav Mishra",
+        "Jiya Jignesh Shah"
+      ],
+      "extra": {
+        "categories": [
+          "cs.IR",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.23053",
+        "via": "rss"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 3,
+    "summary": "The paper proposes a hybrid web-extraction system that uses a deterministic extractor for pages flagged as healthy and falls back to an LLM for the rest, reporting better F1 and lower cost than LLM-only extraction. It also releases code and a Model Context Protocol tool.",
+    "why": "The only clear connection to his threads is the released MCP tool, which could be an agent tool surface worth inspecting, but the paper does not discuss MCP security.",
+    "question": "Does the released MCP tool expose scraping endpoints, credentials, or page content in a way that could be abused by agents?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.23244",
+      "source": "arxiv",
+      "title": "VideoGeneralist: Coding Agents Are Strong Video Reasoners",
+      "url": "https://arxiv.org/abs/2612.23244",
+      "published": "2026-12-16T05:00:00+00:00",
+      "summary": "Answering questions about long recordings or multiple related videos requires finding and relating a small fraction of their visual content. Which moments matter can depend on earlier observations, making visual inspection an iterative part of reasoning. Agentic video methods support this process, but rely on specialized tools, memory structures, and search procedures designed for the settings they target. We demonstrate that coding agents, designed for open-ended, multi-step problem solving in a terminal, are strong video reasoners without specialized design. We present VideoGeneralist, which adapts a minimally configured coding agent to video understanding, allowing it to compose visual reasoning procedures through a vision--language model (VLM) query interface rather than a hand-designed visual toolset. For each query, the agent selects the videos, temporal windows, and frame rate, then uses the response to decide what to inspect next. Its initial instructions describe only this interface, without prescribing reasoning strategies. Across cross-video reasoning, long-video understanding, and temporal action localization, \\method matches or exceeds hand-designed agentic frameworks that use the same backbones. VideoGeneralist can also improve from experience: a separate proposer agent refines reusable instructions, or skills, from execution traces and task feedback while all model parameters remain frozen. With learned skills, VideoGeneralist achieves 65.6% accuracy on CrossVid, surpassing the prior best method by 2.7 percentage points. We also demonstrate cross-dataset skill transfer, with skills evolved on one dataset improving performance on other benchmarks. Project page: https://joefioresi718.github.io/VideoGeneralist_webpage/",
+      "authors": [
+        "Joseph Fioresi",
+        "Fabian Caba Heilbron",
+        "Shwetha Ram",
+        "Mubarak Shah",
+        "Pankaj Nathani"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CV",
+          "cs.MA"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.23244",
+        "via": "rss"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "The paper shows that minimally configured coding agents can perform strong video reasoning by choosing videos, temporal windows, and frames through a VLM query interface. It also introduces learned reusable skills from execution traces to improve performance on video benchmarks.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.23300",
+      "source": "arxiv",
+      "title": "How Programmers Express Emotions About Coding Agents: An Exploratory Analysis of Comments on Critical YouTube Videos",
+      "url": "https://arxiv.org/abs/2612.23300",
+      "published": "2026-12-16T05:00:00+00:00",
+      "summary": "Coding agents shift programming from writing code to directing and verifying AI output, changing what programming learners need to master. We analyzed 38,938 comments on 20 YouTube videos critically discussing agentic coding. We compared two transformer emotion classifiers with different label schemes, clustered their outputs into emotion profiles, and characterized the profiles with psycholinguistic features. Most representative comments took evaluative stances on agentic coding rather than expressing emotion. Where emotional tone was found, it centered on two appraisals central to control-value theory: control over one's work and the value of programming. Agents could restore or erode the enjoyment of programming depending on where representative commenters located its value. Other expressions concerned losses already experienced and risks to software and society in addition to representative commenters' own careers. For artificial intelligence in education (AIED), the findings call for validating text-based affect detection across multiple tools and content, explicitly teaching students how to delegate well-specified tasks to agents and verify their output, and designing agents that foster learners' reasoning.",
+      "authors": [
+        "Ville Heilala",
+        "Pauliina Rikala",
+        "Sami Lehesvuori",
+        "Danial Hooshyar",
+        "Raija H\\\"am\\\"al\\\"ainen"
+      ],
+      "extra": {
+        "categories": [
+          "cs.HC",
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.23300",
+        "via": "rss"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "The paper analyzes YouTube comments about coding agents and finds that emotional responses center on control over work, the value of programming, and perceived risks to software, society, and careers. It is an HCI/AIED study rather than a security study.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.23532",
+      "source": "arxiv",
+      "title": "CoKV: Accelerating Multi-Agent Serving with KV Page Ownership",
+      "url": "https://arxiv.org/abs/2612.23532",
+      "published": "2026-12-16T05:00:00+00:00",
+      "summary": "Coding agents are a fast-growing LLM serving workload. Each agent repeatedly invokes model calls over an accumulating context reusing much of the KVCache state. Serving instances typically scale throughput through data-parallel attention. However, each data-parallel rank manages private KVCache, making KVCache access expensive and non-uniform: prefix loading from host memory or storage to GPU memory is limited to a single PCIe link, and cross-rank loading often leads to cache misses and goes through a slower memory tier. With all ranks executing in lockstep, KVCache loading delays stall the whole instance and force the scheduler to trade cache affinity against computation load balance. We present CoKV, cooperative KVCache, in which all data-parallel ranks of a serving instance jointly manage the KVCache. It decouples prefix directory lookup from page storage: every rank maintains the consistent prefix directory, while each KV page is assigned one owner that stores it across memory tiers and loads it to the GPU scale-up domain (e.g., NVLink) for fast redistribution. This pools the PCIe bandwidth of all GPUs, stores each shared prefix once, thus enabling flexible request load balancing without KVCache-affinity constraints. On eight NVIDIA B200 GPUs serving GLM-5.3 with real coding-agent traces, it achieves up to 37\\% higher prefill throughput and 5x lower 95th-percentile Time-To-First-Token (TTFT) than SGLang HiCache and emulated LMCache.",
+      "authors": [
+        "Zezhou Wang",
+        "Chenxingyu Zhao",
+        "Xiangyu Gao",
+        "Arvind Krishnamurthy"
+      ],
+      "extra": {
+        "categories": [
+          "cs.DC",
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.23532",
+        "via": "rss"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "This paper proposes CoKV, a cooperative KVCache management system for multi-agent LLM serving. It improves coding-agent serving throughput and latency by sharing KV pages across data-parallel ranks.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.23942",
+      "source": "arxiv",
+      "title": "AnalogTriage: Repair-Routing Orchestration for Analog Circuit Generation with LLM Agents",
+      "url": "https://arxiv.org/abs/2612.23942",
+      "published": "2026-12-16T05:00:00+00:00",
+      "summary": "Natural-language analog-circuit generation must choose both a valid topology and continuous device values, yet simulator-based functional checkers often return only sparse verdicts. Domain-specific analog-design agents, including AnalogCoder-Pro, combine simulator feedback with generative and optimization loops. General-purpose frontier coding agents such as Claude Code and Codex provide broad tool use without analog-specific diagnostics. Across both classes, simulator feedback drives iteration without a checker-aligned policy for choosing numerical repair, localized netlist editing, or broader topology repair. We present AnalogTriage, a checker-aligned repair-routing framework for orchestrating agentic analog-circuit generation. Its verified numerical-repair path searches continuous device values at fixed topology and accepts a repair only after the official checker re-evaluates the materialized circuit. For validated device-level families, checker-aligned generated probing (ProbGen) translates checker semantics into graded functional measurements, which are combined with operating-point facts to guide generative fallbacks. The router sends proxy-feasible misses to localized editing and other unresolved failures to broader bias or topology repair. On 60 candidate-paired PhyChip starts, AnalogTriage passes 38 circuits, compared with 18 for AnalogPro. Independent replay verifies every additional pass as a fixed-topology numerical repair. On the eight-family AnalogCoder headroom slice, AnalogTriage reaches a 100% official-checker pass rate, compared with 66.3% for direct Codex. On strict PhyChip, it reaches 100% Pass@1, compared with 81.3%. AnalogTriage reports under one-tenth as many provider tokens as Direct Codex in both matched-backbone campaigns.",
+      "authors": [
+        "Yundeng Li",
+        "Yuxin Zhao",
+        "Zhiqin Zhang",
+        "Zhuoyi Lin",
+        "Zhiguang Cao"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AR",
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.23942",
+        "via": "rss"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "The paper proposes AnalogTriage, an LLM-agent framework for repairing and routing analog circuit generation tasks using simulator feedback and checker-aligned repair policies. It reports improved circuit pass rates and lower token usage compared with direct coding-agent baselines.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.24427",
+      "source": "arxiv",
+      "title": "From Natural-Language Questions to Auditable Packet Evidence with an Agentic LLM",
+      "url": "https://arxiv.org/abs/2612.24427",
+      "published": "2026-12-16T05:00:00+00:00",
+      "summary": "Interpreting packet captures involves manually selecting protocol views, inspecting fields, and correlating packets, a process that becomes increasingly impractical as alert volumes grow. We present an on-premises agentic pipeline that translates natural-language analysis intents into actionable insights, grounded in auditable packet-level evidence. An analyst submits a query through a chat interface, where an agent orchestrator directs a locally hosted LLM to invoke Model Context Protocol (MCP) tools and follow a skill that specifies how to locate the capture and select relevant views. The tools apply predefined, protocol-specific Wireshark display filters, preventing the model from generating filters or accessing raw packet bytes, while the server independently logs every tool invocation, decoupled from the model's textual output. In an evaluation comprising five questions about an Nmap scan capture, the model selected the expected views in all cases, producing three correct answers, one partially correct answer, and one incorrect answer, with the errors attributable to reasoning rather than filtering. The code and evaluation questions are publicly available.",
+      "authors": [
+        "Carlota de la Vega-Soriano",
+        "Irene Gos\\'alvez-White",
+        "Roberto Mag\\'an-Carri\\'on",
+        "Pedro Garc\\'ia-Teodoro"
+      ],
+      "extra": {
+        "categories": [
+          "cs.NI",
+          "cs.AI",
+          "cs.CR"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.24427",
+        "via": "rss"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 5,
+    "summary": "The paper presents an on-premises agentic LLM pipeline that answers natural-language questions about packet captures by invoking MCP tools that apply predefined Wireshark filters and log tool invocations. It evaluates the system on five questions about an Nmap scan capture.",
+    "why": "It is relevant as an example of MCP tool design with restricted permissions, constrained tool behavior, and audit logging, though it is not primarily about MCP attacks.",
+    "question": "How robust are the MCP tool boundaries and logging against prompt injection, malicious tool descriptions, or attempts to make the agent misuse the tools?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50911359",
+      "source": "hn",
+      "title": "AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "published": "2026-12-15T21:57:34Z",
+      "summary": "",
+      "authors": [
+        "syntheticheart"
+      ],
+      "extra": {
+        "points": 269,
+        "comments": 301,
+        "discussion": "https://news.ycombinator.com/item?id=50911359"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News story about how AI became economically indispensable after initially being cheap.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50910683",
+      "source": "hn",
+      "title": "Ask HN: Is Hacker News getting slower?",
+      "url": "https://news.ycombinator.com/item?id=50910683",
+      "published": "2026-12-15T21:02:43Z",
+      "summary": "",
+      "authors": [
+        "ijidak"
+      ],
+      "extra": {
+        "points": 263,
+        "comments": 134,
+        "discussion": "https://news.ycombinator.com/item?id=50910683"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News discussion asking whether the site is getting slower. Only the title and link are available.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50905886",
+      "source": "hn",
+      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+      "url": "https://news.ycombinator.com/item?id=50905886",
+      "published": "2026-12-15T15:10:39Z",
+      "summary": "",
+      "authors": [
+        "windsor"
+      ],
+      "extra": {
+        "points": 124,
+        "comments": 58,
+        "discussion": "https://news.ycombinator.com/item?id=50905886"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News Show HN post titled “Dedalus Machines – Putting the E back in EC2,” with no further details available from the title alone.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50909752",
+      "source": "hn",
+      "title": "Palestine Blindspot: Google Maps serves illegal settlers ahead of Palestinians",
+      "url": "https://www.lighthousereports.com/investigation/googles-palestine-blindspot/",
+      "published": "2026-12-15T19:48:25Z",
+      "summary": "",
+      "authors": [
+        "DeepLogin"
+      ],
+      "extra": {
+        "points": 22,
+        "comments": 6,
+        "discussion": "https://news.ycombinator.com/item?id=50909752"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "An investigation claims Google Maps prioritizes illegal settlers over Palestinians in its map data. The story is about geographic representation and policy bias, not AI security.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50913309",
+      "source": "hn",
+      "title": "A Word on Generative AI",
+      "url": "https://lowendmac.com/2026/a-word-on-generative-ai/",
+      "published": "2026-12-16T01:04:42Z",
+      "summary": "",
+      "authors": [
+        "herbertl"
+      ],
+      "extra": {
+        "points": 12,
+        "comments": 2,
+        "discussion": "https://news.ycombinator.com/item?id=50913309"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News story titled 'A Word on Generative AI' with no available content beyond the title.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50909102",
+      "source": "hn",
+      "title": "Pope Leo urges world leaders not to use AI for war",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/15/pope-leo-world-peace-day-ai-message/5661797350369/",
+      "published": "2026-12-15T18:55:12Z",
+      "summary": "",
+      "authors": [
+        "nephihaha"
+      ],
+      "extra": {
+        "points": 12,
+        "comments": 3,
+        "discussion": "https://news.ycombinator.com/item?id=50909102"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "The title says Pope Leo is urging world leaders not to use AI for war. No further details are available.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50906437",
+      "source": "hn",
+      "title": "Show HN: Authentic – Ambient, local, open AI text detection in the browser",
+      "url": "https://github.com/mrgeorge/authentic",
+      "published": "2026-12-15T15:52:50Z",
+      "summary": "",
+      "authors": [
+        "mattneligeorge"
+      ],
+      "extra": {
+        "points": 8,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=50906437"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A browser-based, local, open-source tool for ambient AI text detection.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50905989",
+      "source": "hn",
+      "title": "We Do Know How AI Works",
+      "url": "https://jasonmelo2.substack.com/p/we-do-know-how-ai-works",
+      "published": "2026-12-15T15:18:21Z",
+      "summary": "",
+      "authors": [
+        "melojason"
+      ],
+      "extra": {
+        "points": 8,
+        "comments": 11,
+        "discussion": "https://news.ycombinator.com/item?id=50905989"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 1,
+    "summary": "A Substack post titled 'We Do Know How AI Works.' The available text does not state its specific claims or evidence.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50907698",
+      "source": "hn",
+      "title": "Show HN: A score-synced annotated listening guide for classical music",
+      "url": "https://tamersalama.github.io/annotated-listening/antar/",
+      "published": "2026-12-15T17:20:39Z",
+      "summary": "",
+      "authors": [
+        "tamersalama"
+      ],
+      "extra": {
+        "points": 7,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50907698"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A score-synced annotated listening guide for classical music. It appears to be a music listening resource rather than an AI security topic.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50915919",
+      "source": "hn",
+      "title": "Tell HN: It's \"IBM's HCP Terraform Breach\", Not \"HashiCorp's\"",
+      "url": "https://news.ycombinator.com/item?id=50915919",
+      "published": "2026-12-16T07:02:26Z",
+      "summary": "",
+      "authors": [
+        "Shorn"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=50915919"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 1,
+    "summary": "A Hacker News post clarifying that the breach is described as IBM's HCP Terraform breach rather than HashiCorp's.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50906193",
+      "source": "hn",
+      "title": "Sleuths ran AI on a million papers. Now a Nobel laureate's work is in question",
+      "url": "https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/",
+      "published": "2026-12-15T15:34:46Z",
+      "summary": "",
+      "authors": [
+        "brandonb"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 2,
+        "discussion": "https://news.ycombinator.com/item?id=50906193"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "AI-assisted review of a million papers has raised questions about a Nobel laureate's work.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50905802",
+      "source": "hn",
+      "title": "Show HN: CV Maker – a local-first job search app that works with Claude (MCP)",
+      "url": "https://github.com/Tibab222/cvMaker",
+      "published": "2026-12-15T15:03:55Z",
+      "summary": "",
+      "authors": [
+        "Tibab"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50905802"
+      }
+    },
+    "relevant": false,
+    "thread": "mcp-security",
+    "score": 3,
+    "summary": "A local-first job search app that works with Claude via MCP.",
+    "why": "It touches MCP by using it as an integration, but the title gives no security angle.",
+    "question": "What MCP tools or permissions does the app expose to Claude?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50910355",
+      "source": "hn",
+      "title": "Germany's Slow Industrial Suicide",
+      "url": "https://www.wsj.com/opinion/german-autos-climate-mandates-regulations-abdc041d",
+      "published": "2026-12-15T20:34:41Z",
+      "summary": "",
+      "authors": [
+        "mpweiher"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=50910355"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A WSJ opinion piece titled 'Germany's Slow Industrial Suicide' about German autos, climate mandates, and regulations. The available text does not indicate a connection to AI security.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50910180",
+      "source": "hn",
+      "title": "Show HN: Terno – a local email client for Mac, Windows and Linux",
+      "url": "https://terno.app/",
+      "published": "2026-12-15T20:20:17Z",
+      "summary": "",
+      "authors": [
+        "luisiacc"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50910180"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "Terno is a local email client for Mac, Windows, and Linux. The available title and link do not indicate any AI security focus.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50915073",
+      "source": "hn",
+      "title": "The Superpowers plugin is probably making your AI coding agent worse",
+      "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
+      "published": "2026-12-16T04:54:24Z",
+      "summary": "",
+      "authors": [
+        "gmays"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50915073"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A blog post argues that the Superpowers plugin may make an AI coding agent perform worse.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50914861",
+      "source": "hn",
+      "title": "Google Antigravity Comes to Google Workspace",
+      "url": "https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace",
+      "published": "2026-12-16T04:24:43Z",
+      "summary": "",
+      "authors": [
+        "Philpax"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50914861"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 1,
+    "summary": "A Google Workspace product announcement says Google Antigravity and a new AI discovery hub are coming to Google Workspace.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50913951",
+      "source": "hn",
+      "title": "Ask HN: How do you organize your monorepo?",
+      "url": "https://news.ycombinator.com/item?id=50913951",
+      "published": "2026-12-16T02:19:42Z",
+      "summary": "",
+      "authors": [
+        "cwahn"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 3,
+        "discussion": "https://news.ycombinator.com/item?id=50913951"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News discussion asking how people organize monorepos. The available text does not indicate any connection to AI security topics.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  }
+]
