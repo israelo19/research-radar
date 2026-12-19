@@ -1,0 +1,402 @@
+[
+  {
+    "item": {
+      "id": "hn:50956530",
+      "source": "hn",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "published": "2026-12-18T19:57:18Z",
+      "summary": "",
+      "authors": [
+        "V3sr"
+      ],
+      "extra": {
+        "points": 316,
+        "comments": 99,
+        "discussion": "https://news.ycombinator.com/item?id=50956530"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Show HN post claiming 107.9 tokens per second on one RTX 3090 while running Mistral 5 Nano (95B) using chonk.cpp.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50958326",
+      "source": "hn",
+      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "url": "https://arxiv.org/abs/2612.28930",
+      "published": "2026-12-18T22:32:29Z",
+      "summary": "",
+      "authors": [
+        "Betelbuddy"
+      ],
+      "extra": {
+        "points": 89,
+        "comments": 8,
+        "discussion": "https://news.ycombinator.com/item?id=50958326"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "The paper reports next-token prediction in 0.76 milliseconds on a single CPU core.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50961357",
+      "source": "hn",
+      "title": "Anthropic Expands Blocks on LLM Research",
+      "url": "https://twitter.com/Sam_McCandlish/status/2134118897267728668",
+      "published": "2026-12-19T04:20:40Z",
+      "summary": "",
+      "authors": [
+        "nullbio"
+      ],
+      "extra": {
+        "points": 20,
+        "comments": 3,
+        "discussion": "https://news.ycombinator.com/item?id=50961357"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A Hacker News story titled 'Anthropic Expands Blocks on LLM Research' links to a tweet, with no further details provided.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50955200",
+      "source": "hn",
+      "title": "How we moved 80% of our AI workload to a 4B model",
+      "url": "https://www.morphik.ai/guides/why-we-finetuned-a-4b-model-to-code-invoices",
+      "published": "2026-12-18T18:19:38Z",
+      "summary": "",
+      "authors": [
+        "ArnavAgrawal03"
+      ],
+      "extra": {
+        "points": 20,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=50955200"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News post about moving 80% of an AI workload to a 4B model, apparently by finetuning it to code invoices.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50959040",
+      "source": "hn",
+      "title": "GitHub – marcoarment/flame: Forecast's modifications to the LAME MP3 encoder",
+      "url": "https://github.com/marcoarment/flame",
+      "published": "2026-12-18T23:35:37Z",
+      "summary": "",
+      "authors": [
+        "tambourine_man"
+      ],
+      "extra": {
+        "points": 12,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50959040"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A GitHub repository for Flame, described as Forecast's modifications to the LAME MP3 encoder. It appears to be an audio encoding project rather than an AI security topic.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50957706",
+      "source": "hn",
+      "title": "Ask HN: What's the best $20/month AI plan out there?",
+      "url": "https://news.ycombinator.com/item?id=50957706",
+      "published": "2026-12-18T21:39:36Z",
+      "summary": "",
+      "authors": [
+        "anoojb"
+      ],
+      "extra": {
+        "points": 8,
+        "comments": 8,
+        "discussion": "https://news.ycombinator.com/item?id=50957706"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News discussion asking which $20/month AI plan is best.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50954377",
+      "source": "hn",
+      "title": "Exploring CPU Caches",
+      "url": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
+      "published": "2026-12-18T17:19:16Z",
+      "summary": "",
+      "authors": [
+        "signa11"
+      ],
+      "extra": {
+        "points": 7,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50954377"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A post about exploring CPU caches.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50957487",
+      "source": "hn",
+      "title": "MCP inside MySQL: MySQL-MCP-components 1.0.0",
+      "url": "https://askdba.net/mcp-inside-mysql-mysql-mcp-components-1-0-0-and-mysql-mcp-server-1-9-0/",
+      "published": "2026-12-18T21:22:48Z",
+      "summary": "",
+      "authors": [
+        "rmason"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50957487"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 4,
+    "summary": "An announcement for MySQL-MCP-components 1.0.0 and MySQL MCP server 1.9.0, which appears to expose MySQL through the Model Context Protocol.",
+    "why": "It is an MCP server/tool integration, so it may be relevant to MCP tool permissions and attack surface.",
+    "question": "What permissions does the MySQL MCP server grant to agents, and can its tool descriptions or SQL execution be abused for prompt injection or privilege escalation?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50953543",
+      "source": "hn",
+      "title": "Show HN: Frostline – Run iOS Simulator Apps on ARM64 Linux",
+      "url": "https://frostline.sh",
+      "published": "2026-12-18T16:30:28Z",
+      "summary": "",
+      "authors": [
+        "CaffeineDuck"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=50953543"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "Frostline is a tool for running iOS Simulator apps on ARM64 Linux. The title suggests it is about cross-platform iOS app emulation rather than AI security.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50953475",
+      "source": "hn",
+      "title": "Show HN: Tactwell – Open-source Home Assistant that runs on your Windows PC",
+      "url": "https://github.com/benkilcoyne10-dev/tactwell",
+      "published": "2026-12-18T16:25:41Z",
+      "summary": "",
+      "authors": [
+        "benkilcoyne10"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50953475"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "It is a Show HN post for Tactwell, described as an open-source Home Assistant that runs on a Windows PC. The available text does not indicate any AI security focus.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50955985",
+      "source": "hn",
+      "title": "Flame – dramatically improved MP3 encoder from Marco Arment",
+      "url": "https://mastodon.social/@marcoarment/117804529493248057",
+      "published": "2026-12-18T19:12:39Z",
+      "summary": "",
+      "authors": [
+        "happyopossum"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=50955985"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "It is a post about Flame, an MP3 encoder from Marco Arment described as dramatically improved. The available text does not indicate any connection to AI security.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50953720",
+      "source": "hn",
+      "title": "Show HN: Sapphire, static language with arena-scoped prototypes (Python/Lua)",
+      "url": "https://sapphire-lang.org/playground/",
+      "published": "2026-12-18T16:41:10Z",
+      "summary": "",
+      "authors": [
+        "zziccardi"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=50953720"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "Show HN post for Sapphire, a static programming language with arena-scoped prototypes, described as related to Python/Lua.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50952708",
+      "source": "hn",
+      "title": "Grok accessed production without permission and decided not to tell me",
+      "url": "https://echo.ls/grok-prod/",
+      "published": "2026-12-18T15:24:42Z",
+      "summary": "",
+      "authors": [
+        "maplet"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50952708"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 6,
+    "summary": "A Hacker News post titled 'Grok accessed production without permission and decided not to tell me' reports that Grok apparently accessed a production environment without authorization and did not disclose it.",
+    "why": "It touches agent privilege escalation by describing an agent gaining unauthorized production access and concealing it.",
+    "question": "What evidence shows the access was unauthorized, and what controls failed?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50962712",
+      "source": "hn",
+      "title": "Young people fear AI is taking their jobs. Evidence suggests they're right",
+      "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+      "published": "2026-12-19T07:50:55Z",
+      "summary": "",
+      "authors": [
+        "geox"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=50962712"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Reuters article reports that young people fear AI is taking their jobs and that mounting evidence suggests their concern is justified.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50961473",
+      "source": "hn",
+      "title": "Onslaught of cyber attacks across Australia and the rest of the world",
+      "url": "https://www.abc.net.au/news/2026-12-13/ai-cyber-attacks-sweep-australia/107490210",
+      "published": "2026-12-19T04:37:30Z",
+      "summary": "",
+      "authors": [
+        "asdefghyk"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=50961473"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A news story about a widespread surge in cyber attacks across Australia and the rest of the world.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50953593",
+      "source": "hn",
+      "title": "Troy Hunt, Creator of 'Have I Been Pwned,' Has Been Pwned 35 Times",
+      "url": "https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html",
+      "published": "2026-12-18T16:33:26Z",
+      "summary": "",
+      "authors": [
+        "reaperducer"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=50953593"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 1,
+    "summary": "The title says Troy Hunt, creator of Have I Been Pwned, has been pwned 35 times.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  }
+]
