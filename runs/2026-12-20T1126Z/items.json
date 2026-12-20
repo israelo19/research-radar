@@ -1,0 +1,177 @@
+[
+  {
+    "item": {
+      "id": "hn:50968353",
+      "source": "hn",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "published": "2026-12-19T18:29:30Z",
+      "summary": "",
+      "authors": [
+        "f6v"
+      ],
+      "extra": {
+        "points": 1509,
+        "comments": 471,
+        "discussion": "https://news.ycombinator.com/item?id=50968353"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A Hacker News post says Opus 5.5 refuses to work on any “biology-adjacent” code.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50974454",
+      "source": "hn",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "published": "2026-12-20T07:48:49Z",
+      "summary": "",
+      "authors": [
+        "colinmcd"
+      ],
+      "extra": {
+        "points": 188,
+        "comments": 39,
+        "discussion": "https://news.ycombinator.com/item?id=50974454"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "It is an essay about a new TypeScript Content Mapper API. The title says the author considers it a significant development.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50969015",
+      "source": "hn",
+      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
+      "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+      "published": "2026-12-19T19:26:41Z",
+      "summary": "",
+      "authors": [
+        "pilingual"
+      ],
+      "extra": {
+        "points": 148,
+        "comments": 33,
+        "discussion": "https://news.ycombinator.com/item?id=50969015"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A report says license plate cameras in Pennsylvania may violate state law against surveillance.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50969502",
+      "source": "hn",
+      "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
+      "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+      "published": "2026-12-19T20:04:52Z",
+      "summary": "",
+      "authors": [
+        "alephnerd"
+      ],
+      "extra": {
+        "points": 66,
+        "comments": 24,
+        "discussion": "https://news.ycombinator.com/item?id=50969502"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Reuters article reports that young people fear AI is taking their jobs and that mounting evidence suggests they are right.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50970147",
+      "source": "hn",
+      "title": "Flame: higher-quality MP3 encoding than I thought possible",
+      "url": "https://twitter.com/marcoarment/status/2133723970650444150",
+      "published": "2026-12-19T21:04:01Z",
+      "summary": "",
+      "authors": [
+        "rmason"
+      ],
+      "extra": {
+        "points": 9,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50970147"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News post about Flame, described as an MP3 encoder that achieves higher-quality MP3 encoding than expected.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50969945",
+      "source": "hn",
+      "title": "Is the AI Takeover Just Six Months Away? Apocalyptic Turn of Events in 2027",
+      "url": "https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/",
+      "published": "2026-12-19T20:44:33Z",
+      "summary": "",
+      "authors": [
+        "achow"
+      ],
+      "extra": {
+        "points": 8,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50969945"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A speculative Atlantic article asking whether an AI takeover could occur around 2027. It is framed as an apocalyptic future scenario rather than a technical security result.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50968596",
+      "source": "hn",
+      "title": "Show HN: Generate clip-art word posters from 2005",
+      "url": "https://postermaker2000.com/",
+      "published": "2026-12-19T18:50:39Z",
+      "summary": "",
+      "authors": [
+        "Jean-Philipe"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50968596"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Show HN post for a tool that generates clip-art word posters from 2005. The available title and link do not indicate any security or AI research focus.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  }
+]
