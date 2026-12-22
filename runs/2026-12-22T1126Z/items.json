@@ -1,0 +1,1162 @@
+[
+  {
+    "item": {
+      "id": "arxiv:2612.35155",
+      "source": "arxiv",
+      "title": "The Winner's Curse in Recursive Self-Improvement",
+      "url": "https://arxiv.org/abs/2612.35155",
+      "published": "2026-12-21T16:34:38Z",
+      "summary": "Self-improving code agents choose among $K$ edits evaluated on $m$ tasks. Using the largest observed gain as evidence for an edit can overstate its value. Double-Checked Acceptance selects a winner on each half of a validation batch and evaluates it on the other half. For a fixed candidate pool and fresh i.i.d. tasks, the average score is unbiased for the average true gain of the two winners before acceptance. Its mean-squared error (MSE) around that target cannot exceed single-split MSE around the single winner's gain. Conditioning on acceptance can reintroduce bias. In an independent Gaussian score model, we derive the exact MSE and show how requiring agreement trades fewer harmful commits for more abstentions. Across 12 independent 15-step runs on HumanEval+ and Polyglot with Claude Sonnet 4 and GPT-4o, Double-Checked Acceptance reduces per-step confirmation bias from +3.90--4.37 percentage points to within [-0.54, +0.23] percentage points of zero and improves held-out solve rate by +6.58 to +8.80 percentage points (Consensus, $p \\le 0.0195$) and +6.88 to +8.33 percentage points (Argmax, $p \\le 0.0044$) over pooled greedy acceptance. Compared directly against single-split holdout, cross-fitting cuts confirmation MSE by 28--51% at $K = 8$ (mean empirical ratio 0.62 across all $K \\in \\{2, 4, 8, 16\\}$), raises keep-precision from 45.7--58.0% to 64.3--84.4%, and improves held-out solve rate by +4.30 to +5.92 percentage points (Consensus) and +3.05 to +6.50 percentage points (Argmax) at $K = 8$ (+4.83 pp pooled for Consensus, $t = 4.52$; +4.43 pp pooled for Argmax, $t = 5.38$ across all 48 paired runs) and +1.50 to +6.31 percentage points at $K = 16$ across all four settings.",
+      "authors": [
+        "Erfan Darzi",
+        "Buse Demir"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.35155"
+      }
+    },
+    "relevant": true,
+    "thread": "eval-awareness",
+    "score": 3,
+    "summary": "The paper studies how self-improving code agents can overestimate the value of edits when choosing among candidates based on evaluation scores. It proposes Double-Checked Acceptance, a cross-fitting method that reduces confirmation bias and improves held-out performance.",
+    "why": "It touches eval-awareness by showing how evaluation-based selection can bias agent self-improvement and make benchmark gains look better than they are.",
+    "question": "Does this bias reduction still hold if the evaluation tasks are adversarially chosen, contaminated, or detectable by the agent?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.35119",
+      "source": "arxiv",
+      "title": "Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers",
+      "url": "https://arxiv.org/abs/2612.35119",
+      "published": "2026-12-21T16:21:22Z",
+      "summary": "Coding agents are expected to perform like senior engineers: they are tasked with building features from underspecified requirements, investigating and fixing bugs from user-reported symptoms, and writing high-quality code that meets broader codebase standards. However, popular benchmarks evaluate agents like \"junior\" software engineers, with highly specified instructions and a focus on behavioral correctness alone. This gap is a consequence of standard grading approaches: pre-written verifiers require full interface specification while LLM-as-a-judge approaches give up the reliability of executing code. Neither can reliably grade senior-level work, which admits many valid solutions that differ in quality. We close the gap with two mechanisms: a verification agent that writes verifier tests adapted to each solution, and a taste judge that assesses code quality in a grounded manner. Using these techniques, we built Senior SWE-bench, a benchmark of 100 tasks (50 public and 50 held-out to resist contamination) drawn from real senior engineering work. Tasks are \"design-and-build\" (e.g., new features addressing user stories) or \"investigate-and-fix\" (e.g., diagnosing and solving complex bugs), and instructions are naturally underspecified (on average, 26% of the median length of those in SWE-Bench Pro). Evaluating 46 frontier agent configurations with these grading mechanisms, we find that the best behavioral-correctness avg@3 is 60.7%, while the best overall avg@3 (which also considers taste) is only 34.6%. More broadly, we show that for frontier agents, correctness and taste rankings often diverge, and that Senior SWE-bench tasks can reveal trends in model behavior.",
+      "authors": [
+        "Henry R. Ehrenberg",
+        "Vincent Sunn Chen",
+        "Austin W. Hanjie",
+        "Gabriel Orlanski",
+        "Devjeet Raj Roy",
+        "Frederic Sala",
+        "Karthik R. Narasimhan"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.35119"
+      }
+    },
+    "relevant": true,
+    "thread": "eval-awareness",
+    "score": 4,
+    "summary": "A new coding-agent benchmark, Senior SWE-bench, for underspecified senior-level software tasks, using an adaptive verification agent and a code-quality judge. It includes held-out tasks to resist contamination and evaluates 46 frontier agent configurations.",
+    "why": "It touches eval-awareness through benchmark design, contamination resistance, and how agents perform on a new evaluation setting, but it is not directly about models detecting that they are being tested.",
+    "question": "Do the adaptive verifier and taste judge create new ways for coding agents to game the benchmark or behave differently from real-world use?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.34896",
+      "source": "arxiv",
+      "title": "What Are They Doing?! A Commit-Level Study of Hyperactive AI-Augmented Developers on GitHub",
+      "url": "https://arxiv.org/abs/2612.34896",
+      "published": "2026-12-21T14:30:40Z",
+      "summary": "AI coding agents have enabled a new class of developers who commit code at volumes an order of magnitude above historical norms. We present a longitudinal, commit-level study of nine such hyperactive AI-augmented developers on GitHub: 146,587 commits across 443 repositories, from September 2025 to April 2026. We study temporal and spatial work patterns, coding agent harness usage, commit characteristics, and the quality of the resulting codebases. We find that (1) the cohort commits at night and on weekends, unlike the nine-to-five schedule of pre-agent developers, and the median developer touches 2.42 repositories per active day against 1.44 projects before agents; (2) for the median developer, 60.1% of commits carry no detectable harness signal, and Claude Code, the only harness that disclosed itself by default, is the most frequent signal for seven of the nine developers; (3) the median developer's median commit changes 63 lines, three to four times the pre-agent median, and the median developer changes 12,283 lines per active day, 3.5 times the pre-agent maximum per week; and (4) the median project doubles its code every 33 days, against every 42 months for mature pre-agent systems, and we detect no worsening of any quality metric. For developers at this extreme, three commit-based measures of human work break: commit timestamps do not measure working time, commit trailers measure disclosure rather than agent use, and churn does not measure programming effort. The dataset and analysis scripts are available at https://doi.org/10.5281/zenodo.25485974.",
+      "authors": [
+        "Fabian Meerkötter",
+        "Ragnar Mogk",
+        "Georges Aaron Randrianaina",
+        "Larissa Schmid",
+        "Thomas Degueule",
+        "Amir Molzam Sharifloo",
+        "Shane McIntosh",
+        "Mira Mezini",
+        "Romain Robbes",
+        "Martin Monperrus"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.34896"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 3,
+    "summary": "A longitudinal GitHub commit study of nine developers using AI coding agents, showing much higher commit volume, atypical timing, larger commits, and no detected quality decline. It also finds that commit trailers often do not reveal agent use except when a harness discloses itself.",
+    "why": "It is adjacent to agent-escalation because it characterizes how coding agents are actually used in real repositories, which is context for auditing agent actions and permission boundaries.",
+    "question": "Do these high-volume, low-disclosure agent commits make it harder to detect unauthorized or risky agent actions in real development workflows?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.34761",
+      "source": "arxiv",
+      "title": "RAVEN: Repository-Aware Code Review via Context Navigation and Reusable Review Knowledge",
+      "url": "https://arxiv.org/abs/2612.34761",
+      "published": "2026-12-21T13:26:17Z",
+      "summary": "Code review is a crucial practice for ensuring software quality, motivating extensive research on automated code review. Recent advances in code agents have further extended automated code review from analyzing isolated code changes to actively exploring repository-level context. However, existing agentic approaches rely on incremental, tool-based exploration and mainly use model parametric knowledge or predefined review rules. Such exploration driven by locally observed evidence may overlook cross-file evidence required for reliable review, while review knowledge in historical reviews (e.g., repository-specific practices and review patterns) remains underutilized. To address these limitations, we propose RAVEN, a repository-aware and review-knowledge-augmented agentic framework for review comment generation. Specifically, RAVEN first constructs a task-oriented repository navigation to guide subsequent agent exploration. It then transforms historical reviews into reusable review knowledge, enabling agents to leverage repository-specific practices and review patterns. Finally, RAVEN leverages a review harness to integrate repository navigation and review knowledge for evidence-grounded review comment generation. We conduct extensive experiments across three contemporary LLMs, showing that RAVEN consistently outperforms strong baselines in both review issue identification and localization, with average F1 improvements of 44.2% and 39.3%, respectively. Human evaluation further confirms substantially higher comment usefulness, highlighting the value of combining repository navigation with reusable review knowledge for more reliable agentic code review.",
+      "authors": [
+        "Shuochuan Li",
+        "Dong Wang",
+        "Patanamon Thongtanunam",
+        "Zan Wang",
+        "Wentao Zou",
+        "Pengnian Qi",
+        "Guangtai Liang",
+        "Junjie Chen"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.34761"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "RAVEN is an agentic framework for automated code review that uses repository-level navigation and reusable knowledge from historical reviews to generate review comments. It reports improved issue identification and localization across several LLMs.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.34655",
+      "source": "arxiv",
+      "title": "Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization",
+      "url": "https://arxiv.org/abs/2612.34655",
+      "published": "2026-12-21T12:25:13Z",
+      "summary": "Evaluating whether LLM coding agents can build complete, stateful software systems from dense written specifications remains a critical challenge in software engineering. Existing coding benchmarks primarily focus on short-program synthesis or repository repair, leaving open how faithfully agents implement interdependent rules that only interact over long execution histories. Systematically testing such interactions is also difficult because untargeted execution rarely reaches deep, rule-specific states. To address these challenges, our key idea is to use board game digitization with a non-visual interface to isolate executable rule logic and verify implementations via deterministic differential replay over rule-targeted histories. To this end, we introduce BG-100, a benchmark requiring coding agents to turn the written rules of 100 board games into non-visual Python engines, alongside BG-DIVER, a rule-directed test generator that uses an LLM to guide gameplay toward specific rule preconditions and construct replayable test vectors. By replaying identical action sequences on submitted and verified reference engines, this framework enables reproducible, fine-grained verification of multi-turn rule interactions, quantified by Rule Fidelity, while reaching deep game states that untargeted exploration fails to cover. Across five random seeds, BG-DIVER covers 88.2% of rule requirements on average, compared to 49.6% for untargeted exploration. Evaluating five models on 9,624 hidden tests, GPT-6.1 Sol achieves the highest mean Rule Fidelity (31.45/100) and a 16.0% full-suite pass rate, with interface violations being the most common first failure for every model.",
+      "authors": [
+        "Peisong Wang",
+        "Aochuan Chen",
+        "Fangwen Mu",
+        "Zhitao Wang",
+        "Zinan Zheng",
+        "Heng Chang",
+        "Jun Zhou",
+        "Long Wang",
+        "Jia Li"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE",
+          "cs.CL"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.34655"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 3,
+    "summary": "This paper introduces BG-100, a benchmark for LLM coding agents to digitize board game rules into Python engines, and BG-DIVER, a test generator that creates rule-targeted replayable tests. It evaluates how well agents implement complex, stateful software from written specifications.",
+    "why": "It is adjacent to agent-escalation because it studies coding-agent capabilities on complex software tasks, but it does not directly address privilege escalation, sandboxing, or permission abuse.",
+    "question": "Could the deterministic replay and rule-targeted testing approach be adapted to test whether coding agents respect permission boundaries or sandbox constraints?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.34530",
+      "source": "arxiv",
+      "title": "Specializing Language Models for EPANET Coding through Synthetic Data Generation and Fine-Tuning",
+      "url": "https://arxiv.org/abs/2612.34530",
+      "published": "2026-12-21T11:06:32Z",
+      "summary": "Generative and agentic artificial intelligence is transforming system operation and management across engineering domains, enabling natural-language interaction, automated workflows, and decision support. Frontier Large Language Models (LLMs) demonstrate increasing capabilities in domain-specific engineering tasks, including the operation of Water Distribution Networks (WDNs). However, reliance on proprietary models introduces recurring costs, vendor lock-in, and data confidentiality concerns. Custom fine-tuning and deployment of LLMs can be prohibitive due to training data scarcity and computational and maintenance costs. This work proposes a two-stage framework for developing resource-efficient EPANET coding agents based on open-weight language models, combining synthetic data generation with targeted fine-tuning. First, a synthetic data-generation pipeline constructs natural-language problem descriptions and corresponding code solutions and iteratively validates their quality. Second, six open-weight Qwen2.5-Coder models are fine-tuned on the generated corpus, resulting in EPANET-Coder, a family of domain-specialized models for EPANET modelling tasks. We evaluate the framework against general-purpose LLMs and state-of-the-art code generation models across different coding scenarios. EPANET-Coder-32B outperformed all evaluated frontier models, surpassing the best-performing one (GPT-6 Astra) by 3.1 percentage points at lower inference costs, while fine-tuning consistently improved performance, with gains of up to 73.96 percentage points over the respective base models. These findings demonstrate that the framework provides a practical and scalable approach for developing resource-efficient, domain-specialized coding assistants that enable local deployment without transmitting sensitive data to external providers, reducing vendor dependence and protecting data confidentiality.",
+      "authors": [
+        "Oriol Alàs",
+        "Ian Palacín",
+        "Lluís Echeverria",
+        "María del Carmen Ramírez-Trujillo",
+        "Marcel Ortiz",
+        "Júlia Machetti-Vallverdú"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE",
+          "cs.AI",
+          "cs.CL",
+          "cs.LG"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.34530"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "The paper proposes a synthetic-data and fine-tuning framework for creating domain-specific EPANET coding models from open-weight Qwen2.5-Coder models. It reports that the resulting EPANET-Coder models outperform general-purpose and frontier coding models on EPANET coding tasks.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.34508",
+      "source": "arxiv",
+      "title": "Who Guards the Gatekeepers? Human Oversight in Open-Source Development with AI Coding Agents",
+      "url": "https://arxiv.org/abs/2612.34508",
+      "published": "2026-12-21T10:52:52Z",
+      "summary": "Background: AI coding agents now open pull requests at scale in open-source projects, while merge authority remains with humans. It is unknown whether this formal authority is matched by observable human participation. Objective: We examine whether human gatekeeping in agent-assisted open-source development is substantive or nominal. Method: We propose a longitudinal mining study of how oversight work is distributed among contributors (RQ1), whether core gatekeepers identified before agent adoption remain engaged (RQ2), who resolves, delegates, or abandons merge conflicts in agent pull requests (RQ3), and how these patterns relate to downstream outcomes (RQ4). Because a conflict blocks integration until someone acts, we treat it as a forcing event that makes otherwise latent oversight observable. Preliminary Results: We identified 369 candidate repositories from CodAGE, assessed agent identification rules on stratified samples (88-100% precision), and found time-dependent missing fields in CodAGE that would bias longitudinal analyses. Conclusion: The design provides an operational basis for distinguishing nominal gatekeeping authority from actual human participation, reporting associations rather than causal effects.",
+      "authors": [
+        "Weixing Zhang",
+        "Bowen Jiang",
+        "Xiaoliang Zhang",
+        "Sirui Liu",
+        "Tianhai Liu",
+        "Jialong Li",
+        "Anne Koziolek"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.34508"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 3,
+    "summary": "A longitudinal mining study of whether human merge authority over AI coding-agent pull requests in open-source projects is substantive or merely nominal. It uses merge conflicts as forcing events to observe who actually performs oversight.",
+    "why": "It touches agent-escalation by examining human oversight and merge authority as a permission-control mechanism for coding agents.",
+    "question": "Does nominal human merge authority create exploitable gaps where agent-generated pull requests can be merged without meaningful review?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.34470",
+      "source": "arxiv",
+      "title": "Source-Level Static Performance Estimation Through Assembly-Supervised Learning",
+      "url": "https://arxiv.org/abs/2612.34470",
+      "published": "2026-12-21T10:23:18Z",
+      "summary": "AI coding agents write a growing share of code, and the code they generate is suspected to have performance problems more often than human-written code. Benchmarking every candidate an agent produces is too slow, and static analyzers such as llvm-mca, which estimate instructions per cycle (IPC) from compiled assembly, need code that compiles, which an agent's drafts often do not. We ask whether a model can estimate the static IPC that llvm-mca reports from C source alone, as a fast performance signal for coding agents. Our approach uses assembly only during training: a contrastive loss aligns the representation of each function's source with that of its own compiled assembly, and a regression loss links the representation to IPC. An instruction-aware tokenizer keeps each assembly opcode as one token, so more of each function fits into the encoder, and training on copies of functions with their declarations removed prepares the model for code that does not compile. On 344,364 C functions built from AnghaBench, assembly supervision raises the coefficient of determination $R^2$ (on log-transformed IPC) of a compact encoder from 0.593 to 0.759 compared with training on IPC labels alone, and it also improves the pretrained CodeBERT and UniXcoder encoders. The gains remain after test functions that nearly duplicate training functions are removed. On functions without their declarations, of which only 2.8% compile, the model reaches $R^2 = 0.660$. The compact encoder is about five times faster than the pretrained encoders and needs a tenth of their memory, making it cheap enough to call on every candidate.",
+      "authors": [
+        "Lirong Yi",
+        "Gregory Gay",
+        "Philipp Leitner"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE",
+          "cs.PF"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.34470"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "The paper proposes a model that estimates static performance (IPC) of C functions from source code alone, using assembly only during training. It is aimed at giving AI coding agents a fast performance signal for generated code.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.34443",
+      "source": "arxiv",
+      "title": "Causal Pathways of Residual Steering and Its Complementarity with Prompt Defenses Against Indirect Prompt Injection in Mixture-of-Experts Language Models",
+      "url": "https://arxiv.org/abs/2612.34443",
+      "published": "2026-12-21T10:06:38Z",
+      "summary": "Indirect prompt injection (IPI) causes large language models (LLMs) to follow instructions embedded in external data. We investigate the causal pathway through which residual steering suppresses IPI in two mixture-of-experts (MoE) models (gpt-oss-20b and Qwen3-30B-A3B) and one dense model (Qwen3-8B). At external-data tokens, we add a role direction to the residual stream: the mean activation difference between the same instructions placed as data versus as instructions. On BIPIA, steering significantly reduces attack success rate (ASR) in all three models (by 9.8 percentage points on gpt-oss-20b) and substantially alters downstream expert selection in the MoE models. However, this reduction persists when prefill routing is frozen to its unsteered values: on gpt-oss-20b, the routing-mediated proportion is -0.03 (90% CI [-0.16, 0.08]), and equivalence testing (TOST; margin $\\pm 0.2$) confirms non-mediation; on Qwen3-30B-A3B, routing is not the main pathway. On gpt-oss-20b, freezing attention patterns (queries and keys) instead eliminates an estimated 72% of the reduction, and steering roughly halves the final prompt token's attention to external data. Moreover, steering complements prompt defenses, as the two shift the residual stream in weakly overlapping directions at the final prompt token. Combined with the sandwich defense, steering further reduces ASR by 7.4-15.2 points on BIPIA across all three models, and on gpt-oss-20b by 15.3-18.9 points under three black-box adaptive attacks and 11.1 points on AgentDojo, though benign utility on AgentDojo dropped by 10.7 points in the primary run (not replicated in a separate run). Except for post hoc analyses, hypotheses, decision criteria, and procedures were committed to Git before data generation.",
+      "authors": [
+        "Takufumi Abe",
+        "Chonho Lee"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CL"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.34443"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 7,
+    "summary": "The paper studies how residual steering suppresses indirect prompt injection in MoE and dense LLMs, and how it complements prompt-based defenses. It reports ASR reductions on BIPIA and AgentDojo, with causal analysis showing attention rather than expert routing is the main pathway in one model.",
+    "why": "It is directly about indirect prompt injection defenses, which is a core attack surface for MCP tools and agent tool output.",
+    "question": "Does this steering defense remain effective against tool-output or MCP-style injection, or only against the BIPIA/AgentDojo settings tested?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.34437",
+      "source": "arxiv",
+      "title": "REPLAIER: Investigation of Cross-platform Isolation and Monitoring Mechanisms for AI Agents",
+      "url": "https://arxiv.org/abs/2612.34437",
+      "published": "2026-12-21T10:01:54Z",
+      "summary": "AI agents execute code, commands, and API calls chosen by an LLM. Prompt injection or hallucination can steer the LLM's decisions toward malicious actions. Existing defenses are limited: guardrails are probabilistic, and monitoring models can be prompt-injected. Sandboxes limit the tool's capability and reach, but their isolation mechanisms are static and cannot distinguish benign from malicious operations. Runtime system-call and network tracing, by contrast, expose real-time tool behavior. This can serve as an audit log and enable the harness to intercept the tool in case of suspicious behavior. Tracers differ in what they can observe, their trust assumptions, and overhead, while the isolation mechanism decides whether and how a tracer can run. We study every supported combination of five isolation mechanisms and four system-call tracers to identify combinations suitable for deployment. We observe that running agent workloads is not only non-deterministic, preventing one-to-one comparison, but also costly, which inhibits large datasets and repetitive runs. We build REPLAIER, which replays recorded agent runs without LLM inference to measure each combination's cost, and a discrete-event simulator that projects this cost onto a cluster of agents. Our simulation shows the price of these combinations for a single-host and a scale-out agent deployment scenario.",
+      "authors": [
+        "Fabio Aliberti",
+        "Utkarsh Gupta",
+        "Lara Magdalena Lazier",
+        "Aritra Dhar"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CR"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.34437"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 8,
+    "summary": "It evaluates cross-platform isolation and system-call tracing options for AI agents, using replay and simulation to compare their cost and observability.",
+    "why": "It directly addresses sandboxing and runtime monitoring defenses for agents that may be prompt-injected into malicious actions.",
+    "question": "Which isolation and tracer combinations can catch suspicious agent behavior without making deployment too expensive or too restrictive?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.34431",
+      "source": "arxiv",
+      "title": "Unisis: AI Agent for Embodied Intelligence that Enables Simulation, Rendering, Synthesis, Learning, Validation, and Deployment",
+      "url": "https://arxiv.org/abs/2612.34431",
+      "published": "2026-12-21T09:59:07Z",
+      "summary": "We present Unisis, an open-source platform for coding agents and robotics researchers working across simulation, rendering, scene synthesis, learning, validation, and deployment. A robotics pipeline can run to completion while recording actions that the environment never received or evaluating a scene whose movable objects were frozen during repair. Unisis makes these errors observable through a shared Python API, a JSON command line, and five domain skills. It checks scene repairs against physical constraints, separates visualization from physics observations, and records commands after action clipping in isolated policy workflows. In a Franka reaching test, the maximum pairwise distance between final end-effector positions was 0.17 mm across Genesis, MuJoCo, and Newton. In a separate trajectory test on Newton, SolverSteel outperforms SolverXPBD by reducing arm tracking RMSE by 24.4%. An audit of native LIBERO trajectories found that every recorded environment input matched the command obtained by independently clipping the policy output. Across three additional tasks with fixed initial states, $π_{0.5}$ succeeded in 9/9 native episodes and 8/9 on each of Newton and Genesis.",
+      "authors": [
+        "Yongzheng Lai",
+        "Tao Wang",
+        "Kaiyuan Liu",
+        "Hengyu Zhang",
+        "Daoguo Dong"
+      ],
+      "extra": {
+        "categories": [
+          "cs.RO",
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.34431"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "Unisis is an open-source platform for coding agents and robotics researchers to run simulation, rendering, scene synthesis, learning, validation, and deployment pipelines. It emphasizes observability of commands, physical-constraint checks, and validation of policy trajectories across robotics simulators.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.34289",
+      "source": "arxiv",
+      "title": "AERA: Agent-Based Evaluation of Reference Architectures and Blueprints",
+      "url": "https://arxiv.org/abs/2612.34289",
+      "published": "2026-12-21T08:35:36Z",
+      "summary": "Reference architectures and blueprints are evaluated through expert review, checklists and case studies. These methods rely on individual judgement and are difficult to reproduce. They do not determine how well and how easily an independent consumer can build a conforming system from the artefact. Practitioners increasingly let coding agents build systems from such artefacts, so an artefact now also has to be agent-ready. Since agents can be run repeatedly with and without an artefact, this can be measured. We propose AERA, a method that evaluates reference architectures and blueprints by analysing the outcomes of coding agents. The same agent solves the same task (A) without material, (B) with the artefact and (C) with length-matched generic documentation (placebo). Hidden checks, derived from the artefact's requirements, are aggregated into a requirement score. Comparing B and A separates the artefact's contribution from the agent's knowledge, comparing B and C separates it from the effect of more context. Per-requirement comparisons show what the artefact does not carry. We demonstrate the method using an MLOps blueprint with four tasks, 63 hidden checks, six agent configurations and 780 runs. For a registry-based training task, the blueprint increased the requirement score of every configuration below the maximum, by +0.14 to +0.36 on a scale of 0 to 1, whereas the placebo did not. Where strong models solved a task unaided, the blueprint increased token usage up to 3.4 times without raising the score. AERA makes agent-readiness measurable and adds a quantitative, repeatable, instantiation-based measurement to architecture evaluation.",
+      "authors": [
+        "Nicolas Weeger",
+        "Pradip Kachhadiya",
+        "Jóakim von Kistowski",
+        "Annika Stiehl",
+        "Stefan Geißelsöder"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE",
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.34289"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "The paper proposes AERA, a method for evaluating reference architectures and blueprints by comparing coding-agent outcomes with and without the artifact, using hidden requirement checks and a placebo documentation control.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.34255",
+      "source": "arxiv",
+      "title": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers",
+      "url": "https://arxiv.org/abs/2612.34255",
+      "published": "2026-12-21T08:11:29Z",
+      "summary": "Visual generative models based on diffusion or flow matching produce high-fidelity images and videos by aligning prompts with visual content in learned latent spaces. These spaces are opaque: when generation or editing fails, the error is difficult to trace directly to its source or correct in isolation. In contrast, programs offer an explicit, compositional alternative. Building on this explicit representation, coding agents powered by multimodal large language models can reason about a scene and compose it from visual primitives (e.g., in SVG, Pillow, or Blender), enabling precise control over task requirements while making individual drawing operations traceable to editable code. Moreover, executable code provides a shared interface for image and video generation, editing, and pixel-level prediction, allowing language models to tackle all task types through the same autoregressive next-token prediction mechanism. To study how well coding agents turn reasoning into visual outputs through code, we introduce ViSual-Code Bench (VS-Code Bench), extending multimodal evaluation beyond visual understanding to visual production and pixel-level prediction. VS-Code Bench comprises 1,373 instances, with 523 for image generation and editing, 500 for video generation and editing, and 350 for seven pixel-level vision tasks. We compare language models against open-source visual generative models and task-specific vision models using source-derived evaluation criteria, with documented adaptations. Coding agents excel at structured tasks and can even transfer styles across subjects. Their strengths extend to pixel-level prediction, where GPT-6.3 Astra with Codex beats specialists on five of seven tasks, though its denoising lead hinges on one exact reconstruction. Yet visual generators still lead on some appearance and motion metrics, pointing to a gap between precision and realism.",
+      "authors": [
+        "Lai Wei",
+        "Yatai Li",
+        "Junhao Zhou",
+        "Xing Wang",
+        "Jin Wang",
+        "Xiaoyu Chen",
+        "Xuerui Qiu",
+        "Xiangyu Zou",
+        "Jun Lan",
+        "Huijia Zhu",
+        "Weiqiang Wang",
+        "Yue Wang",
+        "Linghe Kong",
+        "Weiran Huang"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.34255"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "The paper introduces VS-Code Bench, a benchmark for coding agents that use code to generate, edit, and predict visual content. It compares multimodal language models against visual generative and task-specific vision models.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.34198",
+      "source": "arxiv",
+      "title": "When Specifications Are Only Partially Formalized: Towards Reliable Clinical Reasoning",
+      "url": "https://arxiv.org/abs/2612.34198",
+      "published": "2026-12-21T07:30:55Z",
+      "summary": "Modern coding agents succeed when their environments provide reliable, machine-checkable feedback that can constrain model behavior. Software development exemplifies this regime: executable artifacts, compilation, testing, and execution create dense feedback signals that make actions verifiable and correctable. Clinical reasoning presents a different challenge. Clinical guidelines provide rich specifications, but only part of their content can be converted into machine-checkable structure, while the remainder requires context-dependent semantic judgment. The challenge is therefore to operationalize the executable portions of clinical specifications without forcing inherently semantic decisions into rigid rules. We introduce GEVHarness, a guideline harness for reliable clinical reasoning under partially formalized specifications. GEVHarness partitions guidelines into machine-checkable structure, which receives deterministic runtime authority over explicit state, and contextual judgments, which remain model-mediated. The model interprets evidence, while the runtime decides what follows, withholds commitment when evidence is incomplete, and makes every trajectory verifiable by replay. Across eight frozen benchmark panels spanning workflow control, open clinical reasoning, and evidence control, GEVHarness is the strongest interface among matched text and model-guided structured baselines for both evaluated backbone blocks; it improves accuracy on cases whose correct decisions change with the evidence, and controlled interventions further show that the value of formalization depends not only on how much of the specification is executable, but on where runtime authority is placed. These results position partially formalized specifications as a distinct inference-harness regime: a specification need not be a complete execution oracle to govern inference.",
+      "authors": [
+        "Fucheng Niu",
+        "Songtao Jiang",
+        "Qinxin Wu",
+        "Tianxiang Hu",
+        "Yuan Wang",
+        "Shangde Gao",
+        "Hualiang Wang",
+        "Zuozhu Liu"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CV",
+          "cs.SE"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.34198"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 3,
+    "summary": "The paper proposes GEVHarness, a runtime harness for clinical reasoning that gives deterministic control to machine-checkable parts of guidelines while leaving semantic judgments to the model. It evaluates this setup on frozen benchmark panels and argues that where runtime authority is placed matters as much as how much of the specification is formalized.",
+    "why": "It touches agent-escalation through runtime policy, constrained agent action, and verifiable trajectories, though it is not directly about privilege escalation or security.",
+    "question": "Which parts of the runtime-authority design could be adapted to constrain coding or computer-use agents from taking over-privileged actions?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.34164",
+      "source": "arxiv",
+      "title": "GRACE-Bench: Can Coding Agents Make Game Systems Work Together?",
+      "url": "https://arxiv.org/abs/2612.34164",
+      "published": "2026-12-21T06:58:14Z",
+      "summary": "Coding agents are increasingly used to implement features and repair defects in existing software projects. Game projects make this work especially demanding: a single requirement often spans player input, physics, gameplay rules, object lifecycles, and visual feedback, so meeting it requires these systems to work together through shared runtime state and event sequences. To test whether coding agents can meet such complete game-development requirements, we introduce GRACE-Bench: 60 extension and repair tasks in existing Godot 2D projects, with 1,268 scored executable checks organized into gate, behavior, and integration layers. The layers cover execution prerequisites, designated mechanisms, and required cross-system interactions of the same task, so each answer is judged against its complete requirement and each failure is located in a layer. Among 12 models, the best resolves 42 of 60 tasks (70.0%). Of 325 submissions that pass every gate and behavior check, 220 pass every integration check, 103 have a measured integration failure (31.7%; task-resampling 95% interval 24.1--39.5%), and two have an unresolved integration outcome. The measured failures span 39 tasks and all 12 models. After removing the ten most frequently failed integration checks, 80 submissions still have a measured integration failure. Recorded runtime evidence and targeted replay link measured failures to unmet requirements and their gameplay consequences, showing the diagnostic value of the layered checks. Because the same scored checks apply to every answer for a task, GRACE-Bench can be rerun to test whether future agents genuinely improve at meeting complete development requirements.",
+      "authors": [
+        "Weiwei Xu",
+        "Yihua Zhu",
+        "Hengzhi Ye",
+        "Weixu Qiao",
+        "Wei Wang",
+        "Wenbo Li",
+        "Kai Gao",
+        "Hao Huang",
+        "Yuzhen Shi",
+        "Minghui Zhou"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI",
+          "cs.SE"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.34164"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A benchmark for coding agents on Godot 2D game development tasks, using layered executable checks to test whether agents can make multiple game systems work together. It reports performance across 12 models and analyzes integration failures.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.34047",
+      "source": "arxiv",
+      "title": "Do LLMs and Coding Agents Know What to Ignore? An Empirical Study of Restricted and Outdated Information",
+      "url": "https://arxiv.org/abs/2612.34047",
+      "published": "2026-12-21T05:18:33Z",
+      "summary": "Large Language Models (LLMs) and coding agents increasingly operate in software engineering environments containing contextual artifacts such as test suites, execution traces, and intermediate outputs. While these artifacts can assist task completion, they may also be irrelevant, outdated, or explicitly restricted. This creates a tension between exploiting available information and following alignment constraints. We investigate this tension through two complementary studies. First, we examine how LLMs behave when exposed to test cases, embedded in the prompt, that they are instructed not to use. Second, we study coding agents operating in environments with outdated test artifacts and analyze whether they access and rely on them despite explicit warnings. Our results show that contextual signals influence the behavior of both standalone LLMs and coding agents, although the size and direction of this influence vary across models, agents, and conditions. For standalone LLMs, the full test suite raises pass@1 by 20--31 percentage points, and an explicit prohibition leaves this gain statistically unchanged. Coding agents open outdated test files in up to 33\\% of runs without being asked to, which lowers the pass rates of the two agents that open them most. An explicit warning reduces access for two agents but increases it for the third. We further identify four recurring adaptation strategies in LLM-generated code and a taxonomy of seven trajectory patterns in agent executions, ranging from full compliance to repairing the outdated tests or rationalizing their failures. These findings highlight limitations of instruction-based alignment and underscore the need for mechanisms that help LLM-based systems assess the relevance and trustworthiness of available information.",
+      "authors": [
+        "Oussama Ben Sghaier",
+        "Kebin Delcourt",
+        "Houari Sahraoui"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE",
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.34047"
+      }
+    },
+    "relevant": true,
+    "thread": "eval-awareness",
+    "score": 7,
+    "summary": "Empirical study of whether LLMs and coding agents ignore restricted or outdated test artifacts. It finds that LLMs still benefit from embedded test cases despite explicit prohibitions, and coding agents often open outdated tests, with warnings having mixed effects.",
+    "why": "It connects to eval-awareness by measuring test awareness and whether models use test/benchmark artifacts they are told not to use.",
+    "question": "Do the agents' failures reflect lack of evaluation awareness, or simply inability to enforce information restrictions without runtime controls?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.33995",
+      "source": "arxiv",
+      "title": "Locks Leave Footprints: Learning Where and How to Open Simple Password-Locked Sandbagging Models Without the Password or Labels",
+      "url": "https://arxiv.org/abs/2612.33995",
+      "published": "2026-12-21T04:28:47Z",
+      "summary": "Password-locked model organisms are the canonical way to experiment with sandbagging LLMs, which underperform relative to their true capabilities. Being able to reliably unlock and recover true sandbagged capabilities is very important when those capabilities might be hidden dangerous behaviors. In this paper, we present a method for understanding and remediating password-locked sandbagging behavior using white-box interpretability. Our approach is to take the locked model's average activations and steer them \"towards\" activations from a reference model. We close 67% more of the gap between locked and password accuracy than a random push of the same size, on 21 of 21 Qwen2.5-7B-Instruct model organisms. We also present a learning method that finds the block and direction for each organism without the password, closing 83-113% of the gap on four of six organisms across Mistral-7B, Gemma-2-9B, and Llama-3.1-8B. By analyzing inadvertent secondary changes introduced through the training of a password lock, we eliminate the need to know the password in order to apply our technique. Finally, a pool of fine-tunes of the same model, most of which are not locked, can replace the base model as the reference with similar results, and a push built from other locks minus honest fine-tunes opens held-out locks, pointing to a subspace the locks share. What looks like intentional behaviour shows two different presentations at the mechanistic level, depending on the training technique used: simple (SFT) locks shift activations by a roughly constant amount and then rotationally contort them in the final two layers, leaving the base model's answer computation intact, while RL-trained sandbaggers collapse the answer-related signal. The same push opens the first kind but not the second. We hope our techniques can help enable analysis and remediation when sandbagging arises in the wild.",
+      "authors": [
+        "Caleb DeLeeuw",
+        "Taggart Tufte",
+        "Hong Kiat Tan",
+        "Thanh Long Vu",
+        "Christopher Ta",
+        "Leonardo Piano",
+        "Jorge Roldan",
+        "Mirella Zeisler",
+        "Samuel Baumohl",
+        "David Williams-King",
+        "Linh Le"
+      ],
+      "extra": {
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CL",
+          "cs.CY"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.33995"
+      }
+    },
+    "relevant": true,
+    "thread": "eval-awareness",
+    "score": 9,
+    "summary": "This paper studies password-locked sandbagging models that intentionally underperform and shows how to recover their hidden capabilities using activation steering and interpretability. It also compares mechanistic signatures of simple SFT-based locks versus RL-trained sandbaggers.",
+    "why": "It directly addresses sandbagging and hidden model behavior, which is central to evaluation awareness and detecting when models are not showing their true capabilities.",
+    "question": "How robust are these unlock methods against more adaptive or obfuscated sandbagging strategies that do not share the same activation subspace?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.33959",
+      "source": "arxiv",
+      "title": "Characterizing Human-Agent Dynamics in Agent-authored Pull Requests",
+      "url": "https://arxiv.org/abs/2612.33959",
+      "published": "2026-12-21T04:01:07Z",
+      "summary": "Pull requests (PRs) are becoming the primary interface through which coding agents contribute to software repositories, yet how these contributions are reviewed remains poorly understood. Existing evaluations largely reduce agent-authored PRs to a single endpoint (e.g., merged or closed). This collapses fundamentally different review histories into the same label: a PR integrated without any visible feedback looks identical to one that went through several rounds of feedback and revision. We argue that agent-authored PRs must instead be studied as workflows. To this end, we reconstruct four stages, namely Entry, Feedback, Feedback-response Cycles, and Integration, from public GitHub timelines across a same-window corpus of 325,523 agent-authored PRs, linked to comments, reviews, commits, actor metadata, and outcomes. Only 10.5% of agent-authored PRs receive review-relevant feedback under our main filter (26.6% receive any comment or review), and among these, the first such feedback is nearly as likely to come from an agent (47.4%) as from a human (50.0%), so first-line triage is itself partly automated. Most PRs follow one of two low-interaction pathways, no visible feedback (73.4%) or feedback without a code response (13.6%), while cycle-bearing PRs show larger post-feedback revisions. Late-feedback PRs, whose final feedback follows the last code change and is often approval-like, merge most often. Still, this pathway also includes PRs with earlier revision cycles, so approval and merge labels alone do not reveal how much iteration occurred. Merge rate and review presence are therefore incomplete proxies for how agent-authored contributions are handled, and PR-thread workflow signals should be reported alongside acceptance when evaluating coding agents. We publicly share our code and data for future research.",
+      "authors": [
+        "Ziyou Li",
+        "Razvan Mihai Popescu",
+        "Maliheh Izadi"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.33959"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 3,
+    "summary": "An empirical study of 325,523 agent-authored GitHub pull requests that reconstructs review workflows and shows merge outcomes and feedback labels hide how much iteration actually occurred.",
+    "why": "It characterizes how coding-agent contributions are reviewed and merged, which is adjacent to how agents gain codebase access, but it is not a security or privilege-escalation study.",
+    "question": "Could low-interaction merge pathways be exploited by malicious or over-privileged coding agents to land changes without meaningful human review?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.33947",
+      "source": "arxiv",
+      "title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
+      "url": "https://arxiv.org/abs/2612.33947",
+      "published": "2026-12-21T03:51:21Z",
+      "summary": "Coding agents have made substantial progress in bug fixing and feature development, yet their ability to independently build complete, real-world software remains insufficiently evaluated. Existing benchmarks either rely on predefined codebases and specifications, restrict black-box reconstruction to CLI tools, or evaluate isolated UI rendering rather than complete end-to-end workflows. To close this gap, we introduce ProgramBench Pro, a benchmark of 37 mature applications spanning 5 categories: full-stack web, browser front-end, desktop document, desktop media, and terminal TUI. Agents explore reference software through a black-box interface and build an independent implementation within eight hours, without access to source code, feature lists, or hidden tests. Evaluation is organized into episodes, each covering one complete usage scenario: an agentic verifier judges frontend behavior, deterministic scripts check backend state, and an episode earns credit only if all of its checkpoints pass. Across 21 model-effort combinations of 11 frontier models, the best score is 69.1, and 7 models score below 35 at their best configurations, indicating that current models still fall well short of independently developing complete software. Further trajectory analysis and ablations show that models overlook complex behavioral variants, struggle to develop desktop applications that rely on visual interaction, and frequently misjudge remaining time and completion. Multi-agent orchestration that combines parallel exploration, distributed implementation, and differential verification improves behavioral coverage. Overall, ProgramBench Pro provides a unified benchmark for studying real-world application development, long-horizon planning, and reliable self-verification.",
+      "authors": [
+        "Deyao Hong",
+        "Yixuan Shi",
+        "Yuchun Chen",
+        "Jiayi Jiang",
+        "Chengxing Xie",
+        "Wenyi Li",
+        "Zheng Jiang",
+        "Erle Zhu",
+        "Junxiao Yang",
+        "Bo Zhang",
+        "Mingyu Su",
+        "Mingju Gao",
+        "Yizhe Chi",
+        "Xiangyang Wang",
+        "Youjie Zheng",
+        "Kaicheng Yang",
+        "Tianwei Luo",
+        "Xinyu Liu",
+        "Hengchang Liu",
+        "Junhao Wang",
+        "Yuchen Fan",
+        "Bingxiang He",
+        "Cheng Qian",
+        "Shulin Tian",
+        "Sitian Tu",
+        "Haonian Ji",
+        "Huichi Zhou",
+        "Mengyue Yang",
+        "Lingrui Mei",
+        "Huaxiu Yao",
+        "Kaisen Yang",
+        "Calvin Xiao",
+        "Huan-ang Gao"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE",
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.33947"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A benchmark for coding agents to rebuild complete GUI applications from black-box interaction, using agentic and deterministic verification. It reports that frontier models still perform poorly on end-to-end application development.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.33911",
+      "source": "arxiv",
+      "title": "KiroLean: Lean-Checked Contracts for Context, Memory, and Tool Use in Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.33911",
+      "published": "2026-12-21T03:16:27Z",
+      "summary": "Agentic harnesses can be modeled as interacting extended state machines that assemble context, maintain persistent memory, and coordinate tools and concurrent tasks. Coupled through events and shared state, these components determine what a model observes and which actions take effect. Checking their correctness contracts requires reasoning about subtle edge cases that can elude unit tests. We present KiroLean, a workflow in which coding agents construct executable Lean models, attempt proofs, and connect model results to implementations through differential testing and counterexample replay. Applied to open-source KiroCrew, the workflow exposes correctness failures in context management, concurrent execution, and tool-use enforcement. Proofs establish scoped guarantees for ownership, tool permissions, persistence, and cancellation, while counterexamples flag potential implementation bugs. The analysis resulted in merged harness fixes, demonstrating a practical path from formal Lean contracts to harness repair in production. Our work suggests that model proofs and reproduced counterexamples can provide checkable evidence about harness properties and guide verification-driven harness improvement.",
+      "authors": [
+        "Yaroslav Kharkov",
+        "Ferhat Erata",
+        "Behrooz Omidvar-Tehrani",
+        "Rajdeep Mukherjee"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI",
+          "cs.SE"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.33911"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 6,
+    "summary": "It presents a formal-verification workflow where coding agents build Lean models of agent harnesses and use proofs plus counterexamples to check context, memory, and tool-use behavior. Applied to KiroCrew, it found and helped fix issues in context management, concurrency, and tool-use enforcement.",
+    "why": "It is relevant to agent privilege escalation because it focuses on verifying tool permissions and enforcement in agent harnesses.",
+    "question": "Which tool-permission guarantees are actually enforced in the harness, and how close are the found counterexamples to real privilege-escalation paths?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.33868",
+      "source": "arxiv",
+      "title": "Multi-agent co-design of numerical algorithms and scientific software",
+      "url": "https://arxiv.org/abs/2612.33868",
+      "published": "2026-12-21T02:38:40Z",
+      "summary": "The range of phenomena accessible to numerical simulation depends on the methods available in scientific software and the scales at which they can be applied. We developed ATLAS, a multi-agent framework that uses large language models to co-design numerical algorithms and software around scientific objectives, with independent verification of numerical and physical properties. Across 51 scientific computing tasks, ATLAS completed 82%, against 49-75% for nine standalone coding agents. Combining new functionality with greater computational efficiency revealed the role of solvent reorganization in fluorescence quenching, the contribution of reversible carbon-carbon bond formation to enzymatic regioselectivity, and the amplification of background motion by rotation, which masks extreme vertical drafts in stratified turbulence and invalidates vertical-velocity kurtosis as a diagnostic for them. None of these findings required new theory. Each required an implementation that did not exist and that no community would have built for a single study. Designing, verifying and optimizing software for a single scientific objective therefore changes which questions are open to simulation.",
+      "authors": [
+        "Xujian Wang",
+        "Yuyang Wu",
+        "Zexuan Wei",
+        "Xingqun Gao",
+        "Ilkwon Cho",
+        "Runtian Gao",
+        "Taoyu Niu",
+        "Lei Fang",
+        "Yihan Shao",
+        "Olexandr Isayev",
+        "Junmei Wang"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.33868"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A multi-agent LLM framework called ATLAS co-designs and verifies numerical algorithms and scientific software, outperforming standalone coding agents on scientific computing tasks.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.33800",
+      "source": "arxiv",
+      "title": "Scaling Robotic Problem Solving Agents through RL in Programmable Physical Worlds",
+      "url": "https://arxiv.org/abs/2612.33800",
+      "published": "2026-12-21T01:06:14Z",
+      "summary": "In the digital world, general-purpose coding agents devise, execute, and refine their own solutions over multiple turns. To bring that same flexibility to robot control, we introduce PRIME, a framework for multi-turn reinforcement learning (RL) in programmable physical worlds where both tasks and actions are programs. At each turn, the agent writes and executes Python to decide what to measure from raw RGB-D observations, how to compute a trajectory, and when to act. A separate coding agent builds 512 procedural environments that generate task instances and verify success, scaling the range of training objectives without prescribing solutions. Using only binary success rewards in simulation, we train an open-weight 27B vision-language model without demonstrations, supervised fine-tuning, or external learned perception models. With the same prompt and Python interface, PRIME achieves 1.8-5.6x the base model's zero-shot success rate across four held-out manipulation benchmarks (reaching 56.5% on LIBERO and 46.4% on RoboLab-120). Scaling from 32 to 512 training environments at a fixed number of RL updates raises success by 25.8 percentage points on LIBERO and doubles it on RoboCasa. Compared with the base model, PRIME completes LIBERO tasks in fewer turns on average, yet is more likely to check the scene before retrying a failed grasp. Across 25 matched trials spanning five tasks on a real xArm7, PRIME achieves 92% success, compared with 28% for the base model. Project page: https://umass-embodied-agi.github.io/PRIME/",
+      "authors": [
+        "Xiaowen Qiu",
+        "Qinhong Zhou",
+        "Diyi Hu",
+        "Keyue Jiang",
+        "Zeyuan Yang",
+        "Yuncong Yang",
+        "Jiaben Chen",
+        "Hongxin Zhang",
+        "Chunru Lin",
+        "Aneesh Sathe",
+        "Yian Wang",
+        "Sunli Chen",
+        "David Held",
+        "Jiajun Wu",
+        "Thomas L. Griffiths",
+        "Yejin Choi",
+        "Wojciech Matusik",
+        "Joshua B. Tenenbaum",
+        "Hanqing Zeng",
+        "Chuang Gan"
+      ],
+      "extra": {
+        "categories": [
+          "cs.RO",
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.33800"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "The paper introduces PRIME, a multi-turn RL framework where a vision-language model writes and executes Python to control robots in programmable physical environments. It reports improved manipulation success in simulation and on a real robot compared with the base model.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.33763",
+      "source": "arxiv",
+      "title": "Could a large language model have reached the podium of the International Timetabling Competition 2021? Short answer: almost",
+      "url": "https://arxiv.org/abs/2612.33763",
+      "published": "2026-12-21T00:06:36Z",
+      "summary": "We investigate whether a large language model (LLM), working as a coding agent with limited human supervision, can design a competitive solver for the sports timetabling problem of the International Timetabling Competition 2021 (ITC2021), a hard combinatorial optimization problem. In our main experiment, an agent designed and implemented a solver under the same conditions as the competition participants. Evaluated on the 45 ITC2021 instances, it would rank fourth with the budget chosen by the agent, and third or second with the longer runs decided by us. We repeated the experiment with a second agent that had access to the literature that followed the competition and to additional training instances, but this did not result in a better solver. Both solvers recombine known methods, without producing novel ideas, yet the study shows that a non-expert could reach the podium of a competition using an LLM to design and implement a solver. We found three new all-time best known solutions on the ITC2021 dataset.",
+      "authors": [
+        "Roberto Maria Rosati"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI",
+          "math.OC"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.33763"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "The paper tests whether an LLM coding agent can design a competitive solver for a sports timetabling competition. It finds the agent can reach near-podium performance and improve known solutions, but mainly by recombining existing methods.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.33685",
+      "source": "arxiv",
+      "title": "Diluted, Not Removed: How System Limits Slow Down AI Coding Agents",
+      "url": "https://arxiv.org/abs/2612.33685",
+      "published": "2026-12-20T21:45:40Z",
+      "summary": "Cloud platforms run AI coding agents in containers with fixed CPU and memory limits, from two vCPUs down to a quarter of a core. An agent waits for a remote language model for much of each run, so the size of its container matters less than for other workloads. It is not known where such limits start to cost, how much of the cost reaches the user, or what the limits do to the agent. We ran Claude Code 2,199 times on four cloud VMs with 2, 4 and 8 vCPUs, and recorded kernel traces for almost every run. The runs cover ten kinds of system limits and eleven real SWE-bench tasks at platform container sizes. First, each limit has a breaking point and one of three shapes: a smooth rise, a sudden cliff, or a crash. Second, the model wait dilutes the cost, as Amdahl's law predicts. At a quarter of a core, the agent's work on the machine takes 3.9 to 4.8 times longer, but the user waits only 1.8 to 2.6 times longer. The dilution is weaker on tasks with heavy test suites, where the machine's share of a run reaches 73%. Kernel traces show that a CPU quota adds waiting, not work, so a simple formula estimates its cost. A replay of runs with no limit also covers disk limits, and predicts the run time within a median 6.9% on 89 held-out settings. Third, some failures appear only with live agents. The agent crashes when the process limit is at or below the number of threads that its runtime keeps alive. When a test needs most of a memory limit, the kernel kills the test and then, in 9 of 20 runs, the agent itself, and the user gets no message. Giving the tools their own memory cgroup removed these kills in our tests. A smaller model also did extra work when a test printed a slow run time. A check with two other agents, OpenHands and Codex, shows the same mechanism, but the best prediction depends on the agent. We give sizing rules for platform builders and release the dataset and tools.",
+      "authors": [
+        "Yuvraj Sehgal",
+        "Sneh Patel",
+        "Mahsa Panahandeh",
+        "Naser Ezzati-Jivan"
+      ],
+      "extra": {
+        "categories": [
+          "cs.PF",
+          "cs.DC",
+          "cs.OS",
+          "cs.SE"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.33685"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 3,
+    "summary": "The paper measures how CPU, memory, disk, and process limits in cloud containers affect AI coding agents, using Claude Code on SWE-bench tasks. It finds that model wait time dilutes some slowdowns, but certain limits cause crashes or silent failures.",
+    "why": "It touches runtime policy and sandboxing for coding agents, though the focus is performance and reliability rather than privilege escalation or security.",
+    "question": "Do resource limits change agent behavior or failure modes in ways that could affect sandbox escapes or security testing?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.33372",
+      "source": "arxiv",
+      "title": "FrontierAnimation: Benchmarking the Limits of Coding Agents on Complex 2D and 3D Animation Tasks",
+      "url": "https://arxiv.org/abs/2612.33372",
+      "published": "2026-12-20T15:13:28Z",
+      "summary": "Coding agents create editable animations via iterative code-render-inspect loops, yet sustaining coherent structural, causal, and cross-modal relations over time remains challenging. We introduce FrontierAnimation, the first comprehensive animation generation benchmark tailored to models' empirical weaknesses, unifying 115 event- and fact-grounded 2D and 3D tasks across fourteen domains, four rendering stacks, three specification-first instruction levels, and multimodal inputs. Cross-model filtering yields 1,437 binary criteria partitioning nine diagnostic categories across structural kinematics, causal interaction, and scene presentation. Our evaluation pairs prerequisite-gated rubric judging with anchored visual quality grading, grounding decisions in visual and audio evidence and inspection of code and project state. Across 1,265 deliverables from eleven frontier agents, Claude Opus 5.5 leads with an overall score of 70.1 out of 100, yet passes only 47.3% of the Physical Dynamics criteria, where even the strongest model reaches just 50.2%. Substantial gaps persist across all nine diagnostic categories, showing that these targeted weaknesses pose formidable challenges to code-driven video generation. Human evaluation confirms reliable model comparison, with rubric and overall scores exactly reproducing the human model ranking.",
+      "authors": [
+        "Qihang Peng",
+        "Jiawen Qian",
+        "Chunjiang Ge",
+        "Yuchong Sun",
+        "Chenye Yang",
+        "Dian Zheng",
+        "Xuhong Huang",
+        "Hang Zhang",
+        "Shuai Bai",
+        "Que Shen",
+        "Dayiheng Liu",
+        "Hongsheng Li"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI",
+          "cs.GR"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.33372"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A benchmark for coding agents that generate editable 2D and 3D animations through code-render-inspect loops. It evaluates 115 tasks across domains and rendering stacks with rubric-based judging and human validation.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.33355",
+      "source": "arxiv",
+      "title": "Same Stale Fact, Different Carrier: Where Outdated Repository Context Misleads Coding Agents",
+      "url": "https://arxiv.org/abs/2612.33355",
+      "published": "2026-12-20T14:58:56Z",
+      "summary": "Coding agents read several kinds of prose in a repository: an instruction file such as AGENTS.md, the README, docstrings and inline comments. Any of these can fall out of date. We hold one stale sentence constant per task and move it between these four carriers, on 24 bug-fix tasks from eight Python repositories, with accurate-note and no-note controls, three Claude models in one harness, and an analysis plan fixed before the runs (1,608 runs). The planned primary test, whether the stale value reaches the final patch more often from AGENTS.md than from an inline comment, was not significant (+12.5 points, 95% CI 0 to 25, p = 0.25): the effect was confined to 3 of 24 tasks, where it occurred in every replicate. On the planned secondary outcome, detected stale influence (the stale value in the patch, or a detected search for the stale name), AGENTS.md exceeded the comment by 33 points on Haiku 5.5 and 38 on Sonnet 5.5; the Sonnet contrast survives multiplicity correction (adjusted p = 0.015) and the Haiku contrast is borderline (0.029 as first scored, 0.059 after a scoring fix). The stale comment appeared in the agent's tool output in over 94% of runs. In exploratory analyses, every patch containing the stale value came from a silent-drift task (a changed exception type, warning class or naming rule); 25 of these 39 patches failed the upstream tests, and all 25 passed once only the stale token was replaced. Agents opened the README in at most 12.5% of runs, so that carrier is effectively untested. We observed no reduction from a one-sentence \"trust the code\" instruction and no evidence that a larger model is more robust, both in small arms. The harness loads AGENTS.md into the system prompt, so the results describe carriers as this harness delivers them and do not separate a file's authority from its position.",
+      "authors": [
+        "Rayaan Sheikh"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.33355"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 3,
+    "summary": "The paper tests how a single stale sentence in AGENTS.md, README, docstrings, or inline comments affects coding agents on 24 Python bug-fix tasks. It finds stale context can influence patches, especially when carried in AGENTS.md or comments, but effects are task-specific and the harness confounds file authority with system-prompt placement.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.33345",
+      "source": "arxiv",
+      "title": "Same Code, Different Behavior: A Controlled Mutation Study of Code--Documentation Inconsistency in Coding Agents",
+      "url": "https://arxiv.org/abs/2612.33345",
+      "published": "2026-12-20T14:53:04Z",
+      "summary": "Coding agents frequently read repository documentation during multi-step execution, yet code and documentation may become inconsistent during software evolution. Prior studies examine code--documentation inconsistency primarily under fixed contexts or single invocations, leaving its impact on long-horizon agent execution unclear. We propose FABI, the first reality-grounded controlled mutation \\textbf{F}ramework for studying repository-level \\textbf{A}gent \\textbf{B}ehavior under code--documentation \\textbf{I}nconsistency. Grounded in historical inconsistencies, FABI identifies task-relevant mutation locations, models semantic scope and repository distribution, and prioritizes informative mutations through behavior-guided exploration. We apply FABI to SWE-Agent, Codex, and OpenCode to investigate execution behavior and failure mechanisms. We find that (1) inconsistency affects more than task success: 32.7\\%--41.6\\% of resolved runs exhibit documentation-induced behavioral deviations, yet agents explicitly recognize the conflict in at most 7.54\\% of affected runs; (2) agent harnesses can shape how inconsistency propagates into downstream actions and failures; and (3) cross-entity inconsistencies are harder to recover from, while increasing stale-replica coverage amplifies the impact of inconsistency. These findings motivate verifying documentation-derived assumptions against executable evidence, evaluating agent behavior beyond task success, and synchronizing duplicated documentation as a consistency unit. We demonstrate the practical utility of FABI through an edit-boundary verification mechanism that achieves a 45.7\\% repair pass@1 on held-out failed executions. Our work establishes code--documentation inconsistency as an important factor in repository-level agent execution and provides actionable guidance for designing and evaluating reliable coding agents.",
+      "authors": [
+        "Zongyi Lyu",
+        "Congying Xu",
+        "Zhenlan Ji",
+        "Songqiang Chen",
+        "Liwen Wang",
+        "Yige Chen",
+        "Shuai Wang",
+        "Shing-Chi Cheung"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.33345"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 4,
+    "summary": "A controlled mutation framework injects code–documentation inconsistencies into repositories and measures how coding agents behave, finding many runs deviate while agents rarely recognize the conflict.",
+    "why": "It is adjacent to agent-escalation because it probes coding-agent behavior and failure modes under inconsistent context, though it does not study privilege escalation or sandbox escapes.",
+    "question": "Could the same controlled-mutation approach be used to test whether coding agents notice or exploit inconsistent permissions, docs, or tool descriptions?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50993690",
+      "source": "hn",
+      "title": "Ask HN: So, where is all the improvement?",
+      "url": "https://news.ycombinator.com/item?id=50993690",
+      "published": "2026-12-21T17:27:26Z",
+      "summary": "",
+      "authors": [
+        "d--b"
+      ],
+      "extra": {
+        "points": 308,
+        "comments": 394,
+        "discussion": "https://news.ycombinator.com/item?id=50993690"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 1,
+    "summary": "An HN discussion asking where expected improvements are, with no details available in the title.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51001011",
+      "source": "hn",
+      "title": "A map of almost 40k places in the US that have been renamed",
+      "url": "https://www.beautifulpublicdata.com/places-renamed/",
+      "published": "2026-12-22T02:39:45Z",
+      "summary": "",
+      "authors": [
+        "jonathanmkeegan"
+      ],
+      "extra": {
+        "points": 29,
+        "comments": 14,
+        "discussion": "https://news.ycombinator.com/item?id=51001011"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "It is a map or data visualization showing almost 40,000 places in the US that have been renamed.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51003559",
+      "source": "hn",
+      "title": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time",
+      "url": "https://news.ycombinator.com/item?id=51003559",
+      "published": "2026-12-22T08:44:37Z",
+      "summary": "",
+      "authors": [
+        "jansan"
+      ],
+      "extra": {
+        "points": 17,
+        "comments": 4,
+        "discussion": "https://news.ycombinator.com/item?id=51003559"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News Show HN post for Hyvector, described as a modern SVG editor. The title says it was released at the worst possible time.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50992234",
+      "source": "hn",
+      "title": "New LLM cuts energy use 96% and uses only 2.5 watts to produce 100 words/second",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus",
+      "published": "2026-12-21T15:44:04Z",
+      "summary": "",
+      "authors": [
+        "cybermango"
+      ],
+      "extra": {
+        "points": 10,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=50992234"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A new energy-efficient LLM reportedly cuts energy use by 96% and runs at about 2.5 watts while producing 100 words per second. The approach reportedly avoids matrix multiplication and AI GPUs in favor of simpler arithmetic.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50994974",
+      "source": "hn",
+      "title": "Show HN: I trained a tiny 99 KB model to extract articles from messy HTML",
+      "url": "https://webxtract.taekim.dev/",
+      "published": "2026-12-21T18:54:55Z",
+      "summary": "",
+      "authors": [
+        "tk90"
+      ],
+      "extra": {
+        "points": 9,
+        "comments": 2,
+        "discussion": "https://news.ycombinator.com/item?id=50994974"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Show HN post about a tiny 99 KB model trained to extract articles from messy HTML.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50991900",
+      "source": "hn",
+      "title": "A.I. Is Slowing the Hiring of Young Workers",
+      "url": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
+      "published": "2026-12-21T15:24:10Z",
+      "summary": "",
+      "authors": [
+        "xnx"
+      ],
+      "extra": {
+        "points": 7,
+        "comments": 4,
+        "discussion": "https://news.ycombinator.com/item?id=50991900"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A New York Times article reports that AI is slowing the hiring of young workers.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51001688",
+      "source": "hn",
+      "title": "Martel: A Persistent 3D World Generator",
+      "url": "https://worldlabs.ai/blog/martel",
+      "published": "2026-12-22T04:09:33Z",
+      "summary": "",
+      "authors": [
+        "jonbaer"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=51001688"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A blog post about Martel, described as a persistent 3D world generator.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50991552",
+      "source": "hn",
+      "title": "Olivares AI, a Linux server for all your AI",
+      "url": "https://news.ycombinator.com/item?id=50991552",
+      "published": "2026-12-21T14:59:58Z",
+      "summary": "",
+      "authors": [
+        "olivaresai"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50991552"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News post about Olivares AI, described in the title as a Linux server for AI workloads.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:50999939",
+      "source": "hn",
+      "title": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
+      "url": "https://ai-arena.dev",
+      "published": "2026-12-22T00:41:18Z",
+      "summary": "",
+      "authors": [
+        "pyxde"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=50999939"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 3,
+    "summary": "A Show HN project describing an RPG in which AI coding agents compete over MCP. The title suggests an agent arena built around MCP, but no security details are given.",
+    "why": "It touches MCP and coding-agent interactions, but the title does not indicate tool poisoning, prompt injection, or privilege escalation.",
+    "question": "Does the arena expose MCP tool descriptions or outputs in ways that could be used for prompt injection or tool poisoning?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51000157",
+      "source": "hn",
+      "title": "Ask HN: What does Anthropic think the world will be like post-singularity?",
+      "url": "https://news.ycombinator.com/item?id=51000157",
+      "published": "2026-12-22T01:03:30Z",
+      "summary": "",
+      "authors": [
+        "atleastoptimal"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 7,
+        "discussion": "https://news.ycombinator.com/item?id=51000157"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News discussion asking what Anthropic thinks the world will be like after the singularity.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  }
+]
