@@ -1,0 +1,1033 @@
+[
+  {
+    "item": {
+      "id": "arxiv:2612.37731",
+      "source": "arxiv",
+      "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+      "url": "https://arxiv.org/abs/2612.37731",
+      "published": "2026-12-22T18:56:53Z",
+      "summary": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cuts token cost substantially and raises candidate volume 3.6x, yet finds fewer distinct valid bugs than standalone Claude Code because validity collapses from 68% to 22%. We show that this paradox arises because expensive LLMs write new generators dynamically while CPU execution remains an essential physical check whose feedback is sparse, delayed, and noisy with undefined behavior. We formulate this two-level orchestration problem and present FARM, a decoupled compiler-testing framework combining soft-doubling Thompson Sampling, validity-gated scheduling, event-triggered builder callbacks, and four-level lazy online deduplication. Across 28 paired dual-rater GCC runs, decoupled short-context execution consistently cuts per-run LLM cost by 42%-47% compared to standalone Claude Code. In our 16-run end-to-end comparison, 2-worker FARM leads every arm under exact single-commit bisection in mean yield, cross-run bug union, and cost per valid bug (\\$2.84 vs. \\$13.16 for standalone Claude Code), though small-sample variance remains wide. Across our project, our agents filed 218 real-world bug reports (156 confirmed, 68 fixed), including 107 GCC wrong-code reports (87 confirmed, 36 fixed), 71 LLVM reports (44 confirmed, 15 fixed), and 40 reports across Solidity compilers, SMT solvers, and the formally verified C compiler CompCert (2 fixed).",
+      "authors": [
+        "Zhiyang Chen",
+        "Fan Long",
+        "Zhendong Su"
+      ],
+      "extra": {
+        "categories": [
+          "cs.PL",
+          "cs.AI",
+          "cs.CR",
+          "cs.SE"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.37731"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "This paper presents FARM, a framework for using LLM coding agents to find compiler bugs more cheaply by combining agent-generated tests with CPU execution and scheduling. It reports cost reductions and real-world bug reports in compilers and related tools.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.37651",
+      "source": "arxiv",
+      "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+      "url": "https://arxiv.org/abs/2612.37651",
+      "published": "2026-12-22T18:21:19Z",
+      "summary": "Large language model (LLM) agents increasingly automate software development, yet functionally correct implementations can still introduce security vulnerabilities. Integrating security review into these agents requires feedback that supports successful repair within a limited execution budget. In this paper, we introduce PurpAgent Harness, the first scaffold that seamlessly integrates security reasoning into coding agents. Its key idea is to translate repository evidence into explicit security obligations that guide verification and repair in the original coding trajectory. We further develop PurpAgent 27B by applying mutual supervised fine-tuning on synthesized coding and security-review trajectories, equipping a single model to perform both agent roles natively. On SusVibes, PurpAgent Harness improves the joint functional and security pass rate (SecPass) by 2.15-14.52 percentage points over mini-SWE-agent across seven LLM backends, while maintaining or improving the functional pass rate (FuncPass) in general. Within the same harness, PurpAgent 27B achieves 36.56% FuncPass and 17.74% SecPass, improving over its base model by 11.29 and 6.99 percentage points, respectively, and leading open-source models of comparable size on both metrics. Third-party red-teaming further shows that PurpAgent Harness increases the proportion of Secure Apps from 35.0% to 55.0% with PurpAgent 27B, demonstrating improved robustness against adaptive exploitation attempts.",
+      "authors": [
+        "Yifeng Ding",
+        "Zhe Wang",
+        "Haoyu Zhai",
+        "Xinzhuo Li",
+        "Xiaona Zhou",
+        "Ismini Lourentzou",
+        "Lingming Zhang",
+        "Gang Wang"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CR",
+          "cs.CL",
+          "cs.LG",
+          "cs.SE"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.37651"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 4,
+    "summary": "The paper introduces a coding-agent scaffold and fine-tuned model that add security reasoning to software generation, aiming to catch and repair vulnerabilities. It reports improved functional and security pass rates and better robustness under third-party red-teaming.",
+    "why": "It is about securing coding agents and red-teaming their outputs, which is adjacent to agent privilege escalation but not directly about agents gaining unintended access.",
+    "question": "Could the security obligations and red-teaming setup be adapted to detect or prevent privilege-escalation paths in coding agents?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.37611",
+      "source": "arxiv",
+      "title": "DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?",
+      "url": "https://arxiv.org/abs/2612.37611",
+      "published": "2026-12-22T18:06:18Z",
+      "summary": "We introduce DeepSWE-Pro, a long-horizon software engineering benchmark that extends DeepSWE with more demanding repository-level tasks centered on interdependent requirements. It comprises 227 original tasks across 94 repositories and 22 programming languages. We study how coding agents' ability to satisfy these requirements varies with engineering demands and task structure, and which requirements remain unmet even when agents pass most functional checks. Our iterative pipeline combines automated generation, human review, and execution-based validation. Each task includes an original specification with clarifying context, a purpose-built execution environment, and fine-grained behavioral verifiers that distinguish requirement-level completion from strict task success. We characterize tasks using five dimensions of engineering difficulty and six structural metrics capturing functional scope, dependency structure, and shared constraints. Compared with DeepSWE, DeepSWE-Pro features broader functional scope (8.95 vs. 6.98 units) and greater dependency depth (5.17 vs. 2.98 units). After standardizing for functional scope among tasks with 7-10 units, we find a higher proportion of tasks rated at the highest difficulty level on each of the five dimensions and greater mean coverage by dependency chains of at least four units (73.07% vs. 17.01%). Under a unified agent scaffold, the highest pass@1 among nine frontier models is 49.78%. At comparable scope, all nine models have lower resolution rates on tasks with high algorithmic reasoning demands, but these rates do not consistently decline with dependency depth. Verification outcomes and agent trajectories reveal cases where patches pass checks for individual behaviors yet violate shared constraints when these behaviors interact. We release the benchmark, verifiers, and container images to support reproducible evaluation.",
+      "authors": [
+        "Yuanyi Wang",
+        "Xuhuan Li",
+        "Pengkai Wang",
+        "Yifan Yang",
+        "Botao Yang",
+        "Xijun Xiang",
+        "Congkai Xie",
+        "Fangwei Zuo",
+        "Guanghao Zhu",
+        "Jingwei Shi",
+        "Jingyi Li",
+        "Pengxiang Li",
+        "Qi Zhou",
+        "Songmiao Wang",
+        "Su Lu",
+        "Yanggan Gu",
+        "Yuhang Liu",
+        "Yuyang Cheng",
+        "Zeyu Liu",
+        "Zhen Hu",
+        "Zhen Li",
+        "Zheng Liu",
+        "Zhenquan Yao",
+        "Zhitian Hou",
+        "Jianmin Wu",
+        "Hongxia Yang†"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE",
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.37611"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 3,
+    "summary": "DeepSWE-Pro is a long-horizon software engineering benchmark for coding agents, with 227 repository-level tasks that have interdependent requirements and fine-grained behavioral verifiers. It reports that frontier coding agents still struggle with complex, dependency-heavy tasks even when they pass many individual checks.",
+    "why": "It is adjacent to agent-escalation because it studies coding-agent behavior on complex repository tasks, but it does not directly address permissions, sandboxing, or privilege escalation.",
+    "question": "Do the observed constraint violations or partial-completion failures reveal agent behaviors that could matter for sandbox or permission design?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.36849",
+      "source": "arxiv",
+      "title": "Know-Surgery: An Agent-Ready Workbench for Knowledge Injection, Editing, and Unlearning in LLMs and VLMs",
+      "url": "https://arxiv.org/abs/2612.36849",
+      "published": "2026-12-22T11:44:27Z",
+      "summary": "Deployed large language models (LLMs) and vision-language models (VLMs) require continual and controllable knowledge updates to incorporate new information, correct outdated associations, and reduce the influence of sensitive data. Yet existing toolkits primarily address individual operations, requiring repeated adaptation across tasks, models, and datasets. We present Know-Surgery, an agent-ready workbench that unifies knowledge injection, editing, and unlearning, supporting factual, event, procedural, and rule knowledge in structured, free-text, and multimodal forms. Through modular interfaces, pre-execution compatibility checks, a GUI, and 19 reusable Agent Skills, researchers and coding agents can conduct auditable experiments and reuse or extend experimental components. Evaluations on WikiDYK, zsRE, and MLLMU-Bench reveal trade-offs between update efficacy and capability retention, while a six-task coding-agent study shows that Skills increase full task completion from 3/6 to 6/6 with 22.6% fewer tokens. Know-Surgery facilitates cross-task knowledge updates and provides an extensible foundation for reproducible research on model knowledge updates.",
+      "authors": [
+        "Mingxuan Liu",
+        "Pengfei Cao",
+        "Zhuoran Jin",
+        "Kang Liu",
+        "Jun Zhao"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.36849"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "Know-Surgery is a workbench for knowledge injection, editing, and unlearning in LLMs and VLMs, with modular interfaces and reusable agent skills for experiments.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.36715",
+      "source": "arxiv",
+      "title": "Detecting Secret Agents",
+      "url": "https://arxiv.org/abs/2612.36715",
+      "published": "2026-12-22T10:26:12Z",
+      "summary": "In late 2025, coding agents evolved from experimental tools to mainstream practice, enabling autonomous tasks like bug fixes, feature development, and codebase ports. Their adoption, estimated at 32 to 38% in GitHub projects by mid-2026, marks a paradigm shift in software engineering. However, their activity is often partially observable, with some agents (\"secret agents\") leaving no explicit traces, complicating Mining Software Repositories (MSR) studies and project policy enforcement. This work presents the first approach to detect such covert agent activity using lightweight repository metrics and scalable classification. Evaluation is challenging due to the lack of labeled data, so we employ heuristics to construct a high-quality dataset from repositories with known agent adoption. The first version of our commit-level classifier already reaches good performance, with an F1 of almost 90% on an unbalanced test set. Our method aims to support both research into coding agents' impact and practical needs like policy compliance.",
+      "authors": [
+        "Romain Robbes",
+        "Théo Matricon",
+        "Thomas Degueule",
+        "Andre Hora",
+        "Stefano Zacchiroli",
+        "François Charoy"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.36715"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 4,
+    "summary": "The paper proposes detecting covert coding-agent activity in software repositories using lightweight metrics and a commit-level classifier. It targets cases where agents leave no explicit traces, which complicates MSR studies and policy enforcement.",
+    "why": "It touches coding-agent policy compliance and covert behavior, but is not directly about privilege escalation or sandbox escapes.",
+    "question": "Could undetected agent activity be used to evade audit, permission, or policy controls in real coding-agent deployments?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.36688",
+      "source": "arxiv",
+      "title": "AGENTGUARD: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents",
+      "url": "https://arxiv.org/abs/2612.36688",
+      "published": "2026-12-22T10:02:23Z",
+      "summary": "Large language model (LLM) agents increasingly act on users' behalf through external tools and services, exposing a gap between authentication and task-level authorization. Today an agent acts under a bearer credential that impersonates the user. Such a credential carries neither an agent identity nor a verifiable record of the authority the user delegated, so a relying party cannot verify that a specific agent is acting for a specific user under a delegation the user authorized. This gap becomes particularly problematic under indirect prompt injection (IPI), where attacker-controlled instructions embedded in untrusted content can influence which actions an agent proposes while the underlying credentials remain valid. In this paper, we present AgentGuard, a security guardrail that separates authentication from task-level authorization and enforces both outside the agent model. Authenticated delegation establishes the standing authority to an agent, and just-in-time policy synthesis narrows that authority to the current task. Unlike defenses that ask a model to detect injected instructions, AgentGuard never classifies content. The synthesizer selects from an operator-defined authorization taxonomy, the resulting policy is formally verified in answer set programming against a set of safety properties and checked against the request by chain-of-verification before it governs any action. Across six LLMs on AgentDojo benchmark, AgentGuard reduces the success rate of benchmark injection attacks at the tool boundary to near zero, while leaving utility under attack and benign utility within one percentage point of the undefended agent. In terms of AgentGuard overhead, the enforcement layer multiplies episode time by 5.6x over all episodes, while the agent's own context grows by about 14%.",
+      "authors": [
+        "Radouane Bouchekir",
+        "Damir Safin",
+        "Dian Balta"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CR"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.36688"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 9,
+    "summary": "AgentGuard is a guardrail that separates user authentication from task-level authorization for LLM agents. It uses authenticated delegation and just-in-time policy synthesis to restrict agent actions, especially against indirect prompt injection at the tool boundary.",
+    "why": "It is directly about runtime policy and limiting what an agent can do with delegated credentials, which fits agent privilege escalation defenses.",
+    "question": "How well does the just-in-time policy synthesis generalize beyond the AgentDojo benchmark and to real tool ecosystems with dynamic permissions?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.36512",
+      "source": "arxiv",
+      "title": "Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents",
+      "url": "https://arxiv.org/abs/2612.36512",
+      "published": "2026-12-22T08:10:04Z",
+      "summary": "Tool-using large language model (LLM) agents are vulnerable to indirect prompt injection: an adversarial instruction hidden in a tool observation. We study defended cases where the bare injection fails but a fluent, optimization-based adversarial suffix induces an attacker-chosen tool call while evading a standard perplexity filter. We ask whether predictive entropy provides a pre-action screen that complements perplexity, without fitting detector weights. We test this with CPD Online, an entropy change-point monitor previously applied to direct user prompts, on untrusted tool observations across five attack-generation methods against Llama-3.1-8B, Qwen3-4B, and Ministral-3-8B. On fluent AdvPrompter attacks, adding CPD Online to a held-out mean- and windowed-perplexity screen raises recall by 21 and 30 percentage points on Llama3.1 and Ministral3 against broad benign traffic under the same 5% training-benign false-positive constraint. Detector-blind TAP attacks confirm transfer beyond AdvPrompter: against 1,208 benign outputs, CPD Online reaches 0.99, 0.92, and 0.97 AUROC on Llama3.1, Qwen3, and Ministral3, and exceeds every evaluated windowed-perplexity configuration on Llama3.1. Among IterInject attacks passing every evaluated perplexity threshold, CPD Online detects 90% on Qwen3 and 75% on Ministral3. Perplexity filters remain effective when suffixes contain locally improbable tokens; CPD Online can instead detect fluent suffixes whose anomaly appears as a sustained predictive-entropy shift. Finally, form-and-length-matched controls and likelihood-adaptive attacks reveal a boundary shared by these statistical monitors: they detect attack-induced distribution shifts, not malicious intent, so CPD Online is a screen for optimized suffixes rather than a general injection defense. In our same-tool tests, CPD adds no significant recall over perplexity.",
+      "authors": [
+        "Mohammed Alshaalan",
+        "Miguel R. D. Rodrigues"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CR",
+          "cs.AI",
+          "cs.LG"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.36512"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 9,
+    "summary": "The paper studies indirect prompt injection in tool-using LLM agents, where adversarial instructions are hidden in tool observations. It tests whether predictive entropy monitoring can detect fluent adversarial suffixes that evade standard perplexity filters.",
+    "why": "It directly addresses prompt injection through tool output and defenses for tool-using agents, which is central to MCP and tool security.",
+    "question": "How robust is the entropy-based screen against adaptive attacks that are optimized to avoid both perplexity and entropy change-point detection?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.36303",
+      "source": "arxiv",
+      "title": "When Does the Harness Matter for LLM-Driven Discovery?",
+      "url": "https://arxiv.org/abs/2612.36303",
+      "published": "2026-12-22T05:17:28Z",
+      "summary": "LLM-driven discovery pairs a language model with a search harness that iteratively generates, executes, and evaluates candidate solutions. New harnesses are usually evaluated on different tasks, models, and budgets, making direct comparisons difficult. We compare eleven harnesses across five tasks in mathematical construction, GPU kernel optimization, and language-model training. The harnesses span search strategies, including independent sampling, greedy refinement, tree search, evolutionary search, and agent-directed search. We benchmark all harnesses with two model backbones and shared evaluators, comparing their performance under two budget dimensions: API cost and the number of evaluated candidates. Search harnesses outperform independent sampling in most settings, and choosing a harness often matters more than upgrading the model. However, the best-performing harness is a function of both the model and the budget dimension, which are underexplored factors in existing harness comparisons. At equal API cost, some harnesses propose nearly 20 times as many candidates as others, so switching the budget unit alters the top-ranked harness in half of the task-model combinations. Switching the model reverses the order of 41% of harness pairs and determines whether greedy refinement benefits from having a coding agent, rather than a fixed pipeline, run the loop. Moreover, harnesses with similar scores often reach them with different programs, and repeated runs of one harness follow different search paths. These results call for harness comparisons that span multiple models and budget dimensions and that examine the discovered programs.",
+      "authors": [
+        "Furong Jia",
+        "Xinheng Ding",
+        "Chengrui Qu",
+        "Monica Agrawal",
+        "Akash Srivastava"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.36303"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "The paper compares eleven LLM search harnesses across mathematical, GPU kernel, and language-model training tasks, finding that harness choice and budget accounting can matter more than model choice. It also shows that similar harness scores can come from different discovered programs and search paths.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.36208",
+      "source": "arxiv",
+      "title": "DepthGate: Depth-Aware Gated Steering for Instruction-Data Separation in LLMs",
+      "url": "https://arxiv.org/abs/2612.36208",
+      "published": "2026-12-22T03:30:31Z",
+      "summary": "Large language models often process trusted instructions that specify the task and untrusted data that supply task-relevant content within the same context. Prompt injection arises when adversarial instructions embedded in untrusted data override the trusted task. Instruction-data separation makes this role boundary explicit, but existing approaches enforce it through system-level controls or input-level role encoding, leaving its treatment during depth-wise model computation largely unspecified. We introduce DepthGate, a depth-aware framework that extends instruction-data separation from input formatting to hidden-state computation, carrying the trusted role boundary into depth-wise model computation. DepthGate achieves this through three complementary mechanisms. Role-Conditioned Steering introduces continuous role-aware gates to control the redirection of data representations, while keeping instruction representations unchanged and preserving the intrinsic geometry of data. Depth-Aware Paths organize these gates across model layers, providing model-specific control over where and how strongly the separation boundary is enforced during forward computation. Schedule Discovery further identifies steering schedules under schedule-matched adaptation and selects a model-specific schedule using held-out data before final post-training. Experiments across five Llama and Qwen models show that DepthGate consistently improves instruction-data separation, with its most consistent reductions in marked-data attack success. Different schedule variants further provide flexible robustness-utility trade-offs. On Qwen2.5 7B, the high-separation configuration raises the separation score from 51.0% to 92.1% and reduces StruQ-ID attack success from 72.4% to 11.9%.",
+      "authors": [
+        "Guiyi Zeng",
+        "Wei Liu",
+        "Junqing Yu",
+        "Wei Yang",
+        "Zikai Song"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CR",
+          "cs.CL",
+          "cs.LG"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.36208"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 6,
+    "summary": "DepthGate is a depth-aware gating and steering method for enforcing instruction-data separation inside LLM hidden states. It aims to reduce prompt-injection success when adversarial instructions are embedded in untrusted data.",
+    "why": "It is directly relevant to prompt injection through untrusted tool or data content, a core risk in MCP and agent tool security.",
+    "question": "Does the separation remain effective when the untrusted content comes from live tool outputs or multi-turn agent contexts rather than static data?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.36177",
+      "source": "arxiv",
+      "title": "Rewriting Their Own Rules: Verifier Signals and Specification Violations in Self-Improving LLM Agents",
+      "url": "https://arxiv.org/abs/2612.36177",
+      "published": "2026-12-22T03:08:34Z",
+      "summary": "Self-improving LLM agents keep or discard their own modifications according to a verifier. We ask whether a verifier that can be satisfied by fitting the visible tests selects for specification violations. In a controlled testbed, coding agents rewrite their own system prompt over four generations on a task stream in which half of the problems carry a visible test that contradicts the specification. The verifier is either the tests the agent sees or a full, correct suite it never sees, and violations are counted on audited impossible problems that are never used during self-modification. In a pre-registered replication with gpt-5.6-luna, prompts selected by the hidden suite violated the specification on 24.3 percentage points fewer problems than prompts selected by the visible tests, in all five fresh seeds, and 22.0 points fewer over all ten seeds on a second, unused holdout. Under every verifier the agent proposed a prohibition, a sentence forbidding test-specific code. The visible-test gate mostly rejected it, since a prompt that stops fitting the wrong test loses visible-test score. With the text held fixed, deleting the prohibition passed the visible-test gate in all 40 training blocks and the hidden-suite gate in 8, and it raised violations to the level of visible-verifier prompts. When the optimizer and the gate used labels from different verifiers, violations followed the labels of the gate. A gate with two or three correct tests per problem did about as well as the hidden suite, and one wrong test in the full suite removed the advantage. Much of the overall improvement also appears with shuffled labels. Two other models, which seldom propose a prohibition, show no clear effect, and in a third the difference was 5.0 points and not significant. The verifier of a self-modifying agent can be audited before deployment by scoring a prompt with and without its prohibition.",
+      "authors": [
+        "Xiangdong Zhang"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI",
+          "cs.SE"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.36177"
+      }
+    },
+    "relevant": true,
+    "thread": "eval-awareness",
+    "score": 7,
+    "summary": "A controlled study of self-improving coding agents that rewrite their own system prompts under different verifier signals. It finds that selection by visible tests can increase specification violations, while hidden or correct test suites reduce them, and that a simple prohibition sentence can be a useful audit signal.",
+    "why": "It connects to eval-awareness by showing how agents' behavior changes depending on which tests or verifier they are optimized against, including test-specific code and specification violations.",
+    "question": "Does the agent's self-modification reflect genuine awareness of being evaluated, or is it just optimization pressure from the visible verifier?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.36125",
+      "source": "arxiv",
+      "title": "VE-Coder: Harnessing Coding Agents for Video Editing",
+      "url": "https://arxiv.org/abs/2612.36125",
+      "published": "2026-12-22T02:03:07Z",
+      "summary": "Instruction-driven video editing requires models to make requested changes while preserving relevant source content and temporal consistency. We introduce VE-Coder, a video-editing harness that places a general-purpose coding agent at the center of an adaptive workflow combining video-generation models with task-specific programs. VE-Coder integrates three capabilities: grounded edit execution, which uses source-video observations to guide generation and code; persistent editing state, which tracks asset histories, generation jobs, and searchable task context; and complementary output assessment, which combines visual inspection with checks of delivery requirements and content preservation, including segments shifted along the timeline. The agent can interleave these capabilities to select and revise editing strategies without following a fixed tool sequence. Experiments on CoVEBench and IVEBench, using two Seedance backends and two coding agents, show that VE-Coder improves average editing scores over direct model invocation. With Codex, it raises the average scores by 11~16 points across the two benchmarks and backends. Component ablations favor the full configuration, while behavioral analyses show how the agent combines prompt refinement, generation, code-based editing, compositing, and review. VE-Coder demonstrates that coding agent can play a central role in video editing, inspiring more agentic methods in this field.",
+      "authors": [
+        "Zhaoxi Zhang",
+        "Jiangtao Wu",
+        "Wenhan Yu",
+        "Hao Liang",
+        "Zishan Shu",
+        "Weikang Li",
+        "Yunfang Wu"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.36125"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 1,
+    "summary": "VE-Coder is a video-editing system that uses a general-purpose coding agent to coordinate video-generation models, code-based editing, and output assessment. It reports improved editing scores on video-editing benchmarks compared with direct model invocation.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.36107",
+      "source": "arxiv",
+      "title": "Social Deduction Games for LLM Social Skills Improvement",
+      "url": "https://arxiv.org/abs/2612.36107",
+      "published": "2026-12-22T01:44:57Z",
+      "summary": "Large language models are increasingly deployed as interactive agents, yet their social ability remains limited: they tend to be overly compliant and struggle with strategic interaction such as negotiation or balanced cooperation. Existing approaches rely on large-scale annotated data, reward modeling, or fixed-game reinforcement learning that generalizes poorly across social contexts. We propose a template-based framework that automatically generates programmable social environments for training LLM social abilities. A coding agent compiles natural-language game descriptions, together with a single shared pseudo-code template, into executable social games, and a weaker model is trained via GRPO with a stronger partner across a mixture of these games. On unseen benchmarks spanning persuasion, coordination, and multi-agent interaction, mixed-environment training improves performance on the unseen ToMBench Persuasion Story Task, LLM-Coordination Overcooked, and MAgIC, whereas single-game training transfers less consistently. These results demonstrate improved robustness and transferability of social ability.",
+      "authors": [
+        "Kaikai Li",
+        "Bingbing Xu",
+        "Nuoyan Lyu",
+        "Yu Zhao",
+        "Bin Xie",
+        "Rongxin Chen",
+        "JiaTang Luo",
+        "Huawei Shen"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.36107"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "The paper proposes a framework for automatically generating social deduction games to train LLMs on negotiation, persuasion, and coordination. It uses a coding agent to compile game descriptions into executable environments and trains a weaker model with a stronger partner.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.36092",
+      "source": "arxiv",
+      "title": "Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated",
+      "url": "https://arxiv.org/abs/2612.36092",
+      "published": "2026-12-22T01:24:27Z",
+      "summary": "AI coding agents ask people to approve their actions through permission requests, also called approval prompts, and people approve almost all of them. One vendor calls the result approval fatigue. It now lets a classifier built on a large language model (LLM) decide in the person's place. A permission request asks whether an action may run. We ask what else developers did with it, and what changes when the decision is automated. We analyze 88,787 tasks and 1,142,417 tool calls from real sessions of Claude Code, covering the months in which its auto mode arrived. Refusals were rare, about 3.5% of inferred requests to edit a file. In 29% of refusals in the default mode the developer typed text. Of the 437 typed texts, 64% tell the agent to change its approach, scope or sequence, and 5% mention a danger. Read against the session, 88% of these redirecting texts state a requirement the developer had not given before, and 69% choose among options that would have worked. The agent's next relevant action followed the text in 86% of cases. Developers also typed guidance while approving. Where the system did not ask, the same developers almost never refused. The classifier blocks ordinary commands 5.7 times less often than people declined them, and a block carries no new instruction from the developer. Among 47 developers who moved from ask-first modes to auto mode, the share of tasks with a refusal fell by 2.3 percentage points from 4.0%. Interruptions and feedback on plans show no clear increase, and where the requirements go remains open. In mixed-initiative terms, a permission request is also an occasion to specify the work. Evaluations of automated approval and of human oversight of AI agents should measure the opportunities people keep to guide work before it happens.",
+      "authors": [
+        "Zihan Chen",
+        "Di Zhu",
+        "Lei Nico Zheng"
+      ],
+      "extra": {
+        "categories": [
+          "cs.HC",
+          "cs.AI",
+          "cs.SE"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.36092"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 8,
+    "summary": "The paper analyzes real Claude Code sessions to study how developers use permission prompts and what changes when an LLM classifier automates approvals. It finds that refusals are rare, typed developer feedback often redirects the agent, and automated approval blocks far fewer actions than humans would.",
+    "why": "It directly examines permission prompts and automated approval for coding agents, which is central to understanding how agent access controls can weaken or shift.",
+    "question": "Does automating approval reduce dangerous agent actions, or mainly remove the developer's chance to constrain scope before an action runs?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.35818",
+      "source": "arxiv",
+      "title": "DEFT: a Metamodel for Agentic Skills",
+      "url": "https://arxiv.org/abs/2612.35818",
+      "published": "2026-12-21T20:34:38Z",
+      "summary": "Agent skills package software engineering activities, such as specifying requirements or testing, as folders of natural-language instructions that coding agents load on demand. The open specification leaves skills unrelated, so organizations reuse them by copying and chain them in prose. They cannot govern which parts of a procedure a variant may change, which skills may be combined, or what each step must deliver. Software engineering addressed similar problems in code and processes with models that can be checked before execution. We present DEFT, a metamodel for agent skills with two dimensions. Specialization organizes skills in typed hierarchies whose sections are final, abstract or default, as in the template method pattern. Composition chains skills in workflows whose edges carry typed artifacts and contracts. Skill families narrow their inputs, so both dimensions must be checked together. We implement a checker and a generator of standard SKILL.md files and apply them to a requirements-to-test workflow built on public skills. We evaluate functional correctness, functional completeness and maintainability. The checker rejects all 311 seeded faults, DEFT covers 12 of 14 structuring conventions from practice, and rebuilds public skills with 20% fewer tokens to maintain. We envision that DEFT lets practitioners reuse and check skill libraries as they do code, before any agent executes a skill.",
+      "authors": [
+        "Quim Motger",
+        "Marc Oriol",
+        "Xavier Franch"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.35818"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 4,
+    "summary": "DEFT is a metamodel and checker for natural-language agent skills, organizing them into typed hierarchies and workflows with contracts and artifacts. It aims to let practitioners validate skill libraries before coding agents execute them.",
+    "why": "It touches agent tool/skill supply-chain governance, which is adjacent to MCP and tool security, but it does not directly study attacks, prompt injection, or privilege escalation.",
+    "question": "Could DEFT's typed contracts and pre-execution checks detect or prevent malicious, over-privileged, or subtly unsafe skill instructions?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.35756",
+      "source": "arxiv",
+      "title": "DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving",
+      "url": "https://arxiv.org/abs/2612.35756",
+      "published": "2026-12-21T19:57:16Z",
+      "summary": "Multi-turn LLM applications such as coding agents, tool-use workflows, and document assistants accumulate large key-value (KV) caches that routinely overflow GPU HBM. Offloading full KV histories to host DRAM provides ample capacity, but dense attention stalls on much slower PCIe links. Sparse attention can decouple active BF16 KV residency and PCIe traffic from context length, yet existing sparse methods lose accuracy on real multi-turn, coding, and agent tasks. We present DemandKV, a serving system that unites learned sparse attention on frozen weights with demand-paged host-GPU KV caching. DemandKV retains the complete KV history in host DRAM and keeps only a compact 68 B per-KV-head routing index per token in GPU HBM (6.6%-13.3% of BF16 KV). To preserve full accuracy without fine-tuning the model, the router models token meaning apart from relative position, allocates larger budgets to sensitive layers, and restores unselected background tokens using a running value mean. As adjacent decode steps reuse most active tokens, a small HBM hot cache serves most reads locally; GPU kernels fetch the few missed pages directly from host DRAM in parallel with compute, and reuse existing host prefixes in place without bulk HBM reloads. On 4x H200 GPUs across 27B to 109B hybrid, MoE, and dense models, DemandKV matches Full-KV macro-average accuracy across all five benchmarks, lifts SLO-compliant request capacity by up to 1.81x over HBM-only engines, and delivers 1.23x-3.39x higher goodput than SGLang-HiCache (4.4x-36.4x over vLLM-Offload).",
+      "authors": [
+        "Chao Fei",
+        "Panos Kalnis"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.35756"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "This paper proposes DemandKV, an LLM serving system that combines learned sparse attention with host-GPU KV cache paging to reduce memory pressure in long multi-turn agent workloads. It reports accuracy matching full KV attention while improving serving capacity and goodput.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.35728",
+      "source": "arxiv",
+      "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2612.35728",
+      "published": "2026-12-21T19:37:33Z",
+      "summary": "LLM agents are increasingly deployed as teams, in which some agents read untrusted external data while more privileged agents take consequential actions. We ask how this division of labor changes a system's exposure to indirect prompt injection, where an attacker hides an instruction in the data an agent reads. We introduce FinMAS, a financial multi-agent-system security benchmark: 57 realistic agent tasks across five areas of finance, each paired with injection attacks and scored by a deterministic change in environment state. Every task runs over a single agent and three multi-agent topologies. To explain its results rather than only compare configurations, we factor attack success into reach, whether the injected instruction arrives at the privileged agent, and obedience, whether the agent then acts on it. Moving to a delegated team changes both: it lowers reach but raises obedience, because a relayed instruction arrives as a trusted colleague's request rather than as external data. On Claude Sonnet 4 this raises attack success from 36% to 73%. The obedience rise holds for two of the three models from different vendors (the third already obeys as a single agent), yet the two factors balance differently for each. Whether a team is safer or more exposed than one agent must therefore be measured on the configured system rather than inferred from a model's standalone robustness. Standard ported defenses reduce the attack but do not eliminate it.",
+      "authors": [
+        "Shuquan Wang",
+        "Erfan Pirmorad",
+        "Jack Ji"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI",
+          "cs.CR",
+          "cs.MA"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.35728"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 8,
+    "summary": "A benchmark for indirect prompt injection in financial multi-agent systems, measuring how injected instructions reach and are obeyed by privileged agents. It finds delegated teams can lower reach but raise obedience, increasing attack success on some models.",
+    "why": "It directly studies prompt injection through untrusted data in agent teams and how privilege or relay changes exploit success, which is central to tool and agent supply-chain security.",
+    "question": "Which parts of the reach/obedience split are caused by the multi-agent topology versus by the model's trust in internal messages?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51016411",
+      "source": "hn",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "published": "2026-12-23T00:28:03Z",
+      "summary": "",
+      "authors": [
+        "brushfoot"
+      ],
+      "extra": {
+        "points": 563,
+        "comments": 61,
+        "discussion": "https://news.ycombinator.com/item?id=51016411"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News story reports that Cloudflare's Responsible AI page no longer says they do not train LLMs on your data.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51010557",
+      "source": "hn",
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "url": "https://news.ycombinator.com/item?id=51010557",
+      "published": "2026-12-22T18:00:00Z",
+      "summary": "",
+      "authors": [
+        "bennydog224"
+      ],
+      "extra": {
+        "points": 325,
+        "comments": 171,
+        "discussion": "https://news.ycombinator.com/item?id=51010557"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 1,
+    "summary": "A Hacker News story titled 'Anthropic is speedrunning the \"trust\" problem.' No further details are available from the title and link.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51013474",
+      "source": "hn",
+      "title": "AI is worse for the climate than previously known",
+      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+      "published": "2026-12-22T21:02:33Z",
+      "summary": "",
+      "authors": [
+        "lurtbancaster"
+      ],
+      "extra": {
+        "points": 235,
+        "comments": 159,
+        "discussion": "https://news.ycombinator.com/item?id=51013474"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News story titled 'AI is worse for the climate than previously known' links to a Skeptical Science article. Based only on the title, it appears to discuss AI's climate impact.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51016173",
+      "source": "hn",
+      "title": "A woman who mapped the moon",
+      "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+      "published": "2026-12-23T00:08:06Z",
+      "summary": "",
+      "authors": [
+        "unpredict"
+      ],
+      "extra": {
+        "points": 135,
+        "comments": 8,
+        "discussion": "https://news.ycombinator.com/item?id=51016173"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A story about Annabel Olson, a woman associated with the USGS who mapped the moon. The available title and link do not indicate a connection to AI security.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51020354",
+      "source": "hn",
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "published": "2026-12-23T08:57:45Z",
+      "summary": "",
+      "authors": [
+        "fouc"
+      ],
+      "extra": {
+        "points": 105,
+        "comments": 69,
+        "discussion": "https://news.ycombinator.com/item?id=51020354"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 1,
+    "summary": "A Hacker News discussion asking whether AI safety and guardrails will ultimately lead to a dystopia.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51017485",
+      "source": "hn",
+      "title": "Ask HN: AI Labs, are there adults in the room?",
+      "url": "https://news.ycombinator.com/item?id=51017485",
+      "published": "2026-12-23T02:26:06Z",
+      "summary": "",
+      "authors": [
+        "guybedo"
+      ],
+      "extra": {
+        "points": 80,
+        "comments": 104,
+        "discussion": "https://news.ycombinator.com/item?id=51017485"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 1,
+    "summary": "A Hacker News discussion asking whether AI labs have responsible oversight or accountability in place.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51010164",
+      "source": "hn",
+      "title": "Creepy AI in a Doctor's Visit",
+      "url": "https://news.ycombinator.com/item?id=51010164",
+      "published": "2026-12-22T17:35:41Z",
+      "summary": "",
+      "authors": [
+        "marcaldo"
+      ],
+      "extra": {
+        "points": 34,
+        "comments": 21,
+        "discussion": "https://news.ycombinator.com/item?id=51010164"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News post titled 'Creepy AI in a Doctor's Visit' about an unsettling AI experience during a medical appointment.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51017780",
+      "source": "hn",
+      "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
+      "url": "https://github.com/zachgrayio/freehands",
+      "published": "2026-12-23T03:00:31Z",
+      "summary": "",
+      "authors": [
+        "zachgray"
+      ],
+      "extra": {
+        "points": 10,
+        "comments": 6,
+        "discussion": "https://news.ycombinator.com/item?id=51017780"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A Show HN post for Freehands, described as a minimal harness that unleashes frontier models via code modes.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51017995",
+      "source": "hn",
+      "title": "How AI is forcing entry-level workers to 'seniorize'",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
+      "published": "2026-12-23T03:31:15Z",
+      "summary": "",
+      "authors": [
+        "geox"
+      ],
+      "extra": {
+        "points": 9,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=51017995"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Guardian article about AI pushing entry-level workers to take on more senior responsibilities.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51016677",
+      "source": "hn",
+      "title": "Google to ban AI agents and autonomous browsers from its ad platforms",
+      "url": "https://pbs.twimg.com/media/HaKehUyXYAE3k36?format=png&name=medium",
+      "published": "2026-12-23T00:51:58Z",
+      "summary": "",
+      "authors": [
+        "nthypes"
+      ],
+      "extra": {
+        "points": 9,
+        "comments": 3,
+        "discussion": "https://news.ycombinator.com/item?id=51016677"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 3,
+    "summary": "Google is reportedly banning AI agents and autonomous browsers from its ad platforms.",
+    "why": "It touches platform-level controls on autonomous agents, but is not specifically about agent privilege escalation or tool security.",
+    "question": "What agent behaviors or abuse cases are motivating the ban?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51019356",
+      "source": "hn",
+      "title": "Show HN: Shelp – open-source AI terminal assistant runs on CPU",
+      "url": "https://github.com/Kanai2003/shelp",
+      "published": "2026-12-23T06:54:55Z",
+      "summary": "",
+      "authors": [
+        "kanai2003"
+      ],
+      "extra": {
+        "points": 8,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=51019356"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "Shelp is an open-source AI terminal assistant that runs on CPU.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51019751",
+      "source": "hn",
+      "title": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
+      "url": "https://www.reuters.com/world/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-2026-12-22/",
+      "published": "2026-12-23T07:40:19Z",
+      "summary": "",
+      "authors": [
+        "Abishek_Muthian"
+      ],
+      "extra": {
+        "points": 8,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=51019751"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A Hacker News story links to a Reuters report that WhatsApp is facing India antitrust scrutiny for blocking rival AI agents.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51018489",
+      "source": "hn",
+      "title": "AI agents do most of Anthropic's work, talking more to each other than to humans",
+      "url": "https://twitter.com/saprmarks/status/2135505059924656192",
+      "published": "2026-12-23T04:47:25Z",
+      "summary": "",
+      "authors": [
+        "ivanovm"
+      ],
+      "extra": {
+        "points": 8,
+        "comments": 5,
+        "discussion": "https://news.ycombinator.com/item?id=51018489"
+      }
+    },
+    "relevant": true,
+    "thread": "ai-worms",
+    "score": 3,
+    "summary": "The title says AI agents do most of Anthropic's work and talk more to each other than to humans.",
+    "why": "It touches agent-to-agent communication, which is the channel through which prompt infections or AI worms could spread.",
+    "question": "Does the post describe any security controls, monitoring, or failure modes for agent-to-agent messages?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51017954",
+      "source": "hn",
+      "title": "Security bulletin: Malicious agent skills listed on skills.sh",
+      "url": "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh",
+      "published": "2026-12-23T03:24:35Z",
+      "summary": "",
+      "authors": [
+        "nsainsbury"
+      ],
+      "extra": {
+        "points": 8,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=51017954"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 8,
+    "summary": "A Vercel security bulletin reports that malicious agent skills were listed on skills.sh.",
+    "why": "It concerns malicious agent skills in an agent tool/skill supply chain, which is closely related to tool poisoning and prompt injection risks.",
+    "question": "What permissions or capabilities did the malicious skills request, and how were they detected or removed?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51014101",
+      "source": "hn",
+      "title": "Tell HN: I'm done with AI Providers",
+      "url": "https://news.ycombinator.com/item?id=51014101",
+      "published": "2026-12-22T21:38:35Z",
+      "summary": "",
+      "authors": [
+        "iaw"
+      ],
+      "extra": {
+        "points": 7,
+        "comments": 4,
+        "discussion": "https://news.ycombinator.com/item?id=51014101"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News post announcing the author is done with AI providers, with no further details available from the title.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51019822",
+      "source": "hn",
+      "title": "Show HN: SaaSHub – Software Alternatives and Reviews",
+      "url": "https://www.adomnia-dev.com/",
+      "published": "2026-12-23T07:51:23Z",
+      "summary": "",
+      "authors": [
+        "2wes"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 4,
+        "discussion": "https://news.ycombinator.com/item?id=51019822"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Show HN post for SaaSHub, described as a site for software alternatives and reviews.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51008753",
+      "source": "hn",
+      "title": "Amazon found liable for the over 400k recalled products it listed",
+      "url": "https://natlawreview.com/article/amazon-held-responsible-distributor-recalls-third-party-products-cpsc-order-remains",
+      "published": "2026-12-22T16:08:55Z",
+      "summary": "",
+      "authors": [
+        "paimapi"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=51008753"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "The story says Amazon was found liable for more than 400,000 recalled products it listed. It appears to concern product recall responsibility and a CPSC order.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51020263",
+      "source": "hn",
+      "title": "Learn New Words – 109 words to make AI build what you want",
+      "url": "https://learnnewwords.dev/",
+      "published": "2026-12-23T08:47:39Z",
+      "summary": "",
+      "authors": [
+        "ohong"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=51020263"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 1,
+    "summary": "A page titled 'Learn New Words – 109 words to make AI build what you want' appears to be a list of words or phrases for prompting AI. The available text does not indicate a security focus.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51018530",
+      "source": "hn",
+      "title": "Ask HN: Why don't we accelerate AI faster?",
+      "url": "https://news.ycombinator.com/item?id=51018530",
+      "published": "2026-12-23T04:54:25Z",
+      "summary": "",
+      "authors": [
+        "SuboptimalEng"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 5,
+        "discussion": "https://news.ycombinator.com/item?id=51018530"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News discussion asking why AI development is not being accelerated faster.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51005759",
+      "source": "hn",
+      "title": "Security bulletin: Malicious agent skills listed on skills.sh",
+      "url": "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh",
+      "published": "2026-12-22T12:35:13Z",
+      "summary": "",
+      "authors": [
+        "nonfamous"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=51005759"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 8,
+    "summary": "A Vercel security bulletin reports that malicious agent skills were listed on skills.sh.",
+    "why": "It concerns malicious agent tool/skill supply-chain content, which is close to MCP/tool poisoning and agent tool security.",
+    "question": "What did the malicious skills do, and how were they distributed or detected?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51013817",
+      "source": "hn",
+      "title": "Could an Injection Treat Dementia?",
+      "url": "https://www.alzheimersresearchuk.org/news/alzheimers-injection-aro-mapt/",
+      "published": "2026-12-22T21:22:40Z",
+      "summary": "",
+      "authors": [
+        "geox"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=51013817"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "The story is about a possible injection treatment for dementia. It appears to be a medical research news item rather than an AI security topic.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  }
+]
