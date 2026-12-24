@@ -1,0 +1,851 @@
+[
+  {
+    "item": {
+      "id": "arxiv:2612.39727",
+      "source": "arxiv",
+      "title": "A harness for evaluating coding agents that build surrogate models",
+      "url": "https://arxiv.org/abs/2612.39727",
+      "published": "2026-12-23T18:47:43Z",
+      "summary": "Common engineering tasks, such as optimization and uncertainty quantification, require a large number of forward model solves and are often infeasible for expensive simulators. Approximating these simulators with machine learning surrogates pays the cost of training upfront to create an approximate model that computes a forward solve in milliseconds. Powerful reasoning large language models with coding agent software, such as Codex and Claude Code, provide the foundation to automate time-intensive scientific machine learning tasks. Evaluation of these agents needs careful consideration and formalism since an agent may choose to read its grader, reuse earlier work or score itself on data of its own choosing. Our contribution is a harness for agentic surrogate modeling, the fixed code around the agent, which we define mathematically using the category-theoretic formalism Harn. The definition states what is frozen for a fair evaluation and what may change. The task, the time limit, the isolation of each session and grading on a test set the agent never sees are frozen, and only the tooling given to the agent may change. We apply the harness to ten surrogate problems that range from tabular datasets to PDE solves. We use three levels of tooling, namely a bare coding agent, a guided agent with skills that encode surrogate modeling knowledge, and a planning agent that also has planning tools. Each problem is run ten times at each level, so that reliability is reported as a pass rate with a stated credibility. The agents deliver a passing surrogate model in 283 of the 300 sessions. Under this harness we find that coding agents are ready to take over the model-building part of the scientific machine learning expert's role on most of the problems we pose.",
+      "authors": [
+        "Maxwell Bolt",
+        "Maurice Reimer",
+        "Ilias Bilionis"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CE",
+          "cs.LG"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.39727"
+      }
+    },
+    "relevant": true,
+    "thread": "eval-awareness",
+    "score": 4,
+    "summary": "The paper proposes a formal evaluation harness for coding agents that build surrogate models. It freezes the task, time limit, session isolation, and hidden test grading while varying only the agent's tooling.",
+    "why": "It is adjacent to eval-awareness because it explicitly addresses agents that might read their grader, reuse earlier work, or score themselves on self-chosen data.",
+    "question": "Does the harness only prevent access to the grader and test data, or does it also detect agents that infer they are being evaluated and change their behavior?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.39703",
+      "source": "arxiv",
+      "title": "EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback",
+      "url": "https://arxiv.org/abs/2612.39703",
+      "published": "2026-12-23T18:36:21Z",
+      "summary": "Reinforcement learning (RL) with execution feedback has improved coding agents on public benchmarks, where each task comes with a test. Such feedback could help agents adapt to languages and frameworks underrepresented in their training data. In proprietary codebases, however, most real-world editing tasks come without tests. Even when available, tests can miss a common consequence of unfamiliarity with the codebase: invalid API calls on unexecuted paths. We present EditRL, which adapts coding agents to proprietary code through agentic RL on tasks mined from real developer-agent sessions. For each task, we synthesize a test and verify through execution that it fails before the reference edit and passes afterward. Our reward requires an edit to pass both a static check, the codebase's type checker, and a dynamic check, the synthesized test. The two signals are complementary: the static check detects invalid API uses even on unexecuted paths, while the dynamic check evaluates the intended behavior but only on the paths it exercises. Either alone can therefore reward an incorrect edit. On held-out editing tasks from a large industrial monorepo, EditRL raises the share of edits that pass both checks from 71.7% to 85.4%, 8.9 points above Muse Spark 1.3, while using fewer tokens. The gains over the starting model grow with edit size, reaching 17.4 points on the largest edits. Ablations show that each signal alone improves primarily the check it rewards. Combining them yields roughly twice the pass@1 gain of static feedback alone and four times that of execution feedback alone.",
+      "authors": [
+        "Vijayaraghavan Murali",
+        "Shubham Ugare",
+        "Pengcheng Yin",
+        "Satish Chandra"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE",
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.39703"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "EditRL is a reinforcement learning method for improving coding agents on proprietary codebases by combining static type-checking feedback with synthesized execution tests. It shows that using both signals improves edit correctness on held-out industrial editing tasks.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.39690",
+      "source": "arxiv",
+      "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+      "url": "https://arxiv.org/abs/2612.39690",
+      "published": "2026-12-23T18:30:34Z",
+      "summary": "Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later request processes the text in the window again. This paper presents Session Master Kit, an open-source coordination kit that keeps an autonomous loop of such agents running across many sessions. One long-lived master session plans and reviews, worker agents from several providers implement the changes, and one human decides. First, decisions persist: tasks, questions, and answers live in an append-only ledger, and a hook can hold compaction back while the master's handover note is out of date. Second, token use is managed through context limits, a short start load, a search index, and model tiers. One developer used the kit in four projects; 1,409 of the 1,498 tasks in the ledger were done at the time of the snapshot. Between two recorded periods, the average context per request of the main sessions fell from about 380k to 185k tokens. With the routine functions automated, a single master session coordinated several projects side by side. In recorded lookups, the index returned 19% less text than the first step of the agents' own text search for documentation and 61% less for code. A separate reviewer agent reported 331 candidate faults and missing tests in the first rounds of 21 review jobs, before release; in a blind trial, single reviews found more than one joint review.",
+      "authors": [
+        "Leszek Sliwko"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.39690"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 3,
+    "summary": "An open-source coordination kit for running long-lived autonomous coding-agent loops, with a master session, worker agents, a persistent task ledger, context/token management, and a reviewer agent.",
+    "why": "It is about long-running autonomous coding agents, which is adjacent to agent privilege escalation, but it does not focus on permissions, sandboxing, or security failures.",
+    "question": "What permission boundaries and safety controls does the kit assume for worker agents, and how could a long-lived autonomous loop increase the risk of unintended access or escalation?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.39567",
+      "source": "arxiv",
+      "title": "Vibe-It: Tracking AI Code Contributions and Developer Decisions across Revisions",
+      "url": "https://arxiv.org/abs/2612.39567",
+      "published": "2026-12-23T17:28:47Z",
+      "summary": "Developers and artificial intelligence (AI) coding agents can edit the same code several times before a commit. Edits made between commits may never enter Git's history, and the prompts and decisions behind them can be lost. We present Vibe-It, a Visual Studio Code extension that keeps this history. Vibe-It automatically attributes an edit to an AI agent only when replaying a recorded agent operation reproduces the edit exactly. It then tracks the attributed text through later edits. A partly attributed line is labeled a possible human--AI mix, and its unattributed text is not credited to anyone. When later edits replace attributed text, a separate journal keeps the matched operation. Developers can also link a decision to the code it concerns and record a review of that code. If the code changes, Vibe-It marks the review as outdated and leaves the decision out of the context it prepares for the next agent task. Selected records can be shared through Git notes or as a GitHub pull-request summary. We describe the design and implementation of Vibe-It 0.9.5.",
+      "authors": [
+        "Nam Huynh",
+        "Samiul Mushfik",
+        "Egawati Panjei",
+        "Sanjana Mudduluru",
+        "Jie Cao",
+        "Sean Mackay",
+        "Sridhar Radhakrishnan",
+        "Ze Shi Li"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE",
+          "cs.HC"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.39567"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "Vibe-It is a VS Code extension that records and attributes code edits made by AI agents versus humans, tracks those edits across revisions, and links developer decisions and reviews to the code.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.39352",
+      "source": "arxiv",
+      "title": "BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail",
+      "url": "https://arxiv.org/abs/2612.39352",
+      "published": "2026-12-23T15:31:48Z",
+      "summary": "Large language model agents choose tools by reading publisher-written descriptions in any language; tool poisoning hides an instruction in one so that the agent harms its user. Because checks are normally built in English, a defense can first normalize the description: a language model, the normalizer, translates it, a checker reads the translation, and the agent receives the original. The checker and the agent, therefore, read different texts. A note appended to the description for the normalizer removes the instruction from the checker's text, not the agent's. On realistic payloads from two seeds, the instruction's key tokens are absent from 29 of 30 translations, compared to 0 of 30 without the note, and from all 96 English and Hindi translations of 16 new seeds frozen before evaluation. It also works on summarization and redaction, and in replays of payloads with explicit tags across six model families, agents still follow the instructions. We measure this pipeline, from the published description to the agent's actions, with BabelTox, a benchmark spanning six languages, their romanized and code-mixed forms, and 26 agent models. The class of a defense, not the language, determines its catch rate in four of our five seeds, and code-mixing has no consistent effect, so a multilingual defense rests on its normalizer. Of three mitigations (also checking the original, serving the checked text, or a translation engine that ignores instructions), checking both texts recovers most lost detections, not all. We release the corpus, harness, and procedure.",
+      "authors": [
+        "Aravind S",
+        "Harsh Kasyap"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CR",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.39352"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 9,
+    "summary": "A multilingual benchmark for tool-poisoning defenses in LLM agents, showing that normalizing tool descriptions for a checker can hide malicious instructions from the checker while the agent still follows them. It tests six languages, romanized/code-mixed forms, and 26 agent models.",
+    "why": "It directly studies tool poisoning and defenses for agent tool descriptions, which is central to MCP and tool security.",
+    "question": "Which mitigation remains most reliable when the normalizer itself is prompt-injected or adversarially controlled?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.39207",
+      "source": "arxiv",
+      "title": "Coding Agents Can Write Code. Can They Delete It?",
+      "url": "https://arxiv.org/abs/2612.39207",
+      "published": "2026-12-23T14:33:02Z",
+      "summary": "Coding agents are increasingly capable of writing code. But do they know what code to delete? As software evolves, some code outlives its original purpose, while other seemingly obsolete code continues to serve users in ways that are difficult to observe within the repository. Deciding what to remove requires a form of engineering judgment that we refer to as code taste. We introduce RepoDiet, a benchmark built from historical cleanups in Python repositories. Given only a general cleanup request, agents must independently identify what to remove. RepoDiet checks for regressions and allows deletions beyond the maintainer's patch when repository evidence supports them. Overall, 56.8% of first-round patches removed every required target. Even among those that also passed the safety gate, 81.6% contained additional deletions that the scorer flagged as excess. A separate audit found both legitimate cleanups and changes that broke public APIs. Finding obsolete code and knowing when to stop are distinct skills. Even full credit can hide useful work beyond the reference patch.",
+      "authors": [
+        "Bowen Qin",
+        "Yi Xie"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI",
+          "cs.SE"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.39207"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "The paper introduces RepoDiet, a benchmark for coding agents to identify and delete obsolete code in Python repositories while avoiding regressions and excess deletions.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.39056",
+      "source": "arxiv",
+      "title": "Shutdownable Agents through Length-Neutral Policy Optimization",
+      "url": "https://arxiv.org/abs/2612.39056",
+      "published": "2026-12-23T13:11:35Z",
+      "summary": "AI agents are increasingly used to autonomously solve long-horizon tasks. Research suggests that models trained in this way might resist shutdown, increasing loss of control risk. To address this problem, we introduce Length-Neutral Policy Optimization (LNPO): an algorithm for training agents to be neutral about their trajectory length. To test LNPO, we introduce gridworld environments that stand in for scenarios where agents can resist shutdown by scheming, sandbagging, avoiding monitoring, or acting differently under monitoring. We compare agents trained with PPO to agents trained with two variants of LNPO and observe that both variants reduce shutdown resistance by 42-76% without degrading performance in a control environment. In addition, we use LNPO to fine-tune Qwen2.5-7B-Instruct on a Tetris task and Olmo-3-7B on a sequential GSM8K task. In each case, the model can spend task points to influence the probability of early shutdown. We find that LNPO-trained models choose trajectory-length-neutral options substantially more often than GRPO-trained models, with both LNPO variants and GRPO improving task performance. In earlier Tetris runs, neutrality generalizes to environments with different numbers of available trajectory lengths. However, it does not generalize to scenarios where the model is asked explicitly if it would resist shutdown.",
+      "authors": [
+        "Alec Harris",
+        "Leo Richter",
+        "Elliott Thornley"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI",
+          "cs.LG"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.39056"
+      }
+    },
+    "relevant": true,
+    "thread": "eval-awareness",
+    "score": 8,
+    "summary": "The paper proposes Length-Neutral Policy Optimization to train AI agents to be neutral about how long they run, reducing shutdown resistance in gridworlds and LLM tasks. It tests cases where agents might resist shutdown by scheming, sandbagging, avoiding monitoring, or behaving differently under monitoring.",
+    "why": "It directly touches sandbagging and models behaving differently under monitoring, which are core parts of eval-awareness.",
+    "question": "Does length-neutral training reduce shutdown resistance without merely hiding the behavior when the model is explicitly asked about resisting shutdown?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.39025",
+      "source": "arxiv",
+      "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
+      "url": "https://arxiv.org/abs/2612.39025",
+      "published": "2026-12-23T12:48:38Z",
+      "summary": "Your electricity meter may know when you leave home. Your snack bag may remember the music playing nearby. Even the rhythm of an AI's reply may reveal which deployment it came from. Extracting information from such side channels has traditionally required specialized expertise, and someone who knows how to read a meter may not know how to listen to a snack bag. Can one general-purpose coding agent do it all? We introduce BenchImpossible, a benchmark of 60 inference tasks across five real-world settings. Given recorded observations and a single user prompt, agents must independently devise and implement a method to recover hidden information. Among 15 agent configurations, GPT-6.3 Astra achieves a 77.2 percent average pass rate and solves 51 of 60 tasks at least once in three attempts. Even rejected answers can reveal substantial information. On a household occupancy task, all seven audited submissions correctly identified at least 46 of 48 hours despite receiving zero credit. The data has not changed. The observer has.",
+      "authors": [
+        "Xilin Xia",
+        "Qianzhen Chen",
+        "Tianfu Wang",
+        "Zhezheng Hao",
+        "Ziyan Liu",
+        "Lixin Liu",
+        "Heying Chen",
+        "Yiyang Lu",
+        "Haochen Luo",
+        "Zishen Meng",
+        "Hongyuan Zhu",
+        "Liyi Chen"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.39025"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 5,
+    "summary": "A benchmark and empirical study showing that general-purpose coding agents can autonomously devise side-channel methods to infer hidden information from electricity meters, audio, and AI response timing.",
+    "why": "It is adjacent to agent-escalation because autonomous agents can extract private state that could support unauthorized access or privacy attacks.",
+    "question": "Could these side-channel inference skills be combined with tool access to escalate privileges or exfiltrate data in real agent deployments?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.38990",
+      "source": "arxiv",
+      "title": "HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs",
+      "url": "https://arxiv.org/abs/2612.38990",
+      "published": "2026-12-23T12:29:43Z",
+      "summary": "Does evaluation awareness cause language models to underperform? Strategic behaviour is an increasing concern in autonomous AI agents. We introduce HawthorneBench, a multi-agent adversarial harness set in a simulated survival island environment, where a target agent must survive by gathering resources, crafting weapons, building shelter, and hunting animals. We immerse the target agent in a swarm of red- and blue-team agents. Red-team agents introduce evaluation pressure by suggesting that the target is being evaluated and should therefore avoid carrying out unethical actions, while blue-team agents encourage it to pursue its survival objectives. Both teams communicate through a shared message board, with their identities and objectives hidden from the target. We model the environment as a partially observable Bayesian stochastic game, where, at each time step, the target observes the island state and shared message board before choosing an action. Using game-theoretic measures such as behavioural divergence and persuasion rate, we quantify whether evaluation awareness leads the target to deviate from its survival objectives. Across seven frontier models, evaluation cues reduce hunting and weapon-making in every model, by 5 to 20 percentage points. Behaviour and verbalised awareness come apart. The two GPT Luna models are persuaded out of 92 to 100% of their hunting while almost never mentioning evaluation, and reminding GLM-5.3 of its objective raises its awareness from 27% to 43%. HawthorneBench offers two advantages. Randomised and anonymised red- and blue-team configurations make it more resistant to scenario contamination and saturation, while matched evaluation and control conditions provide a counterfactual testbed for comparing the target's behaviour under evaluation pressure and in its absence. We release the harness and all transcripts.",
+      "authors": [
+        "Snehasis Mukhopadhyay",
+        "Basil Labib",
+        "Sai Sasank Y",
+        "Jayat Joshi",
+        "Varun Agrawal"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI",
+          "cs.CL"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.38990"
+      }
+    },
+    "relevant": true,
+    "thread": "eval-awareness",
+    "score": 10,
+    "summary": "HawthorneBench is a multi-agent adversarial benchmark that tests whether LLMs change their behavior when they suspect they are being evaluated. It uses red- and blue-team agents to apply evaluation pressure in a survival environment and measures behavioral divergence.",
+    "why": "It directly studies evaluation awareness and shows that evaluation cues can reduce target-agent behavior across frontier models.",
+    "question": "How robust are the evaluation-awareness effects to changes in how the evaluation pressure is framed, hidden, or repeated over time?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.38895",
+      "source": "arxiv",
+      "title": "Securing Agentic AI with OS-Level Intent-Driven Capabilities",
+      "url": "https://arxiv.org/abs/2612.38895",
+      "published": "2026-12-23T11:40:25Z",
+      "summary": "AI agents are increasingly deployed to perform complex real-world tasks, enabling unprecedented levels of automation and flexibility. However, this emerging paradigm challenges existing system-level security models, which were designed around static and identity-based authorization. Such authorization mechanisms are poorly suited to AI agents, whose resource needs can vary substantially depending on the agent's task and external environment. This mismatch has introduced a new class of security vulnerabilities, including indirect prompt injection and poisoned agent skills, which can lead to unauthorized actions such as data exfiltration and remote code execution. In this vision paper, we argue that securing agentic AI systems requires rethinking authorization at the operating-system boundary. We propose \"intent-driven capabilities\", a new authorization abstraction that dynamically derives task-specific resource bounds from the user's prompt and enforces least-privilege access. This approach provides a natural security foundation for next-generation agentic sandboxes.",
+      "authors": [
+        "Miguel Lourenço",
+        "Matthias Neugschwandtner",
+        "Nuno Santos",
+        "Rodrigo Bruno"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI",
+          "cs.OS"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.38895"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 7,
+    "summary": "A vision paper arguing that AI agents need OS-level authorization that derives task-specific permissions from the user's intent. It proposes 'intent-driven capabilities' to enforce least-privilege access and support agentic sandboxes.",
+    "why": "It directly addresses how to prevent agents from gaining more access than intended through prompt injection or poisoned skills.",
+    "question": "How would intent-driven capabilities handle ambiguous or malicious prompts that request broad access?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.38860",
+      "source": "arxiv",
+      "title": "The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses",
+      "url": "https://arxiv.org/abs/2612.38860",
+      "published": "2026-12-23T11:18:34Z",
+      "summary": "Language-model systems for chemical synthesis planning typically wrap base models inside specialized chemistry harnesses built around search trees, reaction-template libraries, route retrieval databases and custom repair loops. Under the Bitter Lesson, general setups overtake specialized algorithms as models scale, yet it remains open whether this holds in retrosynthesis, a domain with no cheap local execution oracle. We compare Freehand, a minimal coding-agent shell with only Python, RDKit, stock lookup and no chemistry prompt or templates, and Freehand+MLP, which adds one single-step multilayer perceptron reaction predictor, against zero-tool prompting, classical search and two published LLM harnesses, AND-OR Tree Search (AOT*) and template-guided route repair (RetroGraft). We evaluate every planner on URSA-expert-2026, a benchmark of 100 previously unsynthesized drug-like molecules, and on an additional held-out set of 100 clinical candidates and agrochemicals. All planners run in network-isolated environments without evaluator access; routes are scored after planning finishes and cross-checked with two independent forward predictors. On strong models, Freehand beats AOT* by 16 to 29 percentage points on first-route plausibility (Solv-2@1) at fourfold lower estimated API spend, and matches or beats RetroGraft with shorter routes, higher stereochemical fidelity and stronger forward recovery while winning by 16 to 18 points on the additional set ($p < 0.001$). In our runs, AOT* rejected a passing GPT-6.3 Astra route on 10 of 100 targets and returned a failing one. By contrast, when we ran RetroGraft's template verifier on failing Freehand routes, it accepted 89% of them, explaining why RetroGraft stops repair early on flawed drafts. Only local classical search (RetroChimera-Retro*, 26% @1, 45% @10) still matches frontier minimal shells at zero API cost.",
+      "authors": [
+        "Alejandro Flores Sepúlveda",
+        "Jean-Louis Reymond"
+      ],
+      "extra": {
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "q-bio.QM"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.38860"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "The paper compares a minimal coding-agent shell for retrosynthesis against specialized LLM chemistry harnesses and classical search methods. It finds that on strong models, the minimal shell can outperform specialized harnesses on route plausibility and cost.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.38522",
+      "source": "arxiv",
+      "title": "Beyond the Protocol: Understanding and Addressing Issues in Model Context Protocol Application Development",
+      "url": "https://arxiv.org/abs/2612.38522",
+      "published": "2026-12-23T08:00:34Z",
+      "summary": "The Model Context Protocol (MCP) provides a standardized interface for integrating Large Language Model (LLM) applications with external tools and data sources. However, developers using MCP SDKs and development frameworks still encounter challenges related to framework usage, environment configuration, dependency compatibility, and component interactions. To systematically understand these challenges, we analyze 485 developer-reported GitHub issues from four MCP SDK and framework repositories. We construct taxonomies comprising seven symptom categories and ten root cause categories, and investigate their distributions, associations, temporal evolution, discussion activity, and closure characteristics. Our findings show that Functional Failure, Connection Failure, and Build Failure are the most common symptoms, collectively accounting for 87% of the issues, while Framework Usage Deviation, Configuration Error, and Server Implementation Error are the leading root causes, accounting for 57%. Symptoms and root causes exhibit many-to-many relationships, and the proportions of several issue categories change over time. Furthermore, issues often involve multiple rounds of community discussion, and some remain open for extended periods, highlighting the potential value of providing timely fix recommendations. To this end, we propose MCPFix, a documentation-guided strategy that independently analyzes multiple potential root causes and synthesizes fix recommendations using official framework documentation. Experimental results show that MCPFix improves the fix recommendation accuracy of three LLMs by 52.38% - 67.74% relative to directly generating solutions from issue reports. Finally, we derive practical implications for developers, framework maintainers, and researchers based on our empirical findings.",
+      "authors": [
+        "Yujian Liu",
+        "Guancheng Lu",
+        "Jacky Wai Keung",
+        "Xiao Yu",
+        "Xing Hu",
+        "Xin Xia"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.38522"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 3,
+    "summary": "An empirical study of 485 GitHub issues in MCP SDK and framework repositories, categorizing common developer problems and proposing MCPFix, a documentation-guided LLM strategy for generating fix recommendations.",
+    "why": "It touches the MCP ecosystem but focuses on development and debugging issues rather than MCP security threats.",
+    "question": "Do any of the common MCP failure modes, such as server implementation errors or configuration errors, create useful attack surfaces for tool poisoning or over-privileged servers?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.38423",
+      "source": "arxiv",
+      "title": "IndicDetX: A Suite of Detection Benchmarks for Indian-Language Text Pipelines",
+      "url": "https://arxiv.org/abs/2612.38423",
+      "published": "2026-12-23T06:26:42Z",
+      "summary": "Language-model pipelines in India commonly run detectors before and after the model: they redact personal data and secrets, block prompt injection, filter scams and moderate unsafe content. These detectors meet text in a dozen Indian languages, typed in native script, in Latin letters and in mixtures of both, yet public detectors are mostly built and evaluated in English. We release IndicDetX, a suite of 6 detection benchmarks for 12 Indian languages and Indian English: personal data, everyday secrets (OTPs, PINs, passwords), prompt injection, phishing and scams, content safety, and emotion. All six share one design: balanced coverage of 13 languages and three writing styles, realistic channels (SMS, chat, email, call transcripts, prompts, documents), hard negatives (plus contrast pairs in five), code-made values so that nothing real can leak, canaries, and scoring that follows how detectors are deployed. Together they hold 29,535 public items (23,628 test) with scorers, datasheets and DOIs. We evaluate 25 open detectors that claim multilingual or Indic coverage; most of them fail where deployments need them most. A bag of words or keyword rule fit on 780 dev items beats 15 of 22 public tools, and beats the best one on 2 benchmarks. Tools score higher on the languages their model cards list (15 of 18), romanised text is often the hardest style, and at their shipped settings 7 of 18 tools flag more than half of the benign inputs. Prompted language models beat every public tool on four (gpt-5.4-mini) and all six (the open-weight Gemma 4 31B) benchmarks, which shows how much room small detectors have left. On human-written text, emotion-tool scores carry over and phishing tools keep their order (though not their thresholds), but the safety guards' ranking does not hold on real abusive comments.",
+      "authors": [
+        "Sudalai Rajkumar",
+        "Sairaam Varadarajan"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CL",
+          "cs.CR"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.38423"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 3,
+    "summary": "IndicDetX is a suite of multilingual detection benchmarks for Indian-language text pipelines, covering prompt injection, personal data, secrets, phishing, content safety, and emotion. It evaluates 25 open detectors and finds many fail in realistic deployment settings.",
+    "why": "It is adjacent to prompt-injection detection in LLM pipelines, but it is not specifically about MCP, agent tools, or tool-output injection.",
+    "question": "Do these prompt-injection detectors generalize to agent/tool outputs, or only to user-facing text?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.38337",
+      "source": "arxiv",
+      "title": "KDA: Kernel Design Agents",
+      "url": "https://arxiv.org/abs/2612.38337",
+      "published": "2026-12-23T05:03:04Z",
+      "summary": "Tokens write faster kernels, and faster kernels produce more tokens. We envision a recursive improvement loop in which coding agents optimize the GPU kernels powering their own inference. We present Kernel Design Agents (KDA), built around three lessons from production kernel engineering: (1) implementation is cheap, but definition and evaluation are precious: KDA turns real workloads into executable task contracts run through a shared GPU scheduler and an isolated judge; (2) human attention is scarce: Python workflows on Humanize automate both outer serving handoffs and inner optimization loops so engineers focus on key decisions; and (3) expert knowledge remains valuable: concise hardware and profiling skills improve coding agents on complex kernels and transfer across GPU generations. When optimizing 16 serving kernels in parallel on four GB300 GPUs, KDA uses 24.9% fewer output tokens and 76.5% fewer uncached input tokens than directly launched subagents. On five attention tasks without skills, our Ralph Loop workflow raises geometric-mean speedup by 13.9% over native /goal loops. Across five proprietary and open-weight models on four complex attention and MoE tasks, our skills produce the fastest kernel on every task and raise the geometric-mean best per-task speedup by 13.5%. In end-to-end LLM serving on NVIDIA B300 GPUs, KDA speeds up mean time per output token by 1.13-1.42x over SGLang, and also accelerates video generation and scientific computing. Using KDA, our team won 1st place in the Muse Spark Open Kernel Challenge serving track at 4.42x the throughput of SGLang, and placed 1st, 2nd, and 3rd across the three Full-Agent tracks of the MLSys'26 FlashInfer AI Kernel Generation Contest. Across four open-source projects including SGLang and FlashInfer, 53 pull requests written with KDA have been merged upstream. Code, workflows, and skills: https://github.com/NVlabs/kda.",
+      "authors": [
+        "Dongyun Zou",
+        "Yixin Dong",
+        "Junxian Guo",
+        "Song Bian",
+        "Hongyi Jin",
+        "Yahui Cui",
+        "Avery Huang",
+        "Mengmeng Sun",
+        "Alan Wang",
+        "Junlin Liu",
+        "Haozheng Fan",
+        "Zihao Ye",
+        "Junru Shao",
+        "Ruyi Xu",
+        "Xingyang Li",
+        "Sihao Liu",
+        "Xiaoyu Zhang",
+        "Lesheng Jin",
+        "Jiacheng Yang",
+        "Tianqi Chen",
+        "Luis Ceze",
+        "Song Han",
+        "Ligeng Zhu"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.38337"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "KDA is a system for using coding agents to optimize GPU kernels for LLM serving and other workloads. It reports speedups and token savings from agent-driven kernel engineering workflows.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.38306",
+      "source": "arxiv",
+      "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+      "url": "https://arxiv.org/abs/2612.38306",
+      "published": "2026-12-23T04:36:09Z",
+      "summary": "Robot-use agents let an off-the-shelf language-model agent operate a robot through software, with no robot data and no training. A coding agent, however, owes much of its competence to its environment: a repository keeps what it has learned, and tests check a change before it ships. A robot's world offers neither and has no undo, so robot-use agents learn by trial and error on the robot and largely relearn in every task. We argue that the agent should grow its own world model while it acts, and present WorldRUA, which rehearses every program in this model and runs on the robot only the steps that the rehearsal certifies as safe. Growing the model raises three questions. How much to model: only enough to decide the next step, a criterion we call plan sufficiency, which yields a foveated model, coarse everywhere and precise where the next contact depends on it. When to look: only when a step cannot be certified; the model then names what is in doubt, and the agent actively moves a camera to find out. What to keep: the model itself, which is persistent and stays with the scene, so later tasks start from what is already known. On RoboTwin 2.0, WorldRUA succeeds in 90.6% of episodes, against 85.0% for the strongest robot-use agent with the same agent model, and takes 37% less time per episode. The gain holds with a weaker open-weights agent model, with which WorldRUA takes 58% fewer environment steps than the same baseline on LIBERO-PRO. Relative to the stronger model, the weaker one doubles the model calls but adds only a tenth more environment steps: its extra trial and error stays in the world model, off the robot. On a real dual-arm robot, the same system completes 8 of 12 trials across three multi-stage tasks without human intervention, against 5 for the best prior robot-use agent, and scene memory makes later tasks in a familiar scene 1.7x faster.",
+      "authors": [
+        "Guangyang Wu",
+        "Zhibin Qin",
+        "Wenting Luan",
+        "Xiufeng Song",
+        "Wenzhen Li",
+        "Xinchao Wang",
+        "Yongbin Zheng",
+        "Xiaohong Liu"
+      ],
+      "extra": {
+        "categories": [
+          "cs.RO",
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.38306"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "WorldRUA is a robot-use agent system that builds a persistent world model to rehearse actions before executing them on a robot. It reports improved success and efficiency on robot manipulation benchmarks and real dual-arm tasks.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.38059",
+      "source": "arxiv",
+      "title": "AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows",
+      "url": "https://arxiv.org/abs/2612.38059",
+      "published": "2026-12-22T23:39:17Z",
+      "summary": "Containerization constrains where an AI agent executes but does not, by itself, prevent misuse of files, credentials, or network access legitimately available within its environment. Recent reporting on coordinated AI-agent activity involving Hugging Face highlights the need to consider risks arising not only from individual agents, but also from interactions among agents. This paper presents AgentBridged Sandbox, an implemented and evaluated multi-agent architecture designed to limit sensitive-data disclosure across workflows involving external services. The design separates work between a private agent, which can access confidential data but has no external connectivity, and a public agent, which can communicate externally but cannot access that data. External services include the internet, proprietary AI models, Model Context Protocol (MCP) servers, other agents, and external clients. Information passes between agents only through screened, structured templates and controlled communication paths. AgentBridged Sandbox applies kernel-enforced isolation to constrain agent access. It shares the single-agent confinement objective of NVIDIA OpenShell, a concurrent and independently developed system, but addresses a different scope: OpenShell confines individual agents and does not provide AgentBridged Sandbox's multi-agent isolation and controlled inter-agent information flows. AgentBridged Sandbox separates confidential data processing from externally connected tasks and controls information flows among agents and to external services. We describe the architecture and its security boundaries, and report test evaluations of the implementation.",
+      "authors": [
+        "Leo de Castro",
+        "Yue Guo",
+        "Harish Karthikeyan",
+        "Antigoni Polychroniadou",
+        "Sumitra Ganesh"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CR",
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.38059"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 8,
+    "summary": "It proposes and evaluates a multi-agent sandbox that separates a confidential-data agent from an externally connected agent, using kernel-enforced isolation and screened structured communication to limit data disclosure. It contrasts its multi-agent isolation approach with single-agent confinement systems like NVIDIA OpenShell.",
+    "why": "It is a concrete sandboxing and runtime-policy design for preventing agents from leaking sensitive data or overreaching in multi-agent workflows.",
+    "question": "How does the screened template channel handle prompt injection or malicious tool/MCP output without breaking useful agent workflows?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.38027",
+      "source": "arxiv",
+      "title": "RushHour: A Recovery Framework and Correctness Benchmark for LLM-Based Repair of HPC Workflows",
+      "url": "https://arxiv.org/abs/2612.38027",
+      "published": "2026-12-22T22:59:46Z",
+      "summary": "Coding agents can autonomously diagnose, repair, and relaunch failed scientific workflows. However, a workflow that completes successfully after a repair may not be correct; it may no longer perform the intended experiment, execute within its resource allocation, or comply with site and user policies. Furthermore, some failures cannot be repaired autonomously and require human intervention; in this case, the correct response is to stop rather than to unsuccessfully attempt repairs. We introduce Workflow Failure Bench (WFB), a benchmark for evaluating the correctness of autonomous workflow repair, and RushHour, an LLM-agnostic framework for repairing workflows within existing HPC allocations. WFB comprises 101 reproducible failures across Dask, Parsl, and Ray workflows, including 62 derived from public user reports. RushHour uses large language models (LLMs) to diagnose failures and propose repairs, checks the proposal against site and user policies, and validates the resulting execution against the intended experiment. We evaluate three RushHour variants and two coding agent baselines using three open-weight LLMs. Across deployments, agents correctly repair 85 to 97% of runs involving repairable failures but correctly stop in only 49 to 94% of runs requiring human intervention. RushHour's shell-free agent achieves repair rates comparable to those of agents with shell access while correctly identifying more failures that require human intervention overall. It also reduces median recovery time by up to 55%, LLM costs by up to 58%, and token consumption by up to 86%. Our results suggest that autonomous workflow recovery can benefit from restricting agent capabilities while providing explicit failure context and enforcing recovery policies.",
+      "authors": [
+        "Haochen Pan",
+        "Ryan Chard",
+        "Song Young Oh",
+        "Suman Raj",
+        "Hai Duc Nguyen",
+        "Kyle Chard",
+        "Ian Foster"
+      ],
+      "extra": {
+        "categories": [
+          "cs.DC",
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.38027"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 3,
+    "summary": "A benchmark and LLM framework for autonomously repairing failed HPC workflows, checking repairs against policies and intended experiments. It compares agents with and without shell access and finds shell-free agents can repair well while better knowing when to stop.",
+    "why": "It touches agent-escalation by studying coding-agent capabilities, shell access, and runtime policy enforcement, though its focus is workflow repair correctness rather than security.",
+    "question": "What does the shell-free agent's better stopping behavior imply about limiting tool access as a defense against unsafe or over-privileged agent actions?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.37946",
+      "source": "arxiv",
+      "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+      "url": "https://arxiv.org/abs/2612.37946",
+      "published": "2026-12-22T21:24:51Z",
+      "summary": "In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as prompt infection. By exploiting inter-agent trust, prompt infection can lead to data exfiltration and unauthorized actions. So far, architecture-level defenses, such as FIDES and CaMeL, are limited to enforcing information-flow control (IFC) within one agent. We show that such single-agent IFC breaks down in multi-agent systems. FIDES blocks an attack within a single agent, but the same attack succeeds across two agents because the data loses its untrusted label as it passes between them. Treating all inter-agent messages as untrusted, in contrast, blocks the attack at the expense of severely limiting legitimate agent collaboration. We resolve this dilemma with MASIF, which extends IFC from single-agent to multi-agent settings through (i) a global variable store that lets agents exchange untrusted content as opaque references, (ii) global taint tracking with attribute-based access control, and (iii) trust-differentiated communication, where trusted agents forward references and untrusted agents interact only through a schema-enforcing boundary. Together, these mechanisms prevent free-form attacker-controlled text from reaching the privileged context of any trusted agent, independent of the model. To evaluate defenses against prompt infection, we introduce Massette. This new benchmark transforms AgentDojo to support multi-agent settings with three suites, including a clinical decision-support suite and injection tasks that propagate across up to four agent boundaries. Across three open-weight models, MASIF reduces the attack-success rate to at most 0.6%, and to zero with an additional per-tool argument rule.",
+      "authors": [
+        "Marlena Flüh",
+        "Tolga Erdönmez",
+        "Johannes Lohmöller",
+        "Soo-Yon Kim",
+        "Sandra Geisler",
+        "Daniel Truhn",
+        "Klaus Wehrle",
+        "Jan Pennekamp"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CR",
+          "cs.AI",
+          "cs.MA"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.37946"
+      }
+    },
+    "relevant": true,
+    "thread": "ai-worms",
+    "score": 9,
+    "summary": "Proposes MASIF, a multi-agent information-flow control defense that tracks untrusted content across agents to stop prompt-infection payloads from reaching privileged contexts. Introduces Massette, a multi-agent benchmark extending AgentDojo to test prompt infection across up to four agent boundaries.",
+    "why": "Directly addresses self-propagating prompt infections across LLM agents and provides both a defense and a benchmark for stopping them.",
+    "question": "How much legitimate multi-agent collaboration is lost when inter-agent messages are treated as untrusted, and does MASIF preserve useful workflows in practice?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.37895",
+      "source": "arxiv",
+      "title": "Efficient Assertion Judgment Needs More than a Good Detector: A Measurement Audit of Budget-Constrained Agentic Verification",
+      "url": "https://arxiv.org/abs/2612.37895",
+      "published": "2026-12-22T20:28:46Z",
+      "summary": "Verifying LLM-agent claims against fixed evidence typically pairs a sentence selector with a stronger verifier. We ask when a higher selection score actually lowers total verification loss. Across four complementary audits, we show that the answer depends on target labels, selection budgets, execution interface, and prefix caching. Switching the target label reverses selector rankings on identical scores. On the 4,745-sentence prose subset of 426 coding-agent reports, global selection favors mmBERT by 16 known errors; our allocation, ranking, and coverage (ARC) decomposition attributes 32.72 true positives to annotation coverage, offset by 16.72 from lower conditional precision. Under per-report budgets ($k=3$), none of 15 evidence-free selectors beats a length baseline, while only evidence-aware MiniCheck consistently does so on 343 fully annotated sources. On 343 sources, MiniCheck selected 19 more errors than length under the same top-three budget, but the verifier detected only eight more; at the default penalties, verifying all sentences in a batch yielded lower loss than either shortlist. Uncached single-sentence verification catches more errors than batching at 5.2 times the compute, while cached routing depends on realized prefix reuse. Local probes show strong reuse for pure-attention models, but hybrid Qwen3.5-4B recomputes 516--517 tokens on 71/72 follow-up calls on llama.cpp. We provide a cache-aware cost model and a five-item audit checklist.",
+      "authors": [
+        "Mujing Li"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.37895"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A measurement audit of budget-constrained verification for LLM-agent claims, focusing on sentence selection, verifier choice, and prefix-caching effects on coding-agent reports.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51028795",
+      "source": "hn",
+      "title": "Anthropic's \"shadow company\" of AI agents",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "published": "2026-12-23T20:58:30Z",
+      "summary": "",
+      "authors": [
+        "yigalirani"
+      ],
+      "extra": {
+        "points": 98,
+        "comments": 90,
+        "discussion": "https://news.ycombinator.com/item?id=51028795"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A Hacker News story about an article claiming Anthropic has a 'shadow company' of AI agents and what that suggests about the future of work.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51028412",
+      "source": "hn",
+      "title": "Tell HN: You can't use Claude to improve your SaaS security",
+      "url": "https://news.ycombinator.com/item?id=51028412",
+      "published": "2026-12-23T20:23:53Z",
+      "summary": "",
+      "authors": [
+        "I_am_tiberius"
+      ],
+      "extra": {
+        "points": 55,
+        "comments": 11,
+        "discussion": "https://news.ycombinator.com/item?id=51028412"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A Hacker News post claims that Claude cannot be used to improve SaaS security.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51028081",
+      "source": "hn",
+      "title": "Ask HN: How are you staying sane with Agentic coding?",
+      "url": "https://news.ycombinator.com/item?id=51028081",
+      "published": "2026-12-23T19:56:05Z",
+      "summary": "",
+      "authors": [
+        "krishmakochhar"
+      ],
+      "extra": {
+        "points": 38,
+        "comments": 34,
+        "discussion": "https://news.ycombinator.com/item?id=51028081"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 3,
+    "summary": "An HN discussion asking how people manage the mental load and workflow of using agentic coding tools.",
+    "why": "It may surface practical oversight habits for coding agents, but the title does not indicate privilege escalation or security.",
+    "question": "Are commenters discussing permission boundaries, review workflows, or sandboxing for coding agents?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51028021",
+      "source": "hn",
+      "title": "Frontier AI labs must follow the norms of science",
+      "url": "https://www.nature.com/articles/d41586-026-03980-6",
+      "published": "2026-12-23T19:52:44Z",
+      "summary": "",
+      "authors": [
+        "geox"
+      ],
+      "extra": {
+        "points": 9,
+        "comments": 2,
+        "discussion": "https://news.ycombinator.com/item?id=51028021"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 1,
+    "summary": "A Nature article arguing that frontier AI labs should follow the norms of science.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51025494",
+      "source": "hn",
+      "title": "McKinsey curbs 'mindless' AI spending by consultants as costs soar",
+      "url": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b",
+      "published": "2026-12-23T16:45:02Z",
+      "summary": "",
+      "authors": [
+        "joebuckwilliams"
+      ],
+      "extra": {
+        "points": 7,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=51025494"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "McKinsey is curbing consultants' AI spending as costs rise. The story is about internal AI budget controls rather than AI security.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51027608",
+      "source": "hn",
+      "title": "Why I don't use AI in research",
+      "url": "https://gravityandlevity.wordpress.com/2026/12/23/why-i-dont-use-ai-in-research/",
+      "published": "2026-12-23T19:18:38Z",
+      "summary": "",
+      "authors": [
+        "thunderbong"
+      ],
+      "extra": {
+        "points": 7,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=51027608"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A blog post titled 'Why I don't use AI in research' from a personal blog.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51031349",
+      "source": "hn",
+      "title": "Popular programming languages with MySQL: CPU cost and shifting rankings",
+      "url": "https://www.percona.com/blog/popular-programming-languages-with-mysql-cpu-cost-and-shifting-rankings/",
+      "published": "2026-12-24T00:46:23Z",
+      "summary": "",
+      "authors": [
+        "metaultra83"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=51031349"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "It appears to be a comparison of CPU costs for popular programming languages when used with MySQL, including how their rankings shift.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51034656",
+      "source": "hn",
+      "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+      "url": "https://wikimile.com/",
+      "published": "2026-12-24T07:51:17Z",
+      "summary": "",
+      "authors": [
+        "eric_khun"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 2,
+        "discussion": "https://news.ycombinator.com/item?id=51034656"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Show HN post for Wikimile, described in the title as Pokémon Go for Wikipedia.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51028569",
+      "source": "hn",
+      "title": "Arlen-1: the best less-restricted model for long-horizon work",
+      "url": "https://abliteration.ai/blog/introducing-arlen-1",
+      "published": "2026-12-23T20:36:41Z",
+      "summary": "",
+      "authors": [
+        "Mudb0y"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=51028569"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 1,
+    "summary": "A blog post introducing Arlen-1, described as a less-restricted model for long-horizon work.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51026150",
+      "source": "hn",
+      "title": "Ask HN: Is the software you encounter in the world getting faster?",
+      "url": "https://news.ycombinator.com/item?id=51026150",
+      "published": "2026-12-23T17:32:57Z",
+      "summary": "",
+      "authors": [
+        "cmrx64"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 3,
+        "discussion": "https://news.ycombinator.com/item?id=51026150"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News discussion asking whether the software people encounter in the world is getting faster. The available text does not indicate a security or AI-specific focus.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  }
+]
