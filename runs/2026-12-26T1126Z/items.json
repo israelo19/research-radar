@@ -1,0 +1,602 @@
+[
+  {
+    "item": {
+      "id": "hn:51053272",
+      "source": "hn",
+      "title": "I Built a Ruby Compiler",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "published": "2026-12-25T20:05:39Z",
+      "summary": "",
+      "authors": [
+        "azhenley"
+      ],
+      "extra": {
+        "points": 158,
+        "comments": 94,
+        "discussion": "https://news.ycombinator.com/item?id=51053272"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News post about someone building a Ruby compiler. It is part 2 of a project write-up.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51050198",
+      "source": "hn",
+      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "published": "2026-12-25T14:59:14Z",
+      "summary": "",
+      "authors": [
+        "st_goliath"
+      ],
+      "extra": {
+        "points": 74,
+        "comments": 14,
+        "discussion": "https://news.ycombinator.com/item?id=51050198"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A blog post titled 'The Grug Brained AI-Developer: An LLM Appendix (2025)' hosted on remote-mcp.com. The provided text does not state its content beyond the title and URL.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51051727",
+      "source": "hn",
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "published": "2026-12-25T17:35:19Z",
+      "summary": "",
+      "authors": [
+        "saikatsg"
+      ],
+      "extra": {
+        "points": 71,
+        "comments": 6,
+        "discussion": "https://news.ycombinator.com/item?id=51051727"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 3,
+    "summary": "A Google developer blog post describing how Google built a data-center supply-chain AI platform using ADK and MCP.",
+    "why": "It is about MCP in an agent platform, but the title does not indicate security issues.",
+    "question": "Does the post describe tool permissions, trust boundaries, or failure modes for MCP tools?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51051388",
+      "source": "hn",
+      "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+      "url": "https://microsprite.com/",
+      "published": "2026-12-25T17:03:56Z",
+      "summary": "",
+      "authors": [
+        "mighil"
+      ],
+      "extra": {
+        "points": 49,
+        "comments": 13,
+        "discussion": "https://news.ycombinator.com/item?id=51051388"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 1,
+    "summary": "A Show HN post for Microsprite, a pixel art editor with Godot/Phaser export and MCP support.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51049676",
+      "source": "hn",
+      "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+      "url": "https://github.com/cl3m/swift-native",
+      "published": "2026-12-25T14:02:29Z",
+      "summary": "",
+      "authors": [
+        "cl3m"
+      ],
+      "extra": {
+        "points": 42,
+        "comments": 13,
+        "discussion": "https://news.ycombinator.com/item?id=51049676"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Show HN post for a tool that builds iOS and Android apps in Swift with hot reload. The available title and link do not indicate a security or AI-agent focus.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51052341",
+      "source": "hn",
+      "title": "Pope Leo's Christmas message: 'Wake-up call' needed on AI",
+      "url": "https://www.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
+      "published": "2026-12-25T18:29:40Z",
+      "summary": "",
+      "authors": [
+        "vrganj"
+      ],
+      "extra": {
+        "points": 37,
+        "comments": 32,
+        "discussion": "https://news.ycombinator.com/item?id=51052341"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A CNN article reports that Pope Leo's Christmas message called for a 'wake-up call' on AI.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51056597",
+      "source": "hn",
+      "title": "Iran vows to destroy US AI infrastructure if war resumes",
+      "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+      "published": "2026-12-26T02:32:50Z",
+      "summary": "",
+      "authors": [
+        "handfuloflight"
+      ],
+      "extra": {
+        "points": 35,
+        "comments": 34,
+        "discussion": "https://news.ycombinator.com/item?id=51056597"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News story reports that Iran has threatened to destroy US AI infrastructure if war resumes.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51049713",
+      "source": "hn",
+      "title": "Ask HN: What's up with all the AI hate?",
+      "url": "https://news.ycombinator.com/item?id=51049713",
+      "published": "2026-12-25T14:06:50Z",
+      "summary": "",
+      "authors": [
+        "stagas"
+      ],
+      "extra": {
+        "points": 24,
+        "comments": 38,
+        "discussion": "https://news.ycombinator.com/item?id=51049713"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News discussion asking why there is so much anti-AI sentiment.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51053076",
+      "source": "hn",
+      "title": "Building a Private AI Homelab",
+      "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
+      "published": "2026-12-25T19:46:29Z",
+      "summary": "",
+      "authors": [
+        "shaunatfe"
+      ],
+      "extra": {
+        "points": 12,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=51053076"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A blog post about building a private AI homelab.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51055389",
+      "source": "hn",
+      "title": "Ask HN: What 75 hard approved books do you recommend for 2027?",
+      "url": "https://news.ycombinator.com/item?id=51055389",
+      "published": "2026-12-26T00:02:26Z",
+      "summary": "",
+      "authors": [
+        "onaclov2000"
+      ],
+      "extra": {
+        "points": 11,
+        "comments": 16,
+        "discussion": "https://news.ycombinator.com/item?id=51055389"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News discussion asking for book recommendations that are approved for the 75 Hard self-improvement challenge in 2027.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51052163",
+      "source": "hn",
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "url": "https://news.ycombinator.com/item?id=51052163",
+      "published": "2026-12-25T18:11:04Z",
+      "summary": "",
+      "authors": [
+        "babytech"
+      ],
+      "extra": {
+        "points": 11,
+        "comments": 4,
+        "discussion": "https://news.ycombinator.com/item?id=51052163"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A Hacker News story titled 'AI is accelerating cyberattacks. The playbook looks familiar,' with no abstract or body available.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51050653",
+      "source": "hn",
+      "title": "Mammals Retain Molecular 'Map' Linked to Limb Regeneration",
+      "url": "https://www.sci.news/biology/mammalian-molecular-limb-regeneration-map-15272.html",
+      "published": "2026-12-25T15:48:19Z",
+      "summary": "",
+      "authors": [
+        "docmechanic"
+      ],
+      "extra": {
+        "points": 10,
+        "comments": 6,
+        "discussion": "https://news.ycombinator.com/item?id=51050653"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A biology news story about mammals retaining a molecular map linked to limb regeneration. It is not about AI security, agents, MCP, or evaluation awareness.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51054102",
+      "source": "hn",
+      "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
+      "url": "https://apps.apple.com/at/app/atlas-library/id6849308820",
+      "published": "2026-12-25T21:23:34Z",
+      "summary": "",
+      "authors": [
+        "tosh"
+      ],
+      "extra": {
+        "points": 8,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=51054102"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "Atlas is an app that provides on-device Wikipedia and on-device AI.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51048980",
+      "source": "hn",
+      "title": "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support",
+      "url": "https://github.com/kalaksi/lightkeeper/",
+      "published": "2026-12-25T12:50:20Z",
+      "summary": "",
+      "authors": [
+        "kalaksi"
+      ],
+      "extra": {
+        "points": 7,
+        "comments": 4,
+        "discussion": "https://news.ycombinator.com/item?id=51048980"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 3,
+    "summary": "Lightkeeper is a server monitoring and management tool that includes MCP support.",
+    "why": "It is an MCP-enabled server management tool, so it may expose privileged operations to agents.",
+    "question": "What permissions does its MCP server expose, and are they least-privilege?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51055475",
+      "source": "hn",
+      "title": "AMD Zen 1-4 CPUs to get performance boost after 67 lines of Linux code deleted",
+      "url": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
+      "published": "2026-12-26T00:11:41Z",
+      "summary": "",
+      "authors": [
+        "nreece"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=51055475"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "The story reports that AMD Zen 1-4 CPUs may get a performance boost after 67 lines of Linux code are deleted. It says certain memory operations could be up to 8% faster without adding new code.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51055336",
+      "source": "hn",
+      "title": "The TCP RCE: The Remote Write Missing from the Patch Notes",
+      "url": "https://v4bel.github.io/linux/2026/12/24/the-tcp-rce.html",
+      "published": "2026-12-25T23:56:38Z",
+      "summary": "",
+      "authors": [
+        "theahura"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=51055336"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 1,
+    "summary": "A post about a TCP remote code execution vulnerability, framed as a remote write issue that was missing from patch notes.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51053800",
+      "source": "hn",
+      "title": "Closest ever to Earth black hole discovered",
+      "url": "https://www.livescience.com/space/black-holes/closest-black-hole-to-earth-uncovered-in-record-breaking-map-of-milky-way-stars-space-photo-of-the-week",
+      "published": "2026-12-25T20:54:11Z",
+      "summary": "",
+      "authors": [
+        "bookofjoe"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=51053800"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News story about a newly discovered black hole described as the closest ever to Earth. It is based on a record-breaking map of Milky Way stars.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51050610",
+      "source": "hn",
+      "title": "Ask HN: Are you giving agents access to Mac keychain",
+      "url": "https://news.ycombinator.com/item?id=51050610",
+      "published": "2026-12-25T15:44:18Z",
+      "summary": "",
+      "authors": [
+        "motoboi"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 3,
+        "discussion": "https://news.ycombinator.com/item?id=51050610"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 6,
+    "summary": "An HN discussion asking whether people are giving AI agents access to the macOS Keychain.",
+    "why": "It concerns how much sensitive credential access agents are granted, a core agent privilege-escalation concern.",
+    "question": "What controls or least-privilege patterns are people using before allowing agents to read keychain items?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51057430",
+      "source": "hn",
+      "title": "Show HN: Scuro – A lightweight, security-focused MicroVM engine for Linux",
+      "url": "https://github.com/frizzoot/Scuro",
+      "published": "2026-12-26T04:32:09Z",
+      "summary": "",
+      "authors": [
+        "frizzx"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=51057430"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 3,
+    "summary": "Scuro is described as a lightweight, security-focused MicroVM engine for Linux.",
+    "why": "It could be relevant as a sandboxing or runtime isolation option for containing coding or computer-use agents.",
+    "question": "Does it provide strong isolation and policy controls suitable for untrusted agent workloads?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51051669",
+      "source": "hn",
+      "title": "McKinsey curbs 'mindless' AI spending by consultants as costs soar",
+      "url": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b",
+      "published": "2026-12-25T17:30:31Z",
+      "summary": "",
+      "authors": [
+        "Michelangelo11"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=51051669"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A report says McKinsey is restricting consultants' AI spending as costs increase.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51057625",
+      "source": "hn",
+      "title": "OpenPOL: An open project to build an AI that belongs to everyone",
+      "url": "https://github.com/openpol-world/openpol",
+      "published": "2026-12-26T05:06:00Z",
+      "summary": "",
+      "authors": [
+        "lume-opeonpol"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=51057625"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "OpenPOL is described as an open project to build an AI that belongs to everyone.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51057259",
+      "source": "hn",
+      "title": "Ask HN: Non-AI YouTube creators focused on engineering, science, history, etc.",
+      "url": "https://news.ycombinator.com/item?id=51057259",
+      "published": "2026-12-26T04:04:27Z",
+      "summary": "",
+      "authors": [
+        "rumham"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=51057259"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News discussion asking for non-AI YouTube creators focused on engineering, science, history, and similar topics.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51052260",
+      "source": "hn",
+      "title": "Ask HN: How much do you review AI code?",
+      "url": "https://news.ycombinator.com/item?id=51052260",
+      "published": "2026-12-25T18:22:08Z",
+      "summary": "",
+      "authors": [
+        "LecroJS"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 6,
+        "discussion": "https://news.ycombinator.com/item?id=51052260"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 3,
+    "summary": "An HN discussion asking how much people review code generated by AI.",
+    "why": "It touches coding-agent safety by asking how much human review is applied to AI-generated code, which can reveal practices around trusting agent output.",
+    "question": "What review practices or automated checks do people use to catch unsafe or over-privileged AI-generated code?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51050377",
+      "source": "hn",
+      "title": "The secret AI language that has safety experts raising the alarm",
+      "url": "https://www.cbc.ca/news/world/neuralese-ai-safety-doom-9.7472280",
+      "published": "2026-12-25T15:18:11Z",
+      "summary": "",
+      "authors": [
+        "hackthemack"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=51050377"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A CBC article reports that a secret AI language is causing safety experts to raise alarms.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  }
+]
