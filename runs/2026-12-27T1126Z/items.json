@@ -1,0 +1,302 @@
+[
+  {
+    "item": {
+      "id": "hn:51072023",
+      "source": "hn",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "published": "2026-12-27T09:16:39Z",
+      "summary": "",
+      "authors": [
+        "DeepLogin"
+      ],
+      "extra": {
+        "points": 109,
+        "comments": 56,
+        "discussion": "https://news.ycombinator.com/item?id=51072023"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "The story is about a Japanese word of the year, 'gyurareru,' described as a term for losing your job to AI.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51060935",
+      "source": "hn",
+      "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
+      "url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
+      "published": "2026-12-26T13:43:39Z",
+      "summary": "",
+      "authors": [
+        "hdjY28"
+      ],
+      "extra": {
+        "points": 88,
+        "comments": 63,
+        "discussion": "https://news.ycombinator.com/item?id=51060935"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News story reports that StarCraft 2 disabled map publishing after a WannaCry-related malware issue.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51069669",
+      "source": "hn",
+      "title": "Ask HN: How Would AI Smell?",
+      "url": "https://news.ycombinator.com/item?id=51069669",
+      "published": "2026-12-27T02:48:26Z",
+      "summary": "",
+      "authors": [
+        "alexgyurov"
+      ],
+      "extra": {
+        "points": 65,
+        "comments": 74,
+        "discussion": "https://news.ycombinator.com/item?id=51069669"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News discussion asking how artificial intelligence would smell. It appears to be a speculative or humorous question rather than a technical security topic.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51067585",
+      "source": "hn",
+      "title": "Ask HN: Is your 3D printer worth the time and money?",
+      "url": "https://news.ycombinator.com/item?id=51067585",
+      "published": "2026-12-26T22:31:45Z",
+      "summary": "",
+      "authors": [
+        "sreekanth67"
+      ],
+      "extra": {
+        "points": 52,
+        "comments": 92,
+        "discussion": "https://news.ycombinator.com/item?id=51067585"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News discussion asking whether 3D printers are worth the time and money.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51067587",
+      "source": "hn",
+      "title": "Ask HN: What skills do you want to develop or improve in 2027?",
+      "url": "https://news.ycombinator.com/item?id=51067587",
+      "published": "2026-12-26T22:31:58Z",
+      "summary": "",
+      "authors": [
+        "meridion"
+      ],
+      "extra": {
+        "points": 46,
+        "comments": 64,
+        "discussion": "https://news.ycombinator.com/item?id=51067587"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "It is a Hacker News discussion asking what skills people want to develop or improve in 2027. The available title does not indicate a connection to AI security topics.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51066020",
+      "source": "hn",
+      "title": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
+      "url": "https://github.com/MuhammadSadiyev/zllm",
+      "published": "2026-12-26T20:11:08Z",
+      "summary": "",
+      "authors": [
+        "xabarquti"
+      ],
+      "extra": {
+        "points": 25,
+        "comments": 2,
+        "discussion": "https://news.ycombinator.com/item?id=51066020"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A GitHub project for CPU, GPU, and NVMe acceleration primitives for local LLMs.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51062685",
+      "source": "hn",
+      "title": "Ask HN: Is the \"Lean Startup\" Approach Dead in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51062685",
+      "published": "2026-12-26T16:07:58Z",
+      "summary": "",
+      "authors": [
+        "karakoram"
+      ],
+      "extra": {
+        "points": 22,
+        "comments": 14,
+        "discussion": "https://news.ycombinator.com/item?id=51062685"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News discussion asking whether the Lean Startup approach is dead in 2026.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51069464",
+      "source": "hn",
+      "title": "Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base",
+      "url": "https://github.com/Pinchloaf/compute-on-demand-mainnet",
+      "published": "2026-12-27T02:19:58Z",
+      "summary": "",
+      "authors": [
+        "computeondemand"
+      ],
+      "extra": {
+        "points": 10,
+        "comments": 9,
+        "discussion": "https://news.ycombinator.com/item?id=51069464"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 5,
+    "summary": "A GitHub project for a peer-to-peer GPU compute marketplace that also exposes an MCP server on the Base blockchain.",
+    "why": "It is an MCP server that agents could call to purchase or access compute, making it a potential over-privileged or malicious tool in the agent supply chain.",
+    "question": "What permissions does the MCP server request, and could an agent be tricked into spending funds or leaking credentials?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51061624",
+      "source": "hn",
+      "title": "Show HN: Lodge – Open-source alternative to Palantir Foundry",
+      "url": "https://github.com/lodge-data/lodge",
+      "published": "2026-12-26T14:48:23Z",
+      "summary": "",
+      "authors": [
+        "047mark"
+      ],
+      "extra": {
+        "points": 7,
+        "comments": 2,
+        "discussion": "https://news.ycombinator.com/item?id=51061624"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "Lodge is presented as an open-source alternative to Palantir Foundry.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51062844",
+      "source": "hn",
+      "title": "Show HN: SNMP Browser for Windows with a built-in MCP server",
+      "url": "https://apps.microsoft.com/detail/9nhbn8pj63ff?hl=en-US&gl=US",
+      "published": "2026-12-26T16:17:07Z",
+      "summary": "",
+      "authors": [
+        "jasfil8"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=51062844"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 3,
+    "summary": "A Windows SNMP browser application that includes a built-in MCP server. It likely exposes SNMP browsing functionality to AI agents through MCP.",
+    "why": "It is an MCP server/tool that could be relevant to how agent tools expose network data and permissions.",
+    "question": "What permissions or network access does the MCP server expose to an agent, and how are those actions constrained?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51062643",
+      "source": "hn",
+      "title": "Tell HN: Why is this running? witr turns 1",
+      "url": "https://news.ycombinator.com/item?id=51062643",
+      "published": "2026-12-26T16:05:16Z",
+      "summary": "",
+      "authors": [
+        "pranshuparmar"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=51062643"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News Tell HN post titled 'Why is this running? witr turns 1', with no further details available.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51063464",
+      "source": "hn",
+      "title": "Dario Amodei is taking advice from his pet horse",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/15/worried-about-ai-dont-be-dario-amodei-is-taking-advice-from-his-pet-horse",
+      "published": "2026-12-26T16:57:34Z",
+      "summary": "",
+      "authors": [
+        "agnosticmantis"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=51063464"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Guardian opinion piece titled 'Dario Amodei is taking advice from his pet horse' appears to be a commentary about AI worries and Dario Amodei.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  }
+]
