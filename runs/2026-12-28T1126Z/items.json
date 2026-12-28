@@ -1,0 +1,277 @@
+[
+  {
+    "item": {
+      "id": "hn:51083345",
+      "source": "hn",
+      "title": "I'm Exhausted",
+      "url": "https://news.ycombinator.com/item?id=51083345",
+      "published": "2026-12-28T07:38:47Z",
+      "summary": "",
+      "authors": [
+        "eayurt"
+      ],
+      "extra": {
+        "points": 685,
+        "comments": 293,
+        "discussion": "https://news.ycombinator.com/item?id=51083345"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News story titled 'I'm Exhausted'. No further details are available from the title and link.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51073598",
+      "source": "hn",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "published": "2026-12-27T13:29:24Z",
+      "summary": "",
+      "authors": [
+        "acossta"
+      ],
+      "extra": {
+        "points": 410,
+        "comments": 321,
+        "discussion": "https://news.ycombinator.com/item?id=51073598"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "It reports that Nvidia's AI chips now account for 6–9% of global EUV lithography capacity, up from 1% in 2023.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51073734",
+      "source": "hn",
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "url": "https://tinyapps.org/",
+      "published": "2026-12-27T13:45:12Z",
+      "summary": "",
+      "authors": [
+        "_mpn_"
+      ],
+      "extra": {
+        "points": 394,
+        "comments": 81,
+        "discussion": "https://news.ycombinator.com/item?id=51073734"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A catalog of small software applications under 1.44MB for Windows and Mac.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51079811",
+      "source": "hn",
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "url": "https://echo.ls/smb1-ace/",
+      "published": "2026-12-28T00:21:13Z",
+      "summary": "",
+      "authors": [
+        "maplet"
+      ],
+      "extra": {
+        "points": 89,
+        "comments": 28,
+        "discussion": "https://news.ycombinator.com/item?id=51079811"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News post about running neural networks inside Super Mario Bros. using arbitrary code execution.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51076992",
+      "source": "hn",
+      "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+      "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+      "published": "2026-12-27T19:02:55Z",
+      "summary": "",
+      "authors": [
+        "todsacerdoti"
+      ],
+      "extra": {
+        "points": 85,
+        "comments": 18,
+        "discussion": "https://news.ycombinator.com/item?id=51076992"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News story about patents related to MPEG-1, MPEG-2, and MPEG-4 Visual multimedia standards.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51081274",
+      "source": "hn",
+      "title": "Show HN: Multiplayer ADE for Teams Alignment",
+      "url": "https://chord.xerus.ai",
+      "published": "2026-12-28T03:23:34Z",
+      "summary": "",
+      "authors": [
+        "raghav0610"
+      ],
+      "extra": {
+        "points": 13,
+        "comments": 3,
+        "discussion": "https://news.ycombinator.com/item?id=51081274"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Show HN post for a multiplayer ADE aimed at team alignment. The title does not indicate a security or AI-agent focus.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51078409",
+      "source": "hn",
+      "title": "Fed up of the anti-AI witch hunt",
+      "url": "https://whynothugo.nl/journal/2026/12/26/fed-up-of-the-anti-ai-witch-hunt/",
+      "published": "2026-12-27T21:30:27Z",
+      "summary": "",
+      "authors": [
+        "worik"
+      ],
+      "extra": {
+        "points": 10,
+        "comments": 6,
+        "discussion": "https://news.ycombinator.com/item?id=51078409"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A blog post expressing frustration with what the author calls an anti-AI witch hunt.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51085152",
+      "source": "hn",
+      "title": "Exploring CPU Caches",
+      "url": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
+      "published": "2026-12-28T10:30:31Z",
+      "summary": "",
+      "authors": [
+        "dalvrosa"
+      ],
+      "extra": {
+        "points": 7,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=51085152"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A post about exploring CPU caches. It appears to be a computer architecture or systems topic rather than an AI security topic.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51077868",
+      "source": "hn",
+      "title": "AI agents struggle to adapt in conversation",
+      "url": "https://www.mpg.de/27161166/ai-agents-struggle-to-adapt-to-their-communication-partner-in-a-conversation",
+      "published": "2026-12-27T20:28:47Z",
+      "summary": "",
+      "authors": [
+        "DeepLogin"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=51077868"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 1,
+    "summary": "The title says AI agents struggle to adapt to their communication partner in a conversation. It appears to be about conversational adaptability rather than security.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51081884",
+      "source": "hn",
+      "title": "Trump will not sign China AI chip bill but will let it become law",
+      "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+      "published": "2026-12-28T04:31:51Z",
+      "summary": "",
+      "authors": [
+        "mgh2"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=51081884"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 1,
+    "summary": "The title says Trump will not sign a China AI chip export-control bill but will let it become law without his signature.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51078968",
+      "source": "hn",
+      "title": "Ask HN: How do I get a project noticed in the AI slop era?",
+      "url": "https://news.ycombinator.com/item?id=51078968",
+      "published": "2026-12-27T22:34:43Z",
+      "summary": "",
+      "authors": [
+        "pebblestone"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 8,
+        "discussion": "https://news.ycombinator.com/item?id=51078968"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News question asking how to get a project noticed in the AI slop era.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  }
+]
