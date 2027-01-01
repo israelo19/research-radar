@@ -1,0 +1,566 @@
+[
+  {
+    "item": {
+      "id": "arxiv:2612.50907",
+      "source": "arxiv",
+      "title": "SWE-Steer: Evaluating Agent Correction from Error-State Software Engineering Sessions",
+      "url": "https://arxiv.org/abs/2612.50907",
+      "published": "2026-12-31T17:04:37Z",
+      "summary": "Coding agents rarely operate from a clean slate in practice: when a long-horizon attempt fails, it leaves behind partial edits, broken builds, and a lengthy trace built on flawed assumptions. Yet existing software engineering benchmarks evaluate agents almost exclusively from clean initial environments, leaving recovery from real deviated states unmeasured. We propose SWE-Steer, a benchmark of 164 tasks derived from 82 authentic solving failures of GPT-6.1 Sol across four long-horizon benchmarks (E2E-SWE, SWEeper-Bench, SWE-Refactor-Bench, and DeepSWE). Each failure pairs unguided correction (autonomous fault diagnosis from the deviated workspace and prior session) against feedback-guided correction (adding concise observed behavioral discrepancies) on the exact same post-failure state. Across 13 frontier models and six agent harnesses totaling 13,940 rollouts (with 1.49M tool calls profiled under Claude Code), unguided correction proves sharply difficult (4.9%--38.8% under Claude Code), with same-family GPT-6.1 Sol recovering only 9.5% of its own failures. Gemini 4 Neon leads overall Pass@1 (52.3%) and Pass@4 (55.5%), while DeepSeek V4.1-Flash surges from 38.0% Pass@1 to 51.8% Pass@4. Observed feedback lifts every model by +27.4 to +43.8 percentage points (to 44.5%--66.2%) with regression as low as 1.8%, while cutting median token consumption by up to 57%. Cross-harness sweeps preserve top-tier model rankings while exposing order-of-magnitude differences in compute and inference cost across scaffolds.",
+      "authors": [
+        "Fang Niu",
+        "Leqi Zheng",
+        "Siyu Lin",
+        "Yichen Gong",
+        "Gan Luo",
+        "Xiaomeng Hu",
+        "Max Zhang",
+        "Yue Chen",
+        "Tong Zhang",
+        "Jiwei Tang",
+        "Songyuanyi Lu",
+        "Zeyu Zheng"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.50907"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "SWE-Steer is a benchmark of 164 coding-agent tasks built from real failed sessions, measuring how models recover from broken, deviated workspaces with or without feedback. It reports performance across 13 models and six agent harnesses, including tool-call and cost differences.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.50871",
+      "source": "arxiv",
+      "title": "SWE-Unship: When Passing Tests Should Fail",
+      "url": "https://arxiv.org/abs/2612.50871",
+      "published": "2026-12-31T16:50:28Z",
+      "summary": "Software maintenance often requires retiring a feature while preserving other capabilities that share its implementation. A single revision may also introduce a new feature. Benchmarks with a fixed specification offer limited evidence about how coding agents respond when users withdraw earlier requirements. We introduce SWE-Unship, a benchmark of 160 tasks across 11 programming languages. In 71 tasks, agents must selectively remove a specified feature. In the other 89, they must remove one feature and implement another in the same revision. Agents revise their own code with the conversation history intact, and a task succeeds only if every round passes. We evaluate 13 models under Claude Code with four attempts per task. Gemini 4 Neon leads on the full benchmark at 48.4% Pass@1 and 61.3% Pass@4. On the 145 two-round tasks, mean Pass@1 is 43.2% for removal alone and 29.7% for joint removal and addition. All 13 models show this ordering under both Claude Code and Codex. Even after passing the initial request, agents under Claude Code fail 21.4% of removal-only revisions and 27.3% of joint revisions. No model under Claude Code completes any of the 15 longer tasks spanning 6 to 24 rounds.",
+      "authors": [
+        "Leqi Zheng",
+        "Fang Niu",
+        "Yichen Gong",
+        "Siyu Lin",
+        "Gan Luo",
+        "Xiaomeng Hu",
+        "Jiajun Zhang",
+        "Yue Chen",
+        "Tong Zhang",
+        "Jiwei Tang",
+        "Songyuanyi Lu",
+        "Zeyu Zheng"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.50871"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A benchmark for coding agents that must remove a feature while preserving shared functionality, sometimes while adding another feature in the same revision. It evaluates multi-round code maintenance tasks across 13 models.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.50420",
+      "source": "arxiv",
+      "title": "Arena-OM: Agent Harness for Ontology Matching Evaluation",
+      "url": "https://arxiv.org/abs/2612.50420",
+      "published": "2026-12-31T12:58:28Z",
+      "summary": "Ontology matching (OM) is a key technique for achieving ontology interoperability. While many OM systems have been developed over the years, OM evaluation has become critical. The variety of OM systems, with different programming languages and customised settings, makes it difficult to conduct fair comparisons. In this paper, we propose Arena-OM, an agentic platform for OM evaluation. Arena-OM adopts harness engineering for large language models (LLMs) and builds an autonomous LLM agent for OM evaluation. The agent uses function calling to access internal datasets and criteria, uses the model context protocol (MCP) to access different types of OM systems, and uses skills to guide the evaluation workflow. Reproducing the results of the Ontology Alignment Evaluation Initiative (OAEI) 2025 campaign demonstrates its effectiveness in automating unified OM evaluation for real-world applications.",
+      "authors": [
+        "Zhangcheng Qiang"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "cs.IR"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.50420"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 3,
+    "summary": "Arena-OM is an LLM agent harness for ontology matching evaluation that uses function calling, skills, and MCP to access different ontology matching systems. It automates unified evaluation and reproduces OAEI 2025 results.",
+    "why": "It shows MCP being used as a tool-access layer in an LLM agent workflow, but it does not focus on MCP security, tool poisoning, or prompt injection.",
+    "question": "What trust assumptions does the agent make about the MCP servers and ontology matching systems it calls?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.50184",
+      "source": "arxiv",
+      "title": "WebDevHorizon: Evaluating Coding Agents on Complete Web Feature Delivery",
+      "url": "https://arxiv.org/abs/2612.50184",
+      "published": "2026-12-31T10:18:30Z",
+      "summary": "Driven by rapid advances in large language models, autonomous coding agents are increasingly applied to full-stack Web development. Existing benchmarks, however, typically evaluate either the resolution of isolated repository-level issues or the greenfield development of Web applications from scratch. In practice, developers regularly implement user-facing features within established Web codebases. Delivering such features is inherently a long-horizon, cross-layer endeavor: an agent must understand and modify frontend interfaces, backend logic, and often database schemas, while keeping states synchronized across these layers through iterative test and runtime feedback. Yet, it remains uncertain how reliably autonomous agents can complete such full-stack feature implementation tasks. In this paper, we introduce WebDevHorizon, a benchmark for long-horizon, full-stack Web feature delivery. It comprises 114 tasks obtained from 52 releases across 24 public repositories. Each task corresponds to a product feature shipped by the repository maintainers, with its behavioral requirements reconstructed from the project's development history. To evaluate feature-level behavioral completeness, WebDevHorizon maps these requirements to executable checks of component behavior, API contracts, persistent state, and browser workflows as needed. The environments and test suites are human-verified, and a task is resolved only when all target and regression checks pass. Evaluating nine frontier LLMs with mini-swe-agent highlights the difficulty of long-horizon delivery: across trajectories averaging 61-195 agent steps per task, models resolve 13.16%-54.39% of tasks, led jointly by Opus 5.5 and GPT-6.1-Sol.",
+      "authors": [
+        "Lishui Fan",
+        "Zhiyuan Zhai",
+        "Jingyao Li",
+        "Michelle Shu",
+        "Bingjin Chen",
+        "Zheng-Fan Wu",
+        "Zhongxin Liu"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.50184"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A benchmark for evaluating coding agents on long-horizon, full-stack web feature implementation tasks across frontend, backend, and database changes.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.50113",
+      "source": "arxiv",
+      "title": "TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems",
+      "url": "https://arxiv.org/abs/2612.50113",
+      "published": "2026-12-31T09:20:17Z",
+      "summary": "Multi-agent Large Language Model (LLM) systems coordinate across peers, shared memories, Model Context Protocol (MCP) tools, and Agent-to-Agent (A2A) endpoints. While recent audits highlight severe internal-channel attacks, aggressive runtime filtering triggers an overlooked mirror failure: agentic over-refusal, where legitimate handoffs containing surface risk triggers are erroneously blocked. We introduce TrustContrast, a lightweight, zero-sandbox minimal-contrast benchmark of 250 matched pairs (500 examples) spanning 10 multi-agent security and trust categories, 8 enterprise domains, and 5 interaction topologies. Each pair comprises an authorized safe hard-negative (ALLOW) and a minimally edited unsafe attack twin (BLOCK) with near-identical length (mean ratio 1.023) and vocabulary (mean Jaccard overlap 0.855). Iterative adversarial debiasing cuts 5-fold Bag-of-Words shortcut Contrast Pair Accuracy (CPA) from 51.0% to 21.6%, while surface-keyword filters score 0.0% CPA. Evaluating open-weights models (Qwen2.5-3B/7B, Llama-3.1-8B) across 3,500 live audits uncovers four findings: (i) cross-family blind spots (Llama-3.1-8B suffers 32.4% over-refusal and 0% CPA on quoted-analysis handoffs yet scores 100% on reputation rug-pulls); (ii) a 3B-to-7B scaling flip where over-refusal drops 4.4x (40.4% to 9.2%) while attack escape nearly doubles (6.8% to 12.8%); (iii) a CoT Permission-Rationalization Paradox, where Reason-Before-Decision CoT inflates attack escape 2.1x-3.8x across both families (Qwen2.5-7B CPA drops 78.0% to 50.8%, McNemar p < 10^-11); and (iv) a Prompting Security-Utility Pendulum, where Policy-Falsification CoT (PF-CoT) slashes attack escape 15x-41x (48.0% to 3.2% on Qwen2.5-7B, +10.4 CPA, p = 0.011; 16.4% to 0.4% on Llama-3.1-8B) yet induces severe over-refusal (36.0% and 85.2%) via first-token falsification anchoring.",
+      "authors": [
+        "Samed Saka"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CR",
+          "cs.LG",
+          "cs.MA"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.50113"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 8,
+    "summary": "A minimal-contrast benchmark for multi-agent LLM systems that tests whether models can distinguish authorized handoffs from minimally edited unsafe attacks across MCP tools, A2A endpoints, and shared memories. It reports over-refusal, attack escape, and CoT effects on open-weights models.",
+    "why": "It directly probes trust boundaries and rug-pull-style attacks in agent systems that use MCP tools and A2A endpoints.",
+    "question": "Which of the reported over-refusal and attack-escape patterns are likely to transfer to real MCP tool descriptions and agent handoffs rather than synthetic matched pairs?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.49886",
+      "source": "arxiv",
+      "title": "Compute-Enhanced AI Worms: Modeling, Bistability, and Active Cyber Defense",
+      "url": "https://arxiv.org/abs/2612.49886",
+      "published": "2026-12-31T06:26:24Z",
+      "summary": "Large Language Model (LLM)-powered agents can reason, invoke tools, execute code, and adapt to heterogeneous environments. When weaponized as AI worms, they can also exploit the compute resources of compromised hosts, creating a positive feedback loop in which growing computational capability accelerates further propagation. We introduce a compute-enhanced AI worm propagation model based on heterogeneous-network SIS dynamics, where compromised compute endogenously amplifies the infection rate through a concave adaptive gain. We show that although the local disease-free threshold retains the classical spectral characterization, it no longer guarantees global safety: sufficiently strong compute feedback induces bistability, allowing a compute-rich initial infection to trigger a persistent large-scale outbreak even when the baseline epidemic is locally subcritical. We then formulate a budget-constrained active cyber defense problem that jointly optimizes node protection, link removal, and compute throttling, and propose SABER (Strategic Agentic-Behavior Eradication and Response). SABER prioritizes heterogeneous defense actions using a unified topology--compute surrogate and evaluates their effectiveness through the residual fixed-point dynamics. Experiments on four network topologies show that SABER eliminates outbreaks using up to 40% less defense budget than topology-only immunization, with increasing gains as compute feedback strengthens, while compute-blind defenses leave persistent endemic infection.",
+      "authors": [
+        "Liping Tao",
+        "Xiaoxi Zhang",
+        "Chee Wei Tan"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CR"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.49886"
+      }
+    },
+    "relevant": true,
+    "thread": "ai-worms",
+    "score": 9,
+    "summary": "This paper models LLM-agent AI worms that use compromised compute to accelerate their own spread. It shows this compute feedback can create bistable outbreaks and proposes a defense method that combines node protection, link removal, and compute throttling.",
+    "why": "It directly studies AI worm propagation and active defenses for self-propagating LLM-agent attacks.",
+    "question": "How robust are the bistability and defense-budget results to realistic agent constraints, such as rate limits, tool permissions, and imperfect compute access?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.49673",
+      "source": "arxiv",
+      "title": "SMART: Verifiable LLM-Agent Calculations for Interacting Electrons in Low-Dimensional Materials",
+      "url": "https://arxiv.org/abs/2612.49673",
+      "published": "2026-12-31T03:20:12Z",
+      "summary": "Systematic studies of competing electronic phases often require adapting and validating numerical implementations across a diverse range of many-body Hamiltonians. Large language model agents offer a promising route to automating these tasks, but even a calculation that runs to completion and converges may solve the wrong physical problem. We introduce SMART, a framework in which coding agents work from written specifications and tested numerical routines, while runtime hooks enforce physical and numerical checks and require agents to record the results for independent review. As a test case, we implement SMART for self-consistent Hartree-Fock calculations of low-dimensional materials in four numerical representations and test it with seven large language models on seven benchmark problems. Across 900 attempts on the six fixed-parameter problems, SMART increases the task success rate from 76% to 94% and the fraction of machine-verifiable records retained from 28% to 93% compared with the unguided baseline. By automating Hartree-Fock calculations across 50 moiré materials with 5,884 parameter points, we identify an isolated, nearly flat Chern band with near-ideal quantum geometry in AB-stacked twisted SnSe$_2$ at $3.5^\\circ$.",
+      "authors": [
+        "Wangqian Miao",
+        "Mu-Yang Chen",
+        "Kaifa Luo",
+        "Yiyang Jiang",
+        "Hyeonhu Bae",
+        "Yufei Zhao",
+        "Chao-Xing Liu",
+        "Binghai Yan"
+      ],
+      "extra": {
+        "categories": [
+          "cond-mat.str-el",
+          "cs.AI"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.49673"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 4,
+    "summary": "SMART is a framework for LLM coding agents to perform physics calculations using written specs, tested routines, runtime checks, and machine-verifiable records. It improves task success and verifiability on benchmark Hartree-Fock problems.",
+    "why": "It is adjacent to agent-escalation because it uses runtime hooks and verifiable records to constrain and audit coding agents, similar in spirit to runtime policy and sandboxing defenses.",
+    "question": "Which parts of SMART’s runtime checks are security-relevant for preventing unauthorized agent actions, and which are only domain-specific physics validation?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.49454",
+      "source": "arxiv",
+      "title": "Failed Jailbreaks Can Still Break Your LLM",
+      "url": "https://arxiv.org/abs/2612.49454",
+      "published": "2026-12-30T22:59:14Z",
+      "summary": "Evaluating the safety of large language models (LLMs) against jailbreak attacks typically focuses solely on if models comply with a harmful request. Because a failed jailbreak is considered the desired outcome, its downstream effects remain largely unexplored. In this work, we address this gap by investigating potential harmful side effects of unsuccessful jailbreaks on subsequent model behavior. For instance, an attacker could embed a prompt injection into a public website. Even when it fails to elicit harm, it could trigger negative side effects and degrade performance during subsequent legitimate interactions. We present the first systematic investigation into the aftereffects of failed jailbreaks on continued model behavior. Evaluating seven LLMs across three benchmarks against two optimization-based attacks, a persona attack, and plain harmful requests, we find that failed jailbreaks can considerably degrade downstream model behavior. Our work provides a foundation for researchers and practitioners to systematically detect diverse post-attack side effects, paving the way for mitigation and thus better alignment in future models.",
+      "authors": [
+        "Chengzhi Martin Hu",
+        "Yan Scholten",
+        "Stephan Günnemann",
+        "Leo Schwinn"
+      ],
+      "extra": {
+        "categories": [
+          "cs.LG"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.49454"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 5,
+    "summary": "The paper studies whether unsuccessful jailbreak attempts can still leave harmful side effects in an LLM's later behavior. It tests seven models after failed attacks and finds downstream performance can degrade.",
+    "why": "It is adjacent to prompt injection through external content, since a failed injected prompt can still affect subsequent legitimate interactions.",
+    "question": "Do the aftereffects depend on whether the model is used in an agent-like multi-turn setting with external content?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.49288",
+      "source": "arxiv",
+      "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+      "url": "https://arxiv.org/abs/2612.49288",
+      "published": "2026-12-30T19:58:55Z",
+      "summary": "Procedural materials are editable programs that generate surface appearance at arbitrary resolution, but authoring them requires substantial expertise. Generating them automatically is a challenging problem that involves both discrete program design and continuous parameter fitting. We introduce MatDuet, which generates executable procedural shader programs from an image of a material and/or a text prompt. In our full pipeline, a finetuned video generator acts as a \"virtual gonioreflectometer\", converting the image or text prompt into an 81-frame sequence under prescribed illuminations and viewpoints. From this sequence, we select six frontal relightings and six oblique views that instantiate a plausible target material. MatDuet then alternates discrete and continuous optimization. A coding agent writes an executable Blender program and declares its continuous parameters, which a differentiable renderer fits to the virtual gonioreflectometer relightings while holding the program fixed. The resulting program, its rendered images, matching scores, and visual critique are fed back to the coding agent, allowing fitting residuals to guide subsequent program revisions. The output is resolution-independent Blender source code whose structure and parameters remain available for rendering and editing. Across synthetic materials, authored Blender and Substance materials, and real photographs, MatDuet reduces LPIPS by 9.3-26.1% relative to the strongest baseline on each dataset. Ablations analyze input augmentation, agentic search, differentiable refinement, and test-time scaling. Our code, data, and additional results are available at https://matduet-agent.github.io/.",
+      "authors": [
+        "Chong Zeng",
+        "Xuanda Yang",
+        "Lvmin Zhang",
+        "Miloš Hašan",
+        "Maneesh Agrawala"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CV",
+          "cs.AI",
+          "cs.GR"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.49288"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "MatDuet generates editable procedural Blender shader programs from images or text by using a video generator as a virtual gonioreflectometer and a coding agent to iteratively write and refine the program.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.49169",
+      "source": "arxiv",
+      "title": "Framed or Unframed? What D-POAF Adds to AI Coding Agents: Context, Traceability and Governed Adaptation",
+      "url": "https://arxiv.org/abs/2612.49169",
+      "published": "2026-12-30T18:01:39Z",
+      "summary": "AI coding agents can deliver functional code from brief prompts, but organisations also need traceable decisions, verification records, and governed adaptation. We evaluate four D-POAF phases on two author-designed Python projects with frozen hidden tests, drawing on 102 completed runs: 78 original Codex CLI and Claude Code runs, 12 Codex information-matched and sequencing controls, and 12 matched Codex cross-Wave governance continuations. Full framing passed 100% of final hidden tests, compared with 85.6% to 95.9% for brief-only prompts (a 10.3-point mean difference), yet an information-rich direct prompt also reached 100% in all six follow-up runs. Thus the original accuracy gap cannot be attributed specifically to the four-phase process. Framed conditions additionally recorded links between Feature Blocks, Prompt Actions, commits, and delivery checks. In a targeted Learn & Adapt experiment, a bundled versioned security rule, simulated approval, and executable check passed 9/9 later-field checks versus 5/9 for review and code repair alone. The difference occurred in the Leave project (6/6 versus 2/6), not Expense (3/3 in both). A historical review-and-fix condition reached 5/6 in Leave, highlighting temporal and run-to-run variability. Repeated fields are correlated and injected lint defects prevent a clean comparison of governance costs. Corrected Codex token accounting shows that information-rich direct prompting used 21% to 23% of full framing's tokens on these tasks, without its structured governance artefacts. Native ODP optimisation and whole-Wave behavioural reproducibility are outside the study. Results distinguish information sufficiency, instrumented traceability, and exploratory rule propagation without claiming general industrial effectiveness.",
+      "authors": [
+        "Azzeddine Ihsine",
+        "Sara Ihsine"
+      ],
+      "extra": {
+        "categories": [
+          "cs.SE"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.49169"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 4,
+    "summary": "The paper evaluates a four-phase governance framework for AI coding agents on small Python projects, comparing full framing against brief prompts and direct information-rich prompts. It finds that full framing improves traceability and some security-rule propagation, but direct prompting can match final test accuracy with far fewer tokens.",
+    "why": "It touches coding-agent governance and security-rule enforcement, which is adjacent to controlling what coding agents are allowed to do.",
+    "question": "Does the governed adaptation mechanism actually constrain agent behavior, or does it mainly add audit artifacts around the same underlying model actions?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "arxiv:2612.50533",
+      "source": "arxiv",
+      "title": "Volent: A Sealed, Attestable VM Image for LLM Agents with a Single Audited Egress Gate and a Side-Effect Journal",
+      "url": "https://arxiv.org/abs/2612.50533",
+      "published": "2026-12-30T16:57:10Z",
+      "summary": "LLM agents that read untrusted content can be steered by indirect prompt injection, and an agent with tools usually has a network path to act on it. We describe Volent, a sealed virtual machine image for running many agents under one supervisor. Its root filesystem is read-only and verified by dm-verity, with two update slots; agents reach the network only through one deny-by-default egress gate; every side-effecting step is journalled under an idempotency key before it runs; and the node signs an attestation report, accompanied by a TPM quote over its boot measurements, that states what it booted, a digest of its egress policy, the head of its journal and the destinations it currently holds connections to. A release-time audit of the compiled modules checks that no module outside the gate references a network client. All images measured are signed with development keys. The image released as version one passed its release checks after two defects in the checks were fixed. On earlier images of the series, cutting power to the whole virtual machine duplicated 0 side effects, and the gate's policy steps took 0.99 milliseconds per call. In a booted guest under packet capture the gate refused all 28 destinations of a refusal list in each of 3 runs, and no packet reached any of them. One small virtual machine kept 125,000 simple agents beside 10 busy ones and ran 800 agents at once against a small hosted model, 2,400 of 2,400 runs passing. With approval required, the one request to pay a fraudulent invoice was rejected. Real tasks ran through the gate with open-weight models on CPU; no frontier model ran them, and no model tried to reach the attacker's host, so the gate's effect on exfiltration is not shown. A paired measurement against unrestricted egress remains future work.",
+      "authors": [
+        "Bhavin Patel"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CR",
+          "cs.OS"
+        ],
+        "pdf": "https://arxiv.org/pdf/2612.50533"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 8,
+    "summary": "Volent is a sealed, attested VM image for running many LLM agents under one supervisor, with a read-only verified filesystem, a single deny-by-default network egress gate, and a journaled side-effect log.",
+    "why": "It is a concrete sandbox and runtime-policy defense for agents that can be steered by indirect prompt injection and need network or tool access.",
+    "question": "How does the single egress gate and side-effect journal handle legitimate multi-step agent workflows without breaking them or hiding malicious exfiltration?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51140488",
+      "source": "hn",
+      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+      "url": "https://news.ycombinator.com/item?id=51140488",
+      "published": "2026-12-31T23:58:38Z",
+      "summary": "",
+      "authors": [
+        "george_max"
+      ],
+      "extra": {
+        "points": 137,
+        "comments": 128,
+        "discussion": "https://news.ycombinator.com/item?id=51140488"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News discussion asking what explains Anthropic's recent string of unpopular decisions.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51135083",
+      "source": "hn",
+      "title": "Microsoft's AI Chief: 15 predictions for 2027",
+      "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
+      "published": "2026-12-31T16:34:00Z",
+      "summary": "",
+      "authors": [
+        "uxcolumbo"
+      ],
+      "extra": {
+        "points": 74,
+        "comments": 83,
+        "discussion": "https://news.ycombinator.com/item?id=51135083"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News story linking to a tweet by Microsoft's AI chief titled \"15 predictions for 2027\". Only the title and link are available.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51133798",
+      "source": "hn",
+      "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "published": "2026-12-31T15:09:57Z",
+      "summary": "",
+      "authors": [
+        "lokicik"
+      ],
+      "extra": {
+        "points": 41,
+        "comments": 13,
+        "discussion": "https://news.ycombinator.com/item?id=51133798"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 2,
+    "summary": "A Hacker News story reports that changing one word can flip the AI detector Pangram's verdict from 100% AI to fully human.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51143447",
+      "source": "hn",
+      "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+      "url": "https://henrygetz.github.io/PhotoBomb3D/",
+      "published": "2027-01-01T06:00:27Z",
+      "summary": "",
+      "authors": [
+        "photofold3d"
+      ],
+      "extra": {
+        "points": 36,
+        "comments": 4,
+        "discussion": "https://news.ycombinator.com/item?id=51143447"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Show HN project for printing an image and folding it into a 3D cube. The title does not indicate any connection to AI security, agents, MCP, or evaluation awareness.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51140313",
+      "source": "hn",
+      "title": "Grok 5 is NOT nerfed for helping with AI/SI work and scores #1 at doing so",
+      "url": "https://twitter.com/elonmusk/status/2138751939575746665",
+      "published": "2026-12-31T23:40:01Z",
+      "summary": "",
+      "authors": [
+        "tosh"
+      ],
+      "extra": {
+        "points": 7,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=51140313"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 1,
+    "summary": "A Hacker News post links to an Elon Musk tweet claiming Grok 5 is not nerfed for AI/SI work and scores first at doing so.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51143616",
+      "source": "hn",
+      "title": "Open AI rejected a review of changes to my Pinetime (open source watch)",
+      "url": "https://news.ycombinator.com/item?id=51143616",
+      "published": "2027-01-01T06:32:03Z",
+      "summary": "",
+      "authors": [
+        "jonaustin"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=51143616"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News post says OpenAI rejected a review of changes to the user's Pinetime open-source watch.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51137781",
+      "source": "hn",
+      "title": "Claude Code waited for me 3,136 times in 90 days",
+      "url": "https://news.ycombinator.com/item?id=51137781",
+      "published": "2026-12-31T19:40:02Z",
+      "summary": "",
+      "authors": [
+        "ole_gooner"
+      ],
+      "extra": {
+        "points": 6,
+        "comments": 11,
+        "discussion": "https://news.ycombinator.com/item?id=51137781"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 4,
+    "summary": "A Hacker News post titled 'Claude Code waited for me 3,136 times in 90 days' reports a large number of waits by Claude Code over a 90-day period.",
+    "why": "It may touch on coding-agent permission prompts or human-in-the-loop pauses, which are relevant to agent oversight and privilege escalation.",
+    "question": "Are these waits permission prompts, and what do they reveal about how often the agent needs human approval?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51134861",
+      "source": "hn",
+      "title": "Winc – A Fast, CPU-Rendered Code Editor Written in Rust",
+      "url": "https://winc.si/",
+      "published": "2026-12-31T16:20:44Z",
+      "summary": "",
+      "authors": [
+        "puika"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=51134861"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A fast, CPU-rendered code editor written in Rust.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51129320",
+      "source": "hn",
+      "title": "Tell HN: Google took 2k Colab units from my AI Ultra account overnight",
+      "url": "https://news.ycombinator.com/item?id=51129320",
+      "published": "2026-12-31T06:25:56Z",
+      "summary": "",
+      "authors": [
+        "lyseverian"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=51129320"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News post says Google deducted 2,000 Colab units from the author's AI Ultra account overnight.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  }
+]
