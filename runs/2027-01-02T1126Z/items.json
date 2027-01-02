@@ -1,0 +1,277 @@
+[
+  {
+    "item": {
+      "id": "hn:51150192",
+      "source": "hn",
+      "title": "OoOpsie: watch a CPU run code out of order",
+      "url": "https://ooopsie.dev/#program=sum-array",
+      "published": "2027-01-01T18:32:25Z",
+      "summary": "",
+      "authors": [
+        "gidellav"
+      ],
+      "extra": {
+        "points": 275,
+        "comments": 3,
+        "discussion": "https://news.ycombinator.com/item?id=51150192"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A website or demo for watching a CPU run code out of order. It appears to be about CPU execution behavior rather than AI security.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51147777",
+      "source": "hn",
+      "title": "DINO.mp4: A tiny vision model compiled to H.264",
+      "url": "https://github.com/dimentary/dino-mp4",
+      "published": "2027-01-01T15:29:57Z",
+      "summary": "",
+      "authors": [
+        "reqo"
+      ],
+      "extra": {
+        "points": 90,
+        "comments": 6,
+        "discussion": "https://news.ycombinator.com/item?id=51147777"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A tiny vision model compiled into an H.264 video format.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51157653",
+      "source": "hn",
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "url": "https://font.subf.dev/?v=8",
+      "published": "2027-01-02T08:15:53Z",
+      "summary": "",
+      "authors": [
+        "gpessia"
+      ],
+      "extra": {
+        "points": 84,
+        "comments": 29,
+        "discussion": "https://news.ycombinator.com/item?id=51157653"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "It is an open-source rounded monospace font with variable weight.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51153304",
+      "source": "hn",
+      "title": "Claude fraud modules use prompt injection to deter agents from doing writeups",
+      "url": "https://news.ycombinator.com/item?id=51153304",
+      "published": "2027-01-01T22:47:43Z",
+      "summary": "",
+      "authors": [
+        "msp26"
+      ],
+      "extra": {
+        "points": 41,
+        "comments": 7,
+        "discussion": "https://news.ycombinator.com/item?id=51153304"
+      }
+    },
+    "relevant": true,
+    "thread": "mcp-security",
+    "score": 7,
+    "summary": "A Hacker News story reports that Claude fraud modules use prompt injection to deter agents from doing writeups.",
+    "why": "It connects to MCP and tool security because it describes prompt injection influencing agent behavior through modules or tools.",
+    "question": "What mechanism do the fraud modules use to inject prompts, and how does that prevent agents from completing writeups?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51149133",
+      "source": "hn",
+      "title": "New center for light-based artificial intelligence",
+      "url": "https://mpl.mpg.de/news/article/new-center-for-light-based-artificial-intelligence",
+      "published": "2027-01-01T17:22:34Z",
+      "summary": "",
+      "authors": [
+        "geox"
+      ],
+      "extra": {
+        "points": 13,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=51149133"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News story announces a new center for light-based artificial intelligence.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51150064",
+      "source": "hn",
+      "title": "Gemini Now Ignores Rules, Similar to Claude. What's Your AI Quality Solution?",
+      "url": "https://news.ycombinator.com/item?id=51150064",
+      "published": "2027-01-01T18:25:29Z",
+      "summary": "",
+      "authors": [
+        "benwills"
+      ],
+      "extra": {
+        "points": 8,
+        "comments": 7,
+        "discussion": "https://news.ycombinator.com/item?id=51150064"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 1,
+    "summary": "A Hacker News discussion claiming Gemini now ignores rules similarly to Claude and asking for AI quality solutions.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51148351",
+      "source": "hn",
+      "title": "Tell HN: What you call \"AI writing\" we used to just call \"business writing\"",
+      "url": "https://news.ycombinator.com/item?id=51148351",
+      "published": "2027-01-01T16:21:30Z",
+      "summary": "",
+      "authors": [
+        "paulfdunn"
+      ],
+      "extra": {
+        "points": 7,
+        "comments": 4,
+        "discussion": "https://news.ycombinator.com/item?id=51148351"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News post arguing that what people now call “AI writing” resembles what was previously called “business writing.”",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51135972",
+      "source": "hn",
+      "title": "Show HN: Helios ADE, all your coding agents in single chat, across machines",
+      "url": "https://github.com/viditvidit/helios-ade",
+      "published": "2026-12-31T17:36:35Z",
+      "summary": "",
+      "authors": [
+        "vidit-vidit"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 0,
+        "discussion": "https://news.ycombinator.com/item?id=51135972"
+      }
+    },
+    "relevant": true,
+    "thread": "agent-escalation",
+    "score": 3,
+    "summary": "A Show HN project called Helios ADE that appears to let users run multiple coding agents in one chat across different machines.",
+    "why": "It touches agent-escalation because multi-machine coding-agent orchestration raises permission and sandboxing questions, though the title gives no security details.",
+    "question": "Does it isolate or constrain each agent's machine access, or does it give agents broad cross-machine permissions?",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51153011",
+      "source": "hn",
+      "title": "Ask HN: Why don't we make 10x bigger software, if the workforce need is 1/10th?",
+      "url": "https://news.ycombinator.com/item?id=51153011",
+      "published": "2027-01-01T22:23:26Z",
+      "summary": "",
+      "authors": [
+        "obdev"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 9,
+        "discussion": "https://news.ycombinator.com/item?id=51153011"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News discussion asking why software projects are not made much larger if AI or automation reduces the required workforce.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51150818",
+      "source": "hn",
+      "title": "Ask HN: Is incredible the hypocracy of the SW industry claiming is solved",
+      "url": "https://news.ycombinator.com/item?id=51150818",
+      "published": "2027-01-01T19:15:06Z",
+      "summary": "",
+      "authors": [
+        "oroml"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 2,
+        "discussion": "https://news.ycombinator.com/item?id=51150818"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 1,
+    "summary": "A Hacker News discussion asking whether the software industry is hypocritical in claiming a problem is solved. The title does not specify which problem or whether it involves AI security.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  },
+  {
+    "item": {
+      "id": "hn:51146057",
+      "source": "hn",
+      "title": "Ask HN: How do you position your portfolio for a possible ASI world?",
+      "url": "https://news.ycombinator.com/item?id=51146057",
+      "published": "2027-01-01T12:30:13Z",
+      "summary": "",
+      "authors": [
+        "asi_economist"
+      ],
+      "extra": {
+        "points": 5,
+        "comments": 2,
+        "discussion": "https://news.ycombinator.com/item?id=51146057"
+      }
+    },
+    "relevant": false,
+    "thread": "none",
+    "score": 0,
+    "summary": "A Hacker News discussion asking how to position an investment portfolio for a possible artificial superintelligence world.",
+    "why": "",
+    "question": "",
+    "attempts": 1
+  }
+]
